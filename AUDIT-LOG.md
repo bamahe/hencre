@@ -4,6 +4,59 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 100 -- 2026-11-29
+
+**Commit:** `e5b6511` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/new-port-richey-warehouse-distribution-space-guide`
+- First audit of this page (previously unaudited)
+- Fixed jobTitle to full credentials string (Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame)
+- Removed nowtb.com from author sameAs array
+- Fixed publisher: "REMAX Commercial Real Estate" -> "HenCRE"
+- Added dateModified: "2026-11-29"
+- Converted to @graph schema format with BreadcrumbList
+- Added "Home" as first breadcrumb item
+- Added Image import, replaced `<img>` with `<Image>` component in author bio
+
+### 2. `/blog/tampa-bay-bank-branch-nnn-investment-2026`
+- First audit of this page (previously unaudited)
+- Updated dateModified to "2026-11-29"
+
+### 3. `/blog/tampa-bay-leed-green-building-commercial-real-estate-2026`
+- First audit of this page (previously unaudited)
+- Updated dateModified to "2026-11-29"
+
+### 4. `/blog/bradenton-commercial-real-estate-opportunities`
+- Fixed 11 em dashes (` -- ` -> `, ` or `: `)
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+### 5. `/blog/lakeland-warehouse-industrial-growth`
+- Fixed 1 em dash (` -- ` -> `, `)
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+### 6. `/blog/brooksville-hernando-county-commercial-real-estate-2026`
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+### 7. `/blog/clearwater-landings-sports-complex-cre-pinellas-2026`
+- Updated dateModified to "2026-11-29"
+
+### 8. `/blog/dunedin-commercial-real-estate-landlord-investment-guide`
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+### 9. `/blog/florida-property-insurance-tampa-bay-cre-2026`
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+### 10. `/blog/lakeland-polk-county-nnn-landlord-investment-strategy`
+- Updated dateModified to "2026-11-29"
+- Updated "Last updated" to November 2026
+
+---
+
 ## Batch 99 -- 2026-11-27
 
 **Commit:** `210692f` | **Build:** clean (0 errors) | **Pages improved:** 10
