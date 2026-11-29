@@ -86,7 +86,7 @@ const schema = {
       description:
         "LEED certification requirements, Florida green-building mandates, and corporate sustainability requirements are reshaping Tampa Bay commercial real estate in 2026.",
       datePublished: "2026-11-27",
-      dateModified: "2026-11-27",
+      dateModified: "2026-11-29",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

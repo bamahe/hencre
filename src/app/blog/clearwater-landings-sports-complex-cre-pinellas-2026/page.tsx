@@ -87,7 +87,7 @@ const schema = {
       description:
         "A $180M sports complex is proposed for Clearwater&apos;s Landings Golf Course. Here is how sports complexes affect CRE values, which investment categories benefit most, and the risks investors should weigh before positioning near this project.",
       datePublished: "2026-10-15",
-      dateModified: "2026-10-19",
+      dateModified: "2026-11-29",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

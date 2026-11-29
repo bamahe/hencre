@@ -85,7 +85,7 @@ const schema = {
       description:
         "Bank branch NNN properties in Tampa Bay offer corporate-guaranteed leases, drive-through real estate in high-traffic corridors, and cap rates from 5.25% to 6.5%. A complete investor guide to financial institution net leases in Tampa Bay for 2026.",
       datePublished: "2026-11-26",
-      dateModified: "2026-11-26",
+      dateModified: "2026-11-29",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

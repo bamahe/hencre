@@ -32,7 +32,7 @@ const articleSchema = {
   headline: "Lakeland NNN & CRE Investment Guide 2026",
   description: "Lakeland, FL is a rising CRE market for NNN investors. Learn cap rate trends, top property types & landlord strategies. Call Barrett at (813) 733-7907.",
   datePublished: "2026-10-14",
-  dateModified: "2026-10-24",
+  dateModified: "2026-11-29",
   author: {
     "@type": "Person",
     name: "Barrett Henry",
@@ -245,7 +245,7 @@ export default function BlogPost() {
 
       {/* ---- Last updated ---- */}
       <section className="mx-auto max-w-3xl px-4 pb-4 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: November 2026</p>
       </section>
 
       {/* ---- Legal Disclaimer ---- */}

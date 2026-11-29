@@ -64,7 +64,7 @@ const schema = {
       headline: "Brooksville Hernando County CRE Investment Guide 2026",
       description: "Brooksville commercial real estate offers NNN deals, retail growth, and low competition. Call Barrett Henry at (813) 733-7907 to find your next investment.",
       datePublished: "2026-09-14",
-      dateModified: "2026-10-23",
+      dateModified: "2026-11-29",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -330,7 +330,7 @@ export default function BlogPost() {
           </p>
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
       </article>
 
       {/* ---- FAQ Section ---- */}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Hero from "@/components/Hero";
 import FAQAccordion from "@/components/FAQAccordion";
@@ -26,24 +27,36 @@ export const metadata: Metadata = {
 
 const articleSchema = {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  headline: "New Port Richey Warehouse Space: Tenant Guide 2026",
-  description: "Find warehouse or distribution space in New Port Richey, FL. Practical guide on zoning, leases, and location. Call Barrett Henry at (813) 733-7907.",
-  datePublished: "2026-11-27",
-  author: {
-    "@type": "Person",
-    name: "Barrett Henry",
-    jobTitle: "Commercial Real Estate Advisor",
-    image: "https://hencre.com/images/barrett-henry-headshot.jpg",
-    sameAs: [
-      "https://hencre.com/about",
-      "https://nowtb.com",
-      "https://barretthenry.remax.com",
-    ],
-    worksFor: { "@type": "Organization", name: "REMAX Collective" },
-  },
-  publisher: { "@type": "Organization", name: "REMAX Commercial Real Estate", url: "https://hencre.com" },
-  url: "https://hencre.com/blog/new-port-richey-warehouse-distribution-space-guide",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://hencre.com" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://hencre.com/blog" },
+        { "@type": "ListItem", position: 3, name: "New Port Richey Warehouse Space: Tenant Guide 2026", item: "https://hencre.com/blog/new-port-richey-warehouse-distribution-space-guide" },
+      ],
+    },
+    {
+      "@type": "BlogPosting",
+      headline: "New Port Richey Warehouse Space: Tenant Guide 2026",
+      description: "Find warehouse or distribution space in New Port Richey, FL. Practical guide on zoning, leases, and location. Call Barrett Henry at (813) 733-7907.",
+      datePublished: "2026-11-27",
+      dateModified: "2026-11-29",
+      author: {
+        "@type": "Person",
+        name: "Barrett Henry",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
+        image: "https://hencre.com/images/barrett-henry-headshot.jpg",
+        sameAs: [
+          "https://hencre.com/about",
+          "https://barretthenry.remax.com",
+        ],
+        worksFor: { "@type": "Organization", name: "REMAX Collective" },
+      },
+      publisher: { "@type": "Organization", name: "HenCRE", url: "https://hencre.com" },
+      url: "https://hencre.com/blog/new-port-richey-warehouse-distribution-space-guide",
+    },
+  ],
 };
 
 const faqSchema = {
@@ -177,6 +190,7 @@ export default function BlogPost() {
 
       <Breadcrumbs
         items={[
+          { label: "Home", href: "/" },
           { label: "Blog", href: "/blog" },
           { label: "New Port Richey Warehouse Space: Tenant Guide 2026", href: "/blog/new-port-richey-warehouse-distribution-space-guide" },
         ]}
@@ -212,9 +226,9 @@ export default function BlogPost() {
       {/* ---- Author Bio ---- */}
       <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex items-start gap-6 rounded-lg border border-[#E5E5E5] p-6">
-          <img
+          <Image
             src="/images/barrett-henry-headshot.jpg"
-            alt="Barrett Henry, Commercial Real Estate Advisor"
+            alt="Barrett Henry, Broker Associate at REMAX Collective"
             width={80}
             height={80}
             className="rounded-full"
