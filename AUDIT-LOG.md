@@ -4,6 +4,34 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 88 -- 2026-11-30
+
+**Commit:** `27b1670` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/markets/polk`
+- Fixed 12 Unicode em dashes in content (labels, prose, FAQ heading)
+- Updated Last updated to November 30, 2026
+
+### 2. `/markets/sarasota`
+- Fixed 16 Unicode em dashes in content (labels, prose, FAQ heading)
+- Rewrote double-em-dash parenthetical: "firms — law, planning, architecture — are" to "firms, including law, financial planning, and architecture, are"
+- Updated Last updated to November 30, 2026
+
+### 3. `/markets/pasco`
+- Em dashes fixed (previous context); audited clean
+
+### 4. `/markets/pinellas`
+- Em dashes fixed (previous context); audited clean
+
+### 5-9. `/markets/orange`, `/markets/osceola`, `/markets/seminole`, `/markets/st-johns`, `/markets/volusia`
+- Audited; already clean (no em dashes, Last updated already November 30, 2026)
+
+### 10. `/blog/commercial-loi-letter-of-intent-tampa-bay-guide`
+- Fixed em dashes throughout FAQ answers
+- Added LeadForm import and component
+
+---
+
 ## Batch 100 -- 2026-11-29
 
 **Commit:** `e5b6511` | **Build:** clean (0 errors) | **Pages improved:** 10
