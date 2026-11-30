@@ -12,7 +12,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Osceola County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Osceola County, FL -- Kissimmee, St. Cloud, and the US-192 tourism corridor. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Osceola County, FL: Kissimmee, St. Cloud, and the US-192 tourism corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/osceola" },
   openGraph: {
     title: "Osceola County Commercial Real Estate | HenCRE",
@@ -33,7 +33,7 @@ const faqItems = [
   {
     question: "What are the most active commercial submarkets in Osceola County?",
     answer:
-      "US-192 (Kissimmee tourist corridor) is the county&apos;s most active commercial strip -- hotels, vacation resorts, tourist retail, restaurants, and entertainment. The Celebration and Reunion areas attract upscale retail and medical office serving affluent residential communities near Disney. St. Cloud&apos;s US-192 and Narcoossee Road corridors are the fastest-growing non-tourism commercial areas, driven by strong residential permitting. The Florida Turnpike interchange at Kissimmee provides logistics and regional retail access.",
+      "US-192 (Kissimmee tourist corridor) is the county&apos;s most active commercial strip, featuring hotels, vacation resorts, tourist retail, restaurants, and entertainment. The Celebration and Reunion areas attract upscale retail and medical office serving affluent residential communities near Disney. St. Cloud&apos;s US-192 and Narcoossee Road corridors are the fastest-growing non-tourism commercial areas, driven by strong residential permitting. The Florida Turnpike interchange at Kissimmee provides logistics and regional retail access.",
   },
   {
     question: "What property types perform best in Osceola County?",
@@ -65,13 +65,13 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Osceola County, FL",
+      name: "Commercial Real Estate Services: Osceola County, FL",
       description:
         "Commercial real estate brokerage in Osceola County, Florida. Hospitality, tourism retail, healthcare, and investment from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         email: "barrett@hencre.com",
         telephone: "+18137337907",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Osceola County Commercial Real Estate"
-        subtitle="Walt Disney World&apos;s backyard creates Florida&apos;s most tourism-driven commercial market -- hospitality, tourist retail, growing healthcare, and residential-driven suburban commercial along St. Cloud&apos;s Narcoossee corridor. Barrett Henry, REMAX Collective."
+        subtitle="Walt Disney World&apos;s backyard creates Florida&apos;s most tourism-driven commercial market, with hospitality, tourist retail, growing healthcare, and residential-driven suburban commercial along St. Cloud&apos;s Narcoossee corridor. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -137,7 +137,7 @@ export default function Page() {
             Osceola County is unique among Florida&apos;s commercial real estate markets because of the outsized role a single
             demand driver plays in shaping it. Walt Disney World sits on the Orange/Osceola county line, and the proximity effect
             has created one of the world&apos;s most concentrated hospitality and tourist retail corridors along US-192 (Irlo
-            Bronson Memorial Highway). That corridor -- from the Disney main entrance east through Kissimmee to St. Cloud --
+            Bronson Memorial Highway). That corridor, from the Disney main entrance east through Kissimmee to St. Cloud,
             has long been home to vacation resorts, budget hotels, tourist souvenir retail, and family dining at densities
             you will not find in any other Florida county.
           </p>
@@ -152,11 +152,11 @@ export default function Page() {
           </div>
           <p>
             The more interesting commercial story for investors in 2026 is what is happening beyond the tourist core.
-            St. Cloud -- historically a smaller residential community southeast of Kissimmee -- has experienced significant
+            St. Cloud, historically a smaller residential community southeast of Kissimmee, has experienced significant
             growth as households seek affordable housing within commuting distance of Orlando employers. That residential
             expansion is driving retail, healthcare, and service commercial demand in areas that have been largely ignored
             by institutional investors. Compare this residential-growth dynamic with what happened in
-            <Link href="/markets/pasco"> Pasco County</Link> over the last decade and the pattern is recognizable --
+            <Link href="/markets/pasco"> Pasco County</Link> over the last decade and the pattern is recognizable:
             suburban population growth creating commercial opportunity before institutional capital arrives.
           </p>
         </section>
@@ -236,7 +236,7 @@ export default function Page() {
           <p>
             St. Cloud&apos;s residential market has absorbed significant Orlando spillover population as home prices in
             <Link href="/markets/orange"> Orange County</Link> have climbed. Narcoossee Road connecting St. Cloud to MCO
-            (Orlando International Airport) is becoming an economic corridor -- short commute to the airport, affordable
+            (Orlando International Airport) is becoming an economic corridor with a short commute to the airport, affordable
             housing, and growing commercial infrastructure. This is where the <Link href="/commercial/retail-space">retail</Link>
             and medical opportunity is emerging ahead of institutional-scale development.
           </p>
@@ -290,7 +290,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Osceola County?"

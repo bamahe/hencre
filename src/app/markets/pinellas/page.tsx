@@ -18,12 +18,12 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Pinellas County Commercial Real Estate | Barrett Henry, REMAX Collective",
   description:
-    "Pinellas County CRE market insights — St. Petersburg, Clearwater, and the beaches. Office, retail, hospitality, and industrial. Call Barrett Henry at (813) 733-7907.",
+    "Pinellas County CRE market insights: St. Petersburg, Clearwater, and the beaches. Office, retail, hospitality, and industrial. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/pinellas" },
   openGraph: {
     title: "Pinellas County Commercial Real Estate | Barrett Henry, REMAX Collective",
     description:
-      "Explore St. Petersburg and Clearwater commercial real estate — coastal market with surging office demand and tourism-driven retail.",
+      "Explore St. Petersburg and Clearwater commercial real estate: coastal market with surging office demand and tourism-driven retail.",
     url: "https://hencre.com/markets/pinellas",
   },
 };
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: "Is Pinellas County a good fit for CRE investment?",
     answer:
-      "Pinellas County offers strong fundamentals for investors — high population density, limited developable land which protects existing asset values, a diversified economy anchored by healthcare, financial services, and technology, and a tourism sector that generates consistent retail and hospitality revenue. The scarcity of land also means well-located commercial properties tend to hold value even during broader market softening.",
+      "Pinellas County offers strong fundamentals for investors: high population density, limited developable land which protects existing asset values, a diversified economy anchored by healthcare, financial services, and technology, and a tourism sector that generates consistent retail and hospitality revenue. The scarcity of land also means well-located commercial properties tend to hold value even during broader market softening.",
   },
   {
     question: "What CRE services does Barrett Henry offer in Pinellas County?",
@@ -77,7 +77,7 @@ const schema = {
       email: "barrett@hencre.com",
       url: "https://hencre.com/markets/pinellas",
       areaServed: { "@type": "AdministrativeArea", name: "Pinellas County, Florida" },
-      employee: { "@type": "Person", name: "Barrett Henry", jobTitle: "Broker Associate" },
+      employee: { "@type": "Person", name: "Barrett Henry", jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame" },
     },
     {
       "@type": "Service",
@@ -125,7 +125,7 @@ export default function PinellasMarketPage() {
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
               Pinellas County occupies the peninsula between Tampa Bay and the Gulf of Mexico,
-              making it one of the most geographically constrained — and therefore most valuable —
+              making it one of the most geographically constrained, and therefore most valuable,
               commercial real estate markets in Florida. With limited undeveloped land, existing
               commercial properties carry a premium, and adaptive reuse and redevelopment drive
               much of the new supply. The county is home to roughly one million residents across
@@ -168,7 +168,7 @@ export default function PinellasMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Key CRE Corridors and Districts</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">Downtown St. Petersburg</strong> — The
+              <strong className="text-black">Downtown St. Petersburg:</strong> The
               Innovation District and the broader downtown core have attracted national
               attention for their concentration of tech startups, venture capital firms,
               and creative <a href="/commercial/office-space" className="text-accent underline">office users</a>. New construction and major renovations have added
@@ -179,7 +179,7 @@ export default function PinellasMarketPage() {
               which buildings are truly Class A and which are repositioned product.
             </p>
             <p>
-              <strong className="text-black">Gateway / Carillon</strong> — Located near
+              <strong className="text-black">Gateway / Carillon:</strong> Located near
               the Bayside Bridge and St. Pete-Clearwater International Airport, this
               suburban office park is one of the largest in the county. It serves national
               and regional tenants in financial services, insurance, and technology. The
@@ -188,7 +188,7 @@ export default function PinellasMarketPage() {
               buyers who value the scale and suburban office fundamentals.
             </p>
             <p>
-              <strong className="text-black">US-19 Corridor</strong> — Running the length
+              <strong className="text-black">US-19 Corridor:</strong> Running the length
               of the county from St. Petersburg north through Clearwater and Tarpon Springs,
               US-19 is the primary commercial artery for big-box retail, auto dealerships,
               and service-oriented businesses. Strip centers and outparcels along this
@@ -197,7 +197,7 @@ export default function PinellasMarketPage() {
               retail along this corridor.
             </p>
             <p>
-              <strong className="text-black">Clearwater / Gulf-to-Bay</strong> — Downtown
+              <strong className="text-black">Clearwater / Gulf-to-Bay:</strong> Downtown
               Clearwater is seeing renewed investment driven by institutional buyers and
               redevelopment activity. The Gulf-to-Bay corridor connecting Clearwater to
               US-19 hosts a mix of medical office, retail, and flex space. The beach
@@ -225,33 +225,33 @@ export default function PinellasMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Active Property Types</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">Office</strong> — Downtown St. Petersburg leads
+              <strong className="text-black">Office:</strong> Downtown St. Petersburg leads
               office demand with creative, tech-oriented <a href="/commercial/office-space" className="text-accent underline">office space</a>. Gateway/Carillon handles
               traditional corporate users. Medical office is active countywide, fueled by
               the concentration of healthcare providers.
             </p>
             <p>
-              <strong className="text-black">Retail</strong> — High population density
+              <strong className="text-black">Retail:</strong> High population density
               supports strong retail fundamentals. Well-located neighborhood centers rarely
               have extended vacancies. Tourism-adjacent <a href="/commercial/retail-space" className="text-accent underline">retail space</a> on the beaches and in
               downtown St. Pete commands premium rents. Use our <a href="/insights/what-is-a-cap-rate" className="text-accent underline">cap rate guide</a> when
               evaluating retail investment opportunities here.
             </p>
             <p>
-              <strong className="text-black">Hospitality</strong> — Hotels and hospitality
+              <strong className="text-black">Hospitality:</strong> Hotels and hospitality
               assets along Clearwater Beach and St. Pete Beach are among the highest-performing
               in Florida. Demand for boutique hotels and experiential hospitality concepts
               continues to grow in downtown St. Petersburg.
             </p>
             <p>
-              <strong className="text-black">Industrial</strong> — Warehouse and flex space
+              <strong className="text-black">Industrial:</strong> Warehouse and flex space
               is extremely limited in Pinellas due to land constraints. Existing <a href="/commercial/industrial-warehouse" className="text-accent underline">industrial
               buildings</a> in areas like Pinellas Park and Largo carry significant value and
               rarely stay on the market long. This scarcity makes Pinellas industrial assets
               compelling long-term holds for investors.
             </p>
             <p>
-              <strong className="text-black">Land</strong> — Redevelopment <a href="/commercial/land-development" className="text-accent underline">land</a> and
+              <strong className="text-black">Land:</strong> Redevelopment <a href="/commercial/land-development" className="text-accent underline">land</a> and
               assemblage opportunities are rare but emerge periodically, particularly in
               transitional areas of Clearwater and along the US-19 corridor where older
               commercial uses are being repositioned for higher-density development.
@@ -306,7 +306,7 @@ export default function PinellasMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Pinellas County CRE — Frequently Asked Questions
+            Pinellas County CRE: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>
@@ -316,13 +316,13 @@ export default function PinellasMarketPage() {
 
       <CTASection
         heading="Looking for CRE in Pinellas County?"
-        body="Barrett Henry can help you navigate this high-demand coastal market — whether you are leasing, buying, selling, or investing."
+        body="Barrett Henry can help you navigate this high-demand coastal market, whether you are leasing, buying, selling, or investing."
         buttonText="Start a Conversation"
         buttonHref="/contact"
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: November 30, 2026</p>
       </div>
     </>
   );

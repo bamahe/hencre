@@ -18,12 +18,12 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Pasco County Commercial Real Estate | Barrett Henry, REMAX Collective",
   description:
-    "Pasco County CRE market — SR 54/56 retail corridor, Wesley Chapel growth, I-75 industrial expansion. Barrett Henry, Broker Associate at REMAX Collective. Call (813) 733-7907.",
+    "Pasco County CRE market: SR 54/56 retail corridor, Wesley Chapel growth, I-75 industrial expansion. Barrett Henry, Broker Associate at REMAX Collective. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/pasco" },
   openGraph: {
     title: "Pasco County Commercial Real Estate | Barrett Henry, REMAX Collective",
     description:
-      "Explore Pasco County's booming CRE market — Wesley Chapel, SR 54/56 retail, and I-75 industrial growth.",
+      "Explore Pasco County's booming CRE market: Wesley Chapel, SR 54/56 retail, and I-75 industrial growth.",
     url: "https://hencre.com/markets/pasco",
   },
 };
@@ -77,7 +77,7 @@ const schema = {
       email: "barrett@hencre.com",
       url: "https://hencre.com/markets/pasco",
       areaServed: { "@type": "AdministrativeArea", name: "Pasco County, Florida" },
-      employee: { "@type": "Person", name: "Barrett Henry", jobTitle: "Broker Associate" },
+      employee: { "@type": "Person", name: "Barrett Henry", jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame" },
     },
     {
       "@type": "Service",
@@ -113,7 +113,7 @@ export default function PascoMarketPage() {
 
       <Hero
         title="Pasco County Commercial Real Estate"
-        subtitle="Florida's growth frontier — where rooftops meet retail, and new corridors are being built from the ground up along SR 54, SR 56, I-75, and the Suncoast Parkway."
+        subtitle="Florida's growth frontier: where rooftops meet retail, and new corridors are being built from the ground up along SR 54, SR 56, I-75, and the Suncoast Parkway."
         ctaText="Discuss Your CRE Goals"
         ctaHref="#lead-form"
       />
@@ -127,7 +127,7 @@ export default function PascoMarketPage() {
               Pasco County sits on the northern edge of the <a href="/markets/hillsborough" className="text-accent underline">Tampa Bay metro</a> and has emerged as one
               of the most dynamic growth markets in Florida. The county&apos;s transformation from
               a largely rural area to a suburban commercial hub has been driven by massive
-              residential development — particularly in the Wesley Chapel and Wiregrass corridors —
+              residential development, particularly in the Wesley Chapel and Wiregrass corridors,
               which has pulled national retailers, restaurant groups, healthcare systems, and
               service businesses into the market at an accelerating pace. Read more about <a href="/blog/pasco-county-commercial-development-2026" className="text-accent underline">Pasco County commercial development trends</a>.
             </p>
@@ -137,7 +137,7 @@ export default function PascoMarketPage() {
               of I-75, along the Suncoast Parkway, and in unincorporated areas between Zephyrhills
               and Dade City. That land availability, combined with lower per-acre costs than
               <a href="/markets/hillsborough" className="text-accent underline"> Hillsborough</a>, makes Pasco especially attractive for developers and end-users who
-              need scale — whether for a 50,000-square-foot retail center or a large-format
+              need scale, whether for a 50,000-square-foot retail center or a large-format
               industrial building.
             </p>
             <p>
@@ -168,21 +168,21 @@ export default function PascoMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Key CRE Corridors and Districts</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">SR 54 / SR 56 Retail Corridor</strong> — This
+              <strong className="text-black">SR 54 / SR 56 Retail Corridor:</strong> This
               east-west corridor is the commercial spine of eastern Pasco. Anchored by The
               Shops at Wiregrass and the Tampa Premium Outlets, it attracts national <a href="/commercial/retail-space" className="text-accent underline">retailers</a>,
               quick-service restaurants, and service-oriented businesses. New retail pads near
               I-75 interchanges and along SR 56 toward Zephyrhills continue to come to market.
             </p>
             <p>
-              <strong className="text-black">Wesley Chapel / Wiregrass</strong> — The fastest-growing
+              <strong className="text-black">Wesley Chapel / Wiregrass:</strong> The fastest-growing
               submarket in the county and one of the most active <a href="/blog/wesley-chapel-commercial-real-estate-2026" className="text-accent underline">Wesley Chapel commercial real estate</a> corridors in Florida. Master-planned communities have created the rooftop density
               needed to support grocery-anchored centers, medical office campuses, and mixed-use
               town centers. Several new hospital and outpatient campuses have opened here,
               creating additional CRE demand in surrounding areas.
             </p>
             <p>
-              <strong className="text-black">US-19 Corridor (West Pasco)</strong> — The
+              <strong className="text-black">US-19 Corridor (West Pasco):</strong> The
               traditional commercial backbone of western Pasco running through New Port
               Richey, Port Richey, and Hudson. While newer than the east-side boom, this
               corridor sees steady demand from medical office users, auto-related businesses,
@@ -191,7 +191,7 @@ export default function PascoMarketPage() {
               buyers seeking below-market basis with upside through repositioning.
             </p>
             <p>
-              <strong className="text-black">I-75 Industrial Zone</strong> — <a href="/commercial/industrial-warehouse" className="text-accent underline">Industrial parks</a>
+              <strong className="text-black">I-75 Industrial Zone:</strong> <a href="/commercial/industrial-warehouse" className="text-accent underline">Industrial parks</a>
               near the I-75 / SR 52 and I-75 / SR 54 interchanges are attracting light
               manufacturing, distribution, and contractor-services tenants. The area benefits
               from proximity to both the Tampa core and the growing population centers in
@@ -217,26 +217,26 @@ export default function PascoMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Active Property Types</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">Retail</strong> — The dominant asset class in Pasco,
+              <strong className="text-black">Retail:</strong> The dominant asset class in Pasco,
               driven by rapid residential growth. National and regional retailers are actively
               seeking <a href="/commercial/retail-space" className="text-accent underline">pad sites and inline space</a> in high-traffic centers along SR 54/56 and
               near I-75 interchanges.
             </p>
             <p>
-              <strong className="text-black">Medical Office</strong> — Healthcare systems are
+              <strong className="text-black">Medical Office:</strong> Healthcare systems are
               expanding into Pasco to serve the growing and aging population. New outpatient
               campuses, urgent care centers, and specialty medical offices are opening across
               the county.
             </p>
             <p>
-              <strong className="text-black">Industrial &amp; Flex</strong> — Growing demand
+              <strong className="text-black">Industrial &amp; Flex:</strong> Growing demand
               from distribution, trades-oriented businesses, and light manufacturing. Available
               land near I-75 makes new development feasible, though spec construction is still
               measured. Understanding <a href="/insights/what-is-a-cap-rate" className="text-accent underline">cap rates</a> for industrial properties is important
               when evaluating these opportunities.
             </p>
             <p>
-              <strong className="text-black">Land</strong> — Entitled and pre-entitled <a href="/commercial/land-development" className="text-accent underline">commercial
+              <strong className="text-black">Land:</strong> Entitled and pre-entitled <a href="/commercial/land-development" className="text-accent underline">commercial
               land</a> is one of the most active asset types in Pasco. Developers and end-users
               acquire parcels along growth corridors to build retail centers, medical campuses,
               and industrial facilities.
@@ -290,7 +290,7 @@ export default function PascoMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Pasco County CRE — Frequently Asked Questions
+            Pasco County CRE: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>
@@ -306,7 +306,7 @@ export default function PascoMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: November 30, 2026</p>
       </div>
     </>
   );

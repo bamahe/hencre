@@ -12,7 +12,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Orange County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Orange County, FL -- Orlando, Lake Nona, International Drive, Maitland Center, and Sand Lake Road. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Orange County, FL: Orlando, Lake Nona, International Drive, Maitland Center, and Sand Lake Road. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/orange" },
   openGraph: {
     title: "Orange County Commercial Real Estate | HenCRE",
@@ -43,12 +43,12 @@ const faqItems = [
   {
     question: "How does Orange County compare to neighboring Seminole and Osceola counties?",
     answer:
-      "Orange County is the core -- the largest population base, the most diverse commercial inventory, and the deepest institutional investment. Seminole County (north) is a more established suburban office market centered on Lake Mary/Heathrow. Osceola County (south) is tourism-heavy, dominated by hotel, retail, and hospitality commercial near Disney and US-192. For investors, Orange County offers the broadest asset types and most liquidity; for operators, specific submarkets within Orange vary dramatically in character and demand profile.",
+      "Orange County is the core, with the largest population base, the most diverse commercial inventory, and the deepest institutional investment. Seminole County (north) is a more established suburban office market centered on Lake Mary/Heathrow. Osceola County (south) is tourism-heavy, dominated by hotel, retail, and hospitality commercial near Disney and US-192. For investors, Orange County offers the broadest asset types and most liquidity; for operators, specific submarkets within Orange vary dramatically in character and demand profile.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in Orange County?",
     answer:
-      "Barrett operates a statewide Florida commercial practice from his Tampa Bay base as a Broker Associate at REMAX Collective. For Orange County assignments, he provides honest market context, connects clients with qualified Central Florida operators and lenders, and handles statewide investment strategies that include Orlando-area assets. Complex Central Florida transactions often involve local specialists he can introduce -- his value is Florida-wide context and 23+ years of commercial real estate experience behind every conversation.",
+      "Barrett operates a statewide Florida commercial practice from his Tampa Bay base as a Broker Associate at REMAX Collective. For Orange County assignments, he provides honest market context, connects clients with qualified Central Florida operators and lenders, and handles statewide investment strategies that include Orlando-area assets. Complex Central Florida transactions often involve local specialists he can introduce, bringing Florida-wide context and 23+ years of commercial real estate experience behind every conversation.",
   },
 ];
 
@@ -65,13 +65,13 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Orange County, FL",
+      name: "Commercial Real Estate Services: Orange County, FL",
       description:
         "Commercial real estate brokerage in Orange County, Florida. Hospitality, office, medical, industrial, and retail from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         email: "barrett@hencre.com",
         telephone: "+18137337907",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Orange County Commercial Real Estate"
-        subtitle="Florida&apos;s most populous county is the Orlando metro CRE hub -- hospitality, medical, office, logistics, and retail all converge here. Barrett Henry, REMAX Collective."
+        subtitle="Florida&apos;s most populous county is the Orlando metro CRE hub, where hospitality, medical, office, logistics, and retail all converge. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -124,7 +124,7 @@ export default function Page() {
         <section className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-10 not-prose">
           <h2 className="text-lg font-semibold text-blue-900 mb-2">Quick Answer: What defines Orange County&apos;s commercial real estate market?</h2>
           <p className="text-blue-800 text-sm leading-relaxed">
-            Orange County is the economic center of Florida&apos;s Orlando metro -- home to Walt Disney World, Universal Studios,
+            Orange County is the economic center of Florida&apos;s Orlando metro, home to Walt Disney World, Universal Studios,
             SeaWorld, MCO (Orlando International Airport), and Lake Nona Medical City. Commercial real estate spans hospitality,
             suburban office, medical, logistics, and retail across a diverse mix of submarkets from International Drive to
             Maitland Center to fast-growing Horizon West. It is the most liquid and commercially diverse market in Central Florida.
@@ -136,7 +136,7 @@ export default function Page() {
           <p>
             With over 1.4 million residents and the most-visited tourism destination in the United States, Orange County
             commands one of Florida&apos;s most dynamic and diverse commercial real estate markets. The county&apos;s economic
-            base is deliberately diversified -- tourism and hospitality anchor one end; healthcare, technology, aerospace,
+            base is deliberately diversified: tourism and hospitality anchor one end; healthcare, technology, aerospace,
             and financial services anchor the other. This mix insulates the market from single-sector downturns and generates
             sustained demand across all property types.
           </p>
@@ -151,8 +151,8 @@ export default function Page() {
           </div>
           <p>
             Major employers include Disney, Universal, AdventHealth, Orlando Health, Lockheed Martin, and a growing technology
-            sector drawn by University of Central Florida graduates and the region&apos;s quality of life. MCO -- one of the
-            nation&apos;s top 10 busiest airports -- creates a logistics and commercial services layer that reinforces the
+            sector drawn by University of Central Florida graduates and the region&apos;s quality of life. MCO, one of the
+            nation&apos;s top 10 busiest airports, creates a logistics and commercial services layer that reinforces the
             airport corridor from the Beachline east to Lake Nona. Compare this depth with the more focused markets in
             <Link href="/markets/polk"> Polk County</Link> to the west or <Link href="/markets/brevard"> Brevard County</Link> to
             the east, and Orange County&apos;s scale becomes immediately apparent.
@@ -257,7 +257,7 @@ export default function Page() {
 
           <h3>Population Growth and Suburban Expansion</h3>
           <p>
-            Orange County&apos;s western suburbs -- Horizon West, Winter Garden, and Ocoee -- are among the fastest-growing
+            Orange County&apos;s western suburbs, including Horizon West, Winter Garden, and Ocoee, are among the fastest-growing
             residential markets in the US, driving demand for <Link href="/commercial/retail-space">neighborhood retail</Link>,
             medical office, and light industrial. The county&apos;s population growth rate consistently outpaces Florida&apos;s
             already strong statewide average, and the residential pipeline sustains commercial demand for the next decade.
@@ -310,11 +310,11 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Orange County?"
-        body="Barrett Henry brings statewide Florida context and 23+ years of commercial real estate experience to every Orange County assignment -- hospitality, medical office, suburban office, industrial, and investment sales."
+        body="Barrett Henry brings statewide Florida context and 23+ years of commercial real estate experience to every Orange County assignment: hospitality, medical office, suburban office, industrial, and investment sales."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

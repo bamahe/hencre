@@ -12,7 +12,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Seminole County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Seminole County, FL -- Lake Mary, Altamonte Springs, Sanford, and the I-4 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Seminole County, FL: Lake Mary, Altamonte Springs, Sanford, and the I-4 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/seminole" },
   openGraph: {
     title: "Seminole County Commercial Real Estate | HenCRE",
@@ -33,17 +33,17 @@ const faqItems = [
   {
     question: "What are the most active commercial areas in Seminole County?",
     answer:
-      "Lake Mary and Heathrow are the county&apos;s premier office submarket -- home to Class A corporate campuses and the most established suburban office parks north of downtown Orlando. Altamonte Springs along SR-436 and US-436 is the county&apos;s retail anchor with the Altamonte Mall, power centers, and restaurant corridors. Sanford&apos;s historic downtown has seen active mixed-use redevelopment, and the SFB airport corridor supports logistics and light industrial uses. Oviedo and Winter Springs are growing suburban nodes with retail and medical office demand following new residential development.",
+      "Lake Mary and Heathrow are the county&apos;s premier office submarket, home to Class A corporate campuses and the most established suburban office parks north of downtown Orlando. Altamonte Springs along SR-436 and US-436 is the county&apos;s retail anchor with the Altamonte Mall, power centers, and restaurant corridors. Sanford&apos;s historic downtown has seen active mixed-use redevelopment, and the SFB airport corridor supports logistics and light industrial uses. Oviedo and Winter Springs are growing suburban nodes with retail and medical office demand following new residential development.",
   },
   {
     question: "What property types are most active in Seminole County?",
     answer:
-      "Corporate and Class A office in Lake Mary/Heathrow leads the market. Retail -- from neighborhood strip centers to power centers -- is active along SR-436, US-17-92, and SR-434. Medical office has grown near AdventHealth hospital campuses. Light industrial and flex space near SFB and along SR-417 (Central Florida GreeneWay) serves logistics and technology users. Multifamily in Altamonte Springs and Lake Mary reflects the county&apos;s strong residential demand.",
+      "Corporate and Class A office in Lake Mary/Heathrow leads the market. Retail, from neighborhood strip centers to power centers, is active along SR-436, US-17-92, and SR-434. Medical office has grown near AdventHealth hospital campuses. Light industrial and flex space near SFB and along SR-417 (Central Florida GreeneWay) serves logistics and technology users. Multifamily in Altamonte Springs and Lake Mary reflects the county&apos;s strong residential demand.",
   },
   {
     question: "How does Seminole County compare to Orange County for office investment?",
     answer:
-      "Seminole County offers established, high-quality suburban office product at generally lower price points than downtown Orlando or Sand Lake Road. Lake Mary and Heathrow attract similar corporate tenants -- financial services, defense contractors, engineering firms -- but in a more suburban, campus-style environment. Vacancy in Lake Mary office parks has historically been lower than the broader Orlando metro, reflecting strong tenant retention from companies that value the I-4 access and the county&apos;s excellent school system for employee recruitment.",
+      "Seminole County offers established, high-quality suburban office product at generally lower price points than downtown Orlando or Sand Lake Road. Lake Mary and Heathrow attract similar corporate tenants, including financial services, defense contractors, and engineering firms, in a more suburban, campus-style environment. Vacancy in Lake Mary office parks has historically been lower than the broader Orlando metro, reflecting strong tenant retention from companies that value the I-4 access and the county&apos;s excellent school system for employee recruitment.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in Seminole County?",
@@ -65,13 +65,13 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Seminole County, FL",
+      name: "Commercial Real Estate Services: Seminole County, FL",
       description:
         "Commercial real estate brokerage in Seminole County, Florida. Office parks, retail, industrial, and medical from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         email: "barrett@hencre.com",
         telephone: "+18137337907",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -126,8 +126,8 @@ export default function Page() {
           <p className="text-blue-800 text-sm leading-relaxed">
             Seminole County is an affluent Orlando suburb with the region&apos;s most established suburban office parks
             (Lake Mary/Heathrow), a strong retail base along SR-436 and US-17-92, and growing industrial demand near
-            Sanford/Orlando International Airport (SFB). Its demographics -- among the highest median household incomes
-            in Central Florida -- make it a reliable market for office, medical, and upscale retail.
+            Sanford/Orlando International Airport (SFB). Its demographics, among the highest median household incomes
+            in Central Florida, make it a reliable market for office, medical, and upscale retail.
           </p>
         </section>
 
@@ -136,7 +136,7 @@ export default function Page() {
           <p>
             Seminole County sits on the I-4 corridor north of Orange County, connecting the Orlando metro to Volusia
             County and Daytona Beach. It is smaller and more cohesive than its neighbor to the south, with a character
-            distinctly suburban and corporate -- best exemplified by the Lake Mary/Heathrow office park corridor, which
+            distinctly suburban and corporate, best exemplified by the Lake Mary/Heathrow office park corridor, which
             has attracted multinational corporate operations for decades. Mitsubishi Power Americas, engineering firms,
             defense contractors, and financial services companies have established significant presence here, drawn by
             the I-4 and SR-417 (Central Florida GreeneWay) access, the quality of life, and the county&apos;s school system.
@@ -154,7 +154,7 @@ export default function Page() {
             Beyond the Lake Mary office corridor, Seminole County&apos;s commercial landscape is defined by the SR-436
             retail spine through Altamonte Springs and Casselberry, the Sanford SFB airport logistics zone, and growing
             suburban nodes in Oviedo and Winter Springs. Compare this to the larger but more fragmented <Link href="/markets/orange">
-            Orange County</Link> market, and Seminole&apos;s advantage is clarity -- the demand drivers here are more
+            Orange County</Link> market, and Seminole&apos;s advantage is clarity: the demand drivers here are more
             concentrated and easier to underwrite.
           </p>
         </section>
@@ -230,7 +230,7 @@ export default function Page() {
 
           <h3>I-4 Corridor Connectivity</h3>
           <p>
-            Seminole County sits at the midpoint of the I-4 corridor between Tampa and Daytona Beach -- a strategic
+            Seminole County sits at the midpoint of the I-4 corridor between Tampa and Daytona Beach, a strategic
             position that makes it accessible from both coasts and central to the statewide Florida market. The SR-417
             (Central Florida GreeneWay) adds a beltway option that connects <Link href="/markets/orange">Orange County</Link>,
             <Link href="/markets/osceola"> Osceola</Link>, and <Link href="/markets/volusia"> Volusia County</Link> without
@@ -299,11 +299,11 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Seminole County?"
-        body="Barrett Henry brings 23+ years of commercial real estate experience and statewide Florida context to every Seminole County assignment -- office, retail, industrial, and investment sales."
+        body="Barrett Henry brings 23+ years of commercial real estate experience and statewide Florida context to every Seminole County assignment: office, retail, industrial, and investment sales."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

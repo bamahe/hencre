@@ -12,7 +12,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Volusia County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Volusia County, FL -- Daytona Beach, Port Orange, Ormond Beach, DeLand, and Deltona. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Volusia County, FL: Daytona Beach, Port Orange, Ormond Beach, DeLand, and Deltona. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/volusia" },
   openGraph: {
     title: "Volusia County Commercial Real Estate | HenCRE",
@@ -28,7 +28,7 @@ const faqItems = [
   {
     question: "What drives commercial real estate demand in Volusia County?",
     answer:
-      "Volusia County has multiple commercial demand drivers. Daytona Beach generates tourism-driven hospitality, retail, and food-and-beverage demand around the Daytona International Speedway (NASCAR headquarters), Bike Week, Biketoberfest, and beach tourism. Deltona -- the county&apos;s most populous city -- benefits from its position near the I-4/I-95 interchange for logistics demand. DeLand anchors county government and healthcare services. Port Orange and Ormond Beach are more residential suburban markets with retail and medical office demand. Daytona Beach International Airport supports aviation-related commercial.",
+      "Volusia County has multiple commercial demand drivers. Daytona Beach generates tourism-driven hospitality, retail, and food-and-beverage demand around the Daytona International Speedway (NASCAR headquarters), Bike Week, Biketoberfest, and beach tourism. Deltona, the county&apos;s most populous city, benefits from its position near the I-4/I-95 interchange for logistics demand. DeLand anchors county government and healthcare services. Port Orange and Ormond Beach are more residential suburban markets with retail and medical office demand. Daytona Beach International Airport supports aviation-related commercial.",
   },
   {
     question: "What are the most active commercial areas in Volusia County?",
@@ -38,12 +38,12 @@ const faqItems = [
   {
     question: "Is Daytona Beach a good market for commercial real estate investment?",
     answer:
-      "Daytona Beach rewards investors who understand the event-cycle nature of its economy. Bike Week (March), Biketoberfest (October), Daytona 500 week (February), and the summer beach season create predictable peak demand cycles. Hospitality and tourist retail assets calibrated to these events can perform well. The more interesting investment opportunity may be in Port Orange and Ormond Beach suburban commercial -- more stable, more residential-demand-driven, and less exposed to the volatility of the tourism-dependent Daytona core. The I-4/I-95 junction near Deltona also creates industrial demand that trades at lower prices than the Tampa Bay or Orlando corridors.",
+      "Daytona Beach rewards investors who understand the event-cycle nature of its economy. Bike Week (March), Biketoberfest (October), Daytona 500 week (February), and the summer beach season create predictable peak demand cycles. Hospitality and tourist retail assets calibrated to these events can perform well. The more interesting investment opportunity may be in Port Orange and Ormond Beach suburban commercial, which is more stable, more residential-demand-driven, and less exposed to the volatility of the tourism-dependent Daytona core. The I-4/I-95 junction near Deltona also creates industrial demand that trades at lower prices than the Tampa Bay or Orlando corridors.",
   },
   {
     question: "How does Volusia County compare to Flagler County as an investment market?",
     answer:
-      "Flagler County (Palm Coast) to the north is a higher-growth residential market that is pulling commercial development through suburban formation -- similar to what Lake County experienced a decade ago. Volusia County is more mature, with more existing commercial inventory but also more mixed asset quality. Daytona Beach has some of the most distinctive tourism-driven commercial in the state; the inland and suburban markets (Port Orange, Ormond Beach, DeLand) are more conventional suburban CRE. Flagler offers earlier-stage land opportunity; Volusia offers more depth and inventory diversity.",
+      "Flagler County (Palm Coast) to the north is a higher-growth residential market that is pulling commercial development through suburban formation, similar to what Lake County experienced a decade ago. Volusia County is more mature, with more existing commercial inventory but also more mixed asset quality. Daytona Beach has some of the most distinctive tourism-driven commercial in the state; the inland and suburban markets (Port Orange, Ormond Beach, DeLand) are more conventional suburban CRE. Flagler offers earlier-stage land opportunity; Volusia offers more depth and inventory diversity.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in Volusia County?",
@@ -65,13 +65,13 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Volusia County, FL",
+      name: "Commercial Real Estate Services: Volusia County, FL",
       description:
         "Commercial real estate brokerage in Volusia County, Florida. Hospitality, retail, industrial, healthcare, and investment from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         email: "barrett@hencre.com",
         telephone: "+18137337907",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Volusia County Commercial Real Estate"
-        subtitle="From Daytona Beach motorsport and beach tourism to Deltona&apos;s I-4 logistics corridor and Port Orange suburban retail -- Volusia County offers commercial real estate across a broad range of property types and demand drivers. Barrett Henry, REMAX Collective."
+        subtitle="From Daytona Beach motorsport and beach tourism to Deltona&apos;s I-4 logistics corridor and Port Orange suburban retail, Volusia County offers commercial real estate across a broad range of property types and demand drivers. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -128,7 +128,7 @@ export default function Page() {
             anchors the hospitality and event-driven retail segment; Deltona near I-4/I-95 anchors the logistics and
             industrial demand; Port Orange and Ormond Beach anchor the stable suburban retail and medical corridor.
             DeLand is an inland market experiencing active downtown redevelopment. Understanding which submarket you are
-            evaluating is essential -- Daytona tourist commercial and Port Orange suburban retail are completely different
+            evaluating is essential: Daytona tourist commercial and Port Orange suburban retail are completely different
             risk profiles.
           </p>
         </section>
@@ -137,7 +137,7 @@ export default function Page() {
           <h2>Volusia County Commercial Real Estate Market Overview</h2>
           <p>
             Volusia County stretches from the Atlantic coast at Daytona Beach westward to Deltona on the I-4 corridor
-            -- a geographic range that encompasses genuinely different commercial markets within a single county. The
+            , a geographic range that encompasses genuinely different commercial markets within a single county. The
             coastal Daytona Beach market is shaped by the Daytona International Speedway (NASCAR&apos;s headquarters and
             Daytona 500 host), Bike Week, beach tourism, and Daytona Beach International Airport. The western Deltona
             market benefits from the I-4/I-95 interchange, which creates logistics access between Orlando, Jacksonville,
@@ -154,7 +154,7 @@ export default function Page() {
           </div>
           <p>
             Between those poles, Port Orange and Ormond Beach offer the most conventional suburban commercial profile in
-            the county -- strong demographics, established retail corridors, healthcare infrastructure, and predictable
+            the county, with strong demographics, established retail corridors, healthcare infrastructure, and predictable
             necessity-driven demand. DeLand&apos;s inland market has seen renewed investment driven by Stetson University,
             downtown revitalization, and its position as a commuter alternative for Orlando workers. Compare Volusia&apos;s
             market diversity to the more focused tourist corridor in <Link href="/markets/osceola">Osceola County</Link> or
@@ -296,7 +296,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Volusia County?"

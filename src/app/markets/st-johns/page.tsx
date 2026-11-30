@@ -12,12 +12,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "St. Johns County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in St. Johns County, FL -- St. Augustine, Nocatee, Ponte Vedra Beach, and the CR-210 growth corridor. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in St. Johns County, FL: St. Augustine, Nocatee, Ponte Vedra Beach, and the CR-210 growth corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/st-johns" },
   openGraph: {
     title: "St. Johns County Commercial Real Estate | HenCRE",
     description:
-      "St. Johns County is Florida&apos;s fastest-growing large county -- historic St. Augustine tourism, Nocatee residential growth, and Ponte Vedra upscale retail. Barrett Henry, REMAX Collective.",
+      "St. Johns County is Florida&apos;s fastest-growing large county, with historic St. Augustine tourism, Nocatee residential growth, and Ponte Vedra upscale retail. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/st-johns",
     siteName: "HenCRE",
     type: "article",
@@ -28,22 +28,22 @@ const faqItems = [
   {
     question: "What drives commercial real estate demand in St. Johns County?",
     answer:
-      "St. Johns County has ranked as Florida&apos;s fastest-growing large county by percentage for several consecutive years. The primary driver is Jacksonville spillover -- high-income households relocating south from Duval County seeking top-ranked schools, lower density, and newer housing. Nocatee, one of the nation&apos;s best-selling master-planned communities, has generated sustained retail and service commercial demand along the CR-210 corridor. Historic St. Augustine anchors a year-round tourism economy that drives hospitality, restaurant, and specialty retail demand distinct from any other Florida coastal market. Ponte Vedra Beach and the A1A corridor attract upscale retail, professional services, and medical office serving high-income residential.",
+      "St. Johns County has ranked as Florida&apos;s fastest-growing large county by percentage for several consecutive years. The primary driver is Jacksonville spillover, with high-income households relocating south from Duval County seeking top-ranked schools, lower density, and newer housing. Nocatee, one of the nation&apos;s best-selling master-planned communities, has generated sustained retail and service commercial demand along the CR-210 corridor. Historic St. Augustine anchors a year-round tourism economy that drives hospitality, restaurant, and specialty retail demand distinct from any other Florida coastal market. Ponte Vedra Beach and the A1A corridor attract upscale retail, professional services, and medical office serving high-income residential.",
   },
   {
     question: "What are the most active commercial areas in St. Johns County?",
     answer:
-      "The CR-210 corridor (Nocatee area) between I-95 and the St. Johns River is the county&apos;s fastest-growing commercial corridor -- major retail anchors, medical office, restaurants, and service commercial following Nocatee&apos;s residential buildout. US-1 through St. Augustine and the historic district support tourism hospitality and specialty retail year-round. The A1A/Ponte Vedra Beach corridor has high-end retail, professional services, and golf-adjacent commercial. The World Golf Village area on SR-16 near I-95 supports hospitality and golf-tourism retail. The US-1 corridor south of St. Augustine toward Flagler County is an emerging logistics and light industrial corridor.",
+      "The CR-210 corridor (Nocatee area) between I-95 and the St. Johns River is the county&apos;s fastest-growing commercial corridor: major retail anchors, medical office, restaurants, and service commercial following Nocatee&apos;s residential buildout. US-1 through St. Augustine and the historic district support tourism hospitality and specialty retail year-round. The A1A/Ponte Vedra Beach corridor has high-end retail, professional services, and golf-adjacent commercial. The World Golf Village area on SR-16 near I-95 supports hospitality and golf-tourism retail. The US-1 corridor south of St. Augustine toward Flagler County is an emerging logistics and light industrial corridor.",
   },
   {
     question: "What property types perform best in St. Johns County?",
     answer:
-      "Necessity retail and service commercial along CR-210 and US-1 in the Nocatee growth zone is the county&apos;s most active category -- strip centers, medical offices, fast food, and professional services following rooftop growth. Hospitality and tourism retail in historic St. Augustine is stable and durable -- the oldest city in the United States generates consistent leisure travel demand regardless of broader economic conditions. Upscale restaurant and retail in Ponte Vedra Beach serves one of the highest-income demographic concentrations in Northeast Florida. Medical office near Flagler Hospital and new healthcare campuses along the growth corridors is expanding with the residential base. Commercial land at developing intersections along CR-210 and I-95 is the county&apos;s primary early-entry opportunity.",
+      "Necessity retail and service commercial along CR-210 and US-1 in the Nocatee growth zone is the county&apos;s most active category: strip centers, medical offices, fast food, and professional services following rooftop growth. Hospitality and tourism retail in historic St. Augustine is stable and durable, as the oldest city in the United States generates consistent leisure travel demand regardless of broader economic conditions. Upscale restaurant and retail in Ponte Vedra Beach serves one of the highest-income demographic concentrations in Northeast Florida. Medical office near Flagler Hospital and new healthcare campuses along the growth corridors is expanding with the residential base. Commercial land at developing intersections along CR-210 and I-95 is the county&apos;s primary early-entry opportunity.",
   },
   {
     question: "How does St. Johns County compare to Flagler County as an investment market?",
     answer:
-      "St. Johns County is more mature than Flagler County, with the Nocatee corridor already generating institutional-scale retail demand, while Flagler County (Palm Coast) is still in an earlier residential formation stage. Both markets benefit from I-95 connectivity and Northeast Florida population growth. St. Johns has a more diverse commercial profile -- combining historic tourism, upscale coastal retail, and growth-stage suburban commercial in a single county. Flagler offers lower land basis and earlier-stage opportunity for investors willing to wait for commercial formation. For buyers seeking existing cash-flowing commercial assets, St. Johns has more inventory; for land and development, Flagler County offers more opportunity at lower entry cost.",
+      "St. Johns County is more mature than Flagler County, with the Nocatee corridor already generating institutional-scale retail demand, while Flagler County (Palm Coast) is still in an earlier residential formation stage. Both markets benefit from I-95 connectivity and Northeast Florida population growth. St. Johns has a more diverse commercial profile, combining historic tourism, upscale coastal retail, and growth-stage suburban commercial in a single county. Flagler offers lower land basis and earlier-stage opportunity for investors willing to wait for commercial formation. For buyers seeking existing cash-flowing commercial assets, St. Johns has more inventory; for land and development, Flagler County offers more opportunity at lower entry cost.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in St. Johns County?",
@@ -65,13 +65,13 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- St. Johns County, FL",
+      name: "Commercial Real Estate Services: St. Johns County, FL",
       description:
         "Commercial real estate brokerage in St. Johns County, Florida. Retail, hospitality, medical office, and land from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         email: "barrett@hencre.com",
         telephone: "+18137337907",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -127,7 +127,7 @@ export default function Page() {
             St. Johns County runs three commercial economies simultaneously: historic St. Augustine&apos;s year-round tourism,
             Nocatee&apos;s rapid residential-driven suburban commercial formation, and Ponte Vedra Beach&apos;s upscale coastal
             retail and professional services. It is the fastest-growing large county in Florida, which means commercial
-            formation is happening faster here than almost anywhere else in the state -- creating both early-entry land
+            formation is happening faster here than almost anywhere else in the state, creating both early-entry land
             opportunity and stable existing-inventory demand.
           </p>
         </section>
@@ -137,11 +137,11 @@ export default function Page() {
           <p>
             St. Johns County occupies a unique position in Florida&apos;s commercial real estate landscape as a county where
             three completely distinct commercial economies coexist within one political boundary. The northern corridor
-            adjacent to Duval County is a high-growth residential market where Nocatee -- consistently one of the
-            nation&apos;s best-selling master-planned communities -- has generated suburban commercial formation at a pace
+            adjacent to Duval County is a high-growth residential market where Nocatee, consistently one of the
+            nation&apos;s best-selling master-planned communities, has generated suburban commercial formation at a pace
             that rivals markets twice its population. The central corridor around St. Augustine is anchored by the oldest
             city in the United States, generating durable year-round tourism demand for hospitality, specialty retail,
-            and food-and-beverage. The coastal A1A corridor through Ponte Vedra Beach represents a third economy entirely --
+            and food-and-beverage. The coastal A1A corridor through Ponte Vedra Beach represents a third economy entirely,
             one of the wealthiest ZIP codes in Northeast Florida, driving upscale retail, professional services, and
             golf-adjacent commercial.
           </p>
@@ -158,8 +158,8 @@ export default function Page() {
             What makes St. Johns County unusual among Florida growth markets is the quality of the residential base
             driving commercial demand. The county consistently ranks at or near the top of Florida counties for median
             household income, school quality, and in-migration from high-earning Jacksonville professionals. Compare
-            this demographic profile to <Link href="/markets/flagler">Flagler County</Link> to the south -- which is
-            growing rapidly from a lower base -- and the difference in commercial demand quality is significant.
+            this demographic profile to <Link href="/markets/flagler">Flagler County</Link> to the south, which is
+            growing rapidly from a lower base, and the difference in commercial demand quality is significant.
             St. Johns buyers and tenants carry more purchasing power, which supports medical office, upscale retail,
             and professional services at price points that suburban Florida markets rarely see.
           </p>
@@ -238,7 +238,7 @@ export default function Page() {
           <p>
             St. Johns County has been a top-five fastest-growing large county in Florida for several consecutive years,
             driven by high-income Jacksonville professionals relocating south for school quality, lower density, and
-            newer housing. That residential formation -- particularly in Nocatee -- is the engine behind the county&apos;s
+            newer housing. That residential formation, particularly in Nocatee, is the engine behind the county&apos;s
             commercial development activity. For investors in <Link href="/commercial/retail-space">retail</Link> or
             medical office, tracking residential permitting in Nocatee and the CR-210 corridor is the clearest forward
             demand signal available.
@@ -251,7 +251,7 @@ export default function Page() {
             less correlated to weather cycles. Hospitality assets in the historic district and the A1A beachside
             corridor benefit from this consistent visitation pattern. Compare St. Augustine&apos;s tourism base to
             the event-driven model in <Link href="/markets/volusia">Volusia County</Link> (Daytona Beach motorsport
-            and Bike Week) and the durability advantage becomes clear -- St. Augustine visitors come every month,
+            and Bike Week) and the durability advantage becomes clear: St. Augustine visitors come every month,
             not just during peak event windows.
           </p>
 
@@ -309,7 +309,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in St. Johns County?"
