@@ -86,7 +86,7 @@ const schema = {
       description:
         "A complete guide to dental office commercial real estate in Tampa Bay in 2026: DSO expansion, NNN cap rates, lease structures, buy vs. lease for practitioners, top submarkets, and how investors can find the best dental NNN opportunities.",
       datePublished: "2026-11-29",
-      dateModified: "2026-11-29",
+      dateModified: "2026-12-01",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

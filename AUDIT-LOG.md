@@ -7392,3 +7392,56 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/lakeland-polk-county-nnn-cap-rate-investor-strategy-2026`
 - Fixed 13 em dashes (-- replacement with commas)
 - Updated dateModified to "2026-11-28"
+
+## Batch 88 -- 2026-12-01
+**Commit:** TBD
+**Focus:** img→Image fixes, author bio standardization across 10 pages
+
+### 1. `/blog/brandon-florida-commercial-real-estate-tenant-investor-guide`
+- Rewrote schema to @graph format with BreadcrumbList, BlogPosting, FAQPage
+- Fixed title to 64 chars: "Brandon, FL Commercial Real Estate 2026: Tenant & Investor Guide"
+- Fixed jobTitle to full credentials format
+- Removed nowtb.com from sameAs
+- Fixed publisher to HenCRE
+- Added dateModified "2026-12-01"
+- Fixed 5 related links (added /blog/ prefix); added 5 new related links (10 total)
+- Added Home breadcrumb
+- Added 10+ inline Link components in article body
+- Replaced img with Image (next/image); fixed alt text
+
+### 2. `/blog/tampa-bay-dental-office-dso-cre-2026`
+- Updated dateModified to "2026-12-01"
+
+### 3. `/blog/clearwater-nnn-investment-strategy-pinellas-2026`
+- Added Image import (next/image)
+- Replaced img with Image in author bio; fixed alt text
+- Fixed jobTitle to full credentials format
+
+### 4. `/blog/brooksville-hernando-county-commercial-real-estate-investor-guide`
+- Added Image import (next/image)
+- Replaced img with Image in author bio; fixed alt text
+
+### 5. `/blog/midtown-tampa-commercial-real-estate-2026`
+- Replaced img with Image in author bio
+
+### 6. `/blog/tampa-hillsborough-commercial-real-estate-guide-2026`
+- Added Image import (next/image)
+- Replaced img with Image in author bio; fixed alt text
+- Fixed jobTitle to full credentials format
+
+### 7. `/blog/winter-haven-polk-county-commercial-real-estate-2026`
+- Added Image import (next/image)
+- Replaced img with Image in author bio; fixed alt text
+- Fixed jobTitle to full credentials format
+
+### 8. `/blog/riverview-fl-retail-leasing-guide`
+- Added Image import (next/image)
+- Replaced img with Image in author bio
+
+### 9. `/blog/tampa-bay-manufacturing-space-cre-2026`
+- Added Image import (next/image)
+- Replaced img with Image in author bio
+
+### 10. `/blog/st-petersburg-commercial-real-estate-2026`
+- Added Image import (next/image)
+- Replaced img with Image in author bio
