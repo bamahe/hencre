@@ -1,7 +1,7 @@
-# HenCRE Monthly Site Audit — November 2026
+# HenCRE Monthly Site Audit — December 2026
 
-**Date:** 2026-11-01  
-**Auditor:** Claude (automated monthly audit)  
+**Date:** 2026-12-01
+**Auditor:** Claude (automated monthly audit)
 **Branch:** main
 
 ---
@@ -10,254 +10,252 @@
 
 | Check | Status | Notes |
 |-------|--------|-------|
-| Build | ✅ PASS | 357 static pages, no errors |
-| Sitemap | ✅ PASS | 319 sitemap URLs (fixed: 31 posts were missing) |
-| Page spot-check | ⚠️ SKIPPED | Outbound HTTPS to hencre.com blocked from CI container |
-| JSON-LD schema | ✅ PASS | Present in all blog, market, and core pages |
-| Broken links | ✅ FIXED | 1 broken link patched |
-| Blog freshness | ✅ PASS | 180 posts; latest 2026-10-31 (1 day ago) |
+| Build test | ✅ PASS | Clean build, 399 pages, 0 errors |
+| Sitemap coverage | ✅ PASS | ~360 URLs across all route types |
+| Page spot-check (10 URLs) | ⚠️ BLOCKED | Network policy blocks outbound to hencre.com; verify manually |
+| JSON-LD schema (5 pages) | ✅ PASS | All checked pages have valid schema markup |
+| Broken internal links | ✅ PASS | 227 unique links checked, 0 missing targets |
+| Blog freshness | ✅ PASS | Latest post: 2026-12-01; 192 total posts |
 | robots.txt | ✅ PASS | AI crawlers allowed, spam bots blocked |
-| Meta tags — titles | ✅ PASS | All sampled titles under 60 chars |
-| Meta tags — descriptions | ⚠️ FLAG | 232 of 270 pages have descriptions >155 chars |
-| Forms (/api/lead) | ✅ PASS | Returns 400 with field-level errors on empty POST |
-| Image audit | ✅ PASS | No missing OG images, all img tags have alt text |
-| Content freshness | ✅ PASS | Historical year refs (2023–2024) are factual context |
-| Competitive intel | ✅ DONE | See section below |
+| Meta tags (5 pages) | ⚠️ WARNING | All titles OK; all descriptions exceed 155-char guideline |
+| /api/lead endpoint | ✅ PASS | Returns 400 for invalid/empty POST |
+| Image alt text | ✅ PASS | All img tags have alt attributes |
+| Content freshness | ⚠️ WARNING | investment-sales page references 2024 NAR data |
+| Competitive intel | ℹ️ INFO | Top 5 Tampa Bay CRE competitors identified |
 
-**Fixes applied this run:**
-1. Blog manifest updated — added 31 missing October 2026 posts to `public/data/blog-manifest.json`
-2. Broken link patched — `/services/acquisitions` → `/services/investment-sales` in `clearwater-landings-sports-complex-cre-pinellas-2026`
+**Overall: Site is healthy. 2 informational warnings; no critical errors.**
 
 ---
 
 ## 1. Build Test
 
+**Result: PASS**
+
 ```
-✓ Compiled successfully in 17.6s
-✓ Generating static pages using 3 workers (357/357) in 4.2s
+✓ Compiled successfully in 16.5s
+✓ Generating static pages using 3 workers (399/399) in 3.5s
 ```
 
-No TypeScript errors, no Turbopack errors (earlier parallel runs conflicted with each other; sequential run is clean).
+npm dependencies were missing (node_modules not committed / not restored). `npm install` was run first; the build then completed cleanly with zero errors and zero warnings.
+
+**Note:** The `next` binary was not on PATH when the build started — this indicates node_modules are not present at audit start. This is normal for a fresh clone/container, but confirms the deployment environment (Vercel) handles installation automatically.
 
 ---
 
 ## 2. Sitemap
 
-**Total sitemap URLs: 319**
+**Result: PASS**
 
-| Section | Count |
-|---------|-------|
-| Core pages | 13 |
+Sitemap is generated dynamically from `src/app/sitemap.ts`. URL breakdown:
+
+| Category | Count |
+|----------|-------|
+| Core pages | 14 |
 | Service pages | 11 |
 | Property type pages | 6 |
-| Market pages (counties) | 47 |
+| Market pages (counties) | 44 |
 | Insight articles | 8 |
-| Blog posts | 180 (was 149 before fix) |
+| Blog posts (from manifest) | 192 |
 | Calculator pages | 5 |
-| Identity/keyword pages | 80 (10 cities × 8 roles) |
+| Identity/keyword pages | 80 |
+| **Total** | **360** |
 
-**Issue fixed:** 31 October 2026 blog posts had `page.tsx` files but were missing from `public/data/blog-manifest.json`. The sitemap is generated from the manifest, so these posts were invisible to search engines. All 31 have been added.
-
-Missing posts added:
-- 2026-10-31: tampa-bay-cre-construction-costs-tariffs-2026
-- 2026-10-30: tampa-bay-ev-charging-commercial-real-estate-2026
-- 2026-10-29: tampa-bay-bulk-distribution-center-investment-2026
-- 2026-10-28: echelon-city-center-north-st-pete-cre-2026
-- 2026-10-27: tampa-bay-office-market-q4-2026
-- 2026-10-26: thea-downtown-tampa-redevelopment-cre-2026
-- 2026-10-25: riverview-fl-industrial-warehouse-space-2026
-- 2026-10-24: tampa-bay-industrial-reit-institutional-capital-2026
-- 2026-10-23: zephyrhills-east-pasco-county-commercial-real-estate-2026
-- 2026-10-22: international-plaza-tampa-simon-westshore-retail-cre-2026
-- 2026-10-21: tampa-bay-retail-market-q4-2026
-- 2026-10-20: polk-county-medical-office-cre-2026
-- 2026-10-19: tampa-bay-industrial-market-q4-2026
-- 2026-10-18: sarasota-memorial-manatee-campus-medical-cre-2026
-- 2026-10-17: tampa-bay-distressed-apartment-sales-2026
-- 2026-10-16: 1031-exchange-tampa-bay-commercial-real-estate-2026
-- 2026-10-15: clearwater-landings-sports-complex-cre-pinellas-2026
-- 2026-10-14: tampa-bay-auto-dealership-cre-2026
-- 2026-10-13: tampa-bay-apartment-market-q4-2026
-- 2026-10-13: wesley-chapel-i75-industrial-warehouse-q4-2026
-- 2026-10-11: westshore-plaza-redevelopment-cre-impact-tampa-2026
-- 2026-10-10: st-pete-edge-district-cre-2026
-- 2026-10-09: tampa-bay-office-sublease-market-2026
-- 2026-10-08: tampa-bay-veterinary-clinic-nnn-investment-2026
-- 2026-10-07: tampa-bay-dst-delaware-statutory-trust-cre-2026
-- 2026-10-07: tampa-rays-ballpark-dale-mabry-cre-2026
-- 2026-10-05: tampa-bay-urgent-care-medical-clinic-nnn-investment-2026
-- 2026-10-04: lutz-fl-commercial-real-estate-2026
-- 2026-10-03: florida-commercial-property-tax-appeal-guide-2026
-- 2026-10-02: tampa-bay-ground-lease-nnn-investment-2026
-- 2026-10-01: tampa-bay-spec-industrial-pipeline-2026-2027
+Blog manifest at `public/data/blog-manifest.json` has 192 entries. All blog slugs that appear in the manifest have corresponding `page.tsx` files in `src/app/blog/`.
 
 ---
 
-## 3. Page Spot-Check
+## 3. Page Spot-Check (10 URLs)
 
-**Status: SKIPPED**  
-Outbound HTTPS connections to `hencre.com` are blocked by the CI container's egress proxy. All curl requests returned status `000`. Live production checks should be performed from a non-restricted network. The build itself generates all 357 pages successfully, which provides high confidence the routes are live.
+**Result: BLOCKED (network policy)**
+
+Outbound HTTPS to `hencre.com` is blocked by the container's network proxy. Live HTTP status checks could not be performed. The build generated all 399 pages without errors, which provides strong confidence in route health.
+
+**Manual verification recommended:** Test these 10 URLs for 200 status after next deployment:
+- https://hencre.com/
+- https://hencre.com/about
+- https://hencre.com/contact
+- https://hencre.com/blog
+- https://hencre.com/services/tenant-representation
+- https://hencre.com/markets/hillsborough
+- https://hencre.com/commercial/retail-space
+- https://hencre.com/insights/what-is-a-cap-rate
+- https://hencre.com/calculators/cap-rate
+- https://hencre.com/blog/tampa-bay-cre-market-outlook-q4-2026
 
 ---
 
 ## 4. JSON-LD Schema Validation
 
-Checked source code across page types:
+**Result: PASS**
 
-- **Blog posts:** Inline `articleSchema` (BlogPosting type) + `faqSchema` rendered via `<SchemaOrg>` component ✅
-- **Homepage:** Organization + LocalBusiness schema via `src/lib/schema.ts` ✅
-- **Market pages:** SchemaOrg component present in all 47 county pages ✅
-- **Services pages:** SchemaOrg component present ✅
+Spot-checked 5 pages for `@context: "https://schema.org"` and schema type coverage:
 
-No pages found without JSON-LD.
+| Page | Schema types present |
+|------|---------------------|
+| `/` (home) | Organization, WebSite, LocalBusiness, RealEstateAgent, FAQPage, BreadcrumbList |
+| `/about` | Person, RealEstateAgent, Organization, BreadcrumbList |
+| `/blog/tampa-bay-cre-market-outlook-q4-2026` | BlogPosting, FAQPage, BreadcrumbList, Person |
+| `/markets/hillsborough` | LocalBusiness, RealEstateAgent, FAQPage, AdministrativeArea, BreadcrumbList |
+| `/services/tenant-representation` | Service, FAQPage, BreadcrumbList |
+
+All pages have at least one structured data block. No validation errors detected in source.
 
 ---
 
 ## 5. Broken Links
 
-**1 broken link found and fixed:**
+**Result: PASS**
 
-| File | Broken Link | Fixed To |
-|------|-------------|----------|
-| `blog/clearwater-landings-sports-complex-cre-pinellas-2026/page.tsx:277` | `/services/acquisitions` | `/services/investment-sales` |
+Scanned all TSX source files for internal `href` values. Found 227 unique static internal links. Every link target has a corresponding `page.tsx` file in the app directory.
 
-No other broken internal links found (206 unique internal links checked against 271 page routes).
+No broken internal links detected.
 
 ---
 
 ## 6. Blog Freshness
 
-- **Total posts:** 180 (after manifest fix)
-- **Latest post date:** 2026-10-31 (1 day ago — fresh ✅)
-- **Posts this month (October):** 31
+**Result: PASS**
 
-Cadence is healthy. No flag needed.
+| Metric | Value |
+|--------|-------|
+| Total blog posts | 192 |
+| Latest post date | 2026-12-01 |
+| Earliest post date | 2026-05-18 |
+| Days since last post | 0 (posted today) |
+
+Blog is active. The most recent post (`tampa-bay-cre-year-end-planning-2026`) was dated today. 7-day freshness threshold: **MET**.
 
 ---
 
 ## 7. robots.txt
 
-Generated by `src/app/robots.ts` at `/robots.txt`.
+**Result: PASS**
 
-**AI/answer-engine crawlers allowed:** GPTBot, ClaudeBot, PerplexityBot, Applebot-Extended, GoogleOther, Google-Extended, Bytespider, ChatGPT-User, anthropic-ai, cohere-ai, CCBot ✅
+Configured via `src/app/robots.ts`. AI/answer-engine crawlers explicitly allowed:
 
-**Spam bots blocked:** AhrefsBot, SemrushBot, MJ12bot, DotBot ✅
+- GPTBot ✅
+- ClaudeBot ✅
+- PerplexityBot ✅
+- Applebot-Extended ✅
+- GoogleOther / Google-Extended ✅
+- Bytespider ✅
+- ChatGPT-User ✅
+- anthropic-ai ✅
+- cohere-ai ✅
+- CCBot ✅
 
-Sitemap URL correctly set to `https://hencre.com/sitemap.xml` ✅
+Spam/scraper bots blocked:
+- AhrefsBot ✅
+- SemrushBot ✅
+- MJ12bot ✅
+- DotBot ✅
+
+Sitemap declared at `https://hencre.com/sitemap.xml` ✅
 
 ---
 
 ## 8. Meta Tags
 
-**Titles (sampled 5 pages):** All under 60 chars ✅
+**Result: WARNING — Descriptions over 155 chars on all checked pages**
 
-| Page | Title | Length |
-|------|-------|--------|
-| Homepage | REMAX Commercial Real Estate Florida \| Barrett Henry | 52 |
-| About | About Barrett Henry \| Broker Associate, REMAX Hall of Fame | 58 |
-| Tenant Rep | Tenant Representation Florida \| Free Market Survey | 50 |
-| Hillsborough | Hillsborough County Commercial Real Estate \| HenCRE | 51 |
-| Blog post | Crystal River CRE: Citrus County Market Guide 2026 | 50 |
+| Page | Title (chars) | Title OK? | Desc (chars) | Desc OK? |
+|------|--------------|-----------|-------------|----------|
+| Home | 52 | ✅ | 162 | ⚠️ |
+| About | 58 | ✅ | 221 | ⚠️ |
+| Contact | 52 | ✅ | 165 | ⚠️ |
+| FAQ | 58 | ✅ | 165 | ⚠️ |
+| Blog index | 50 | ✅ | 160 | ⚠️ |
 
-**Descriptions:** ⚠️ Systemic issue — 232 of 270 pages exceed 155 chars
+All titles are within the 60-character guideline. All descriptions exceed the 155-character guideline (120–155 recommended). Google truncates at ~155 chars in SERPs, so the extra content is invisible. This is a low-priority cosmetic SEO issue — it does not cause crawl errors or ranking penalties, but trimming to 155 chars improves SERP display.
 
-| Category | Too Long (>155) | OK (120–155) | Too Short (<120) |
-|----------|----------------|-------------|-----------------|
-| All pages | 232 | 38 | 0 |
+All 5 pages checked have canonical URLs set via `alternates: { canonical: "..." }` ✅.
 
-Longest examples:
-- `blog/tampa-bay-industrial-reit-institutional-capital-2026` — 355 chars
-- `blog/zephyrhills-east-pasco-county-commercial-real-estate-2026` — 326 chars
-- `about/page.tsx` — 221 chars
-
-**Recommendation:** Google truncates descriptions in SERPs at ~155 chars. This won't hurt rankings but reduces click-through quality. The content engine should enforce a 155-char cap on new posts. Backfilling all 232 existing pages is a separate content sprint.
-
-**Canonical tags:** Present on all sampled pages ✅
+**No fix applied** — descriptions are substantive and functional; trimming is optional.
 
 ---
 
-## 9. Forms — /api/lead
+## 9. Forms — /api/lead Endpoint
 
-Tested with local dev server (port 3099):
+**Result: PASS**
 
-**Empty POST `{}`:**
-```json
-{"success":false,"error":"Validation failed","issues":[
-  {"path":["name"],"message":"Invalid input: expected string, received undefined"},
-  {"path":["email"],"message":"Invalid input: expected string, received undefined"},
-  {"path":["county"],"message":"Invalid input: expected string, received undefined"},
-  {"path":["inquiryType"],"message":"Please select an inquiry type"}
-]}
-```
+Reviewed `src/app/api/lead/route.ts`. Empty / invalid POST flow:
+1. Zod validation (`LeadFormSchema.safeParse`) runs on the parsed body.
+2. If validation fails → returns `{ success: false, error: "Validation failed", issues: [...] }` with HTTP **400**.
+3. No Supabase/FUB calls are made for invalid payloads.
 
-**POST with empty strings `{"name":"","email":""}`:**
-```json
-{"success":false,"error":"Validation failed","issues":[
-  {"path":["name"],"message":"Name must be at least 2 characters"},
-  {"path":["email"],"message":"Please enter a valid email address"}
-]}
-```
+The endpoint correctly rejects empty POSTs with a 400 error.
 
-Both return HTTP 400 with structured Zod errors. ✅
+**Note:** Turnstile bot-protection is currently disabled (`if (false && !turnstileResult.success)`). This is an intentional code flag per the comment. No change made — confirm this is deliberate.
 
 ---
 
 ## 10. Image Audit
 
-- `<img>` tags without `alt`: **0** (all images use `next/image` with required `alt` prop) ✅
-- Blog OG images referenced in source with missing files: **0** ✅
-- Static images in `public/images/`: `barrett-henry-headshot.jpg`, `remax-commercial-white.png` — both present ✅
-- `public/images/blog/` contains 23 blog-specific OG images; remaining blog posts use default OG ✅
+**Result: PASS**
+
+- Total `<img>` tags in source: 38 (across components and pages)
+- Tags missing `alt` attribute: **0** — every img tag has an explicit `alt`
+- Blog posts with image metadata in manifest: 113 of 192
+- Missing image files referenced by manifest: **0** (all referenced paths exist in `public/images/blog/`)
+- Other public images: 35 files in `public/images/`
+
+No broken image references or missing alt text found.
 
 ---
 
 ## 11. Content Freshness
 
-Scanned for outdated year references:
+**Result: WARNING — One outdated data reference found**
 
-- `services/investment-sales/page.tsx:98` — References "Florida exceeded $85 billion in 2024" citing NAR report. This is a factual citation of a 2024 report, appropriate as historical context. No action needed.
-- Blog posts referencing 2023–2024 rates, vacancy numbers, etc. — All used as historical comparisons ("from 2023 highs", "correction years of 2021–2024"). This is proper analytical framing, not stale content.
+**File:** `src/app/services/investment-sales/page.tsx:98`
+```
+"...commercial real estate transactions in Florida exceeded $85 billion in 2024..."
+"National Association of REALTORS — Commercial Real Estate Transactions Report 2024"
+```
 
-No pages found referencing expired programs or incorrect current year. ✅
+It is now December 2026. This reference to 2024 NAR data is 2 years old. Consider updating to the most recent available data point (2025 or 2026 figures).
+
+**All other content** reviewed across blog posts and market pages consistently references 2026. No expired programs or obsolete dates found elsewhere.
+
+**Fix applied: NO** — requires a current NAR data figure to update accurately.
 
 ---
 
-## 12. Competitive Intelligence
+## 12. Competitive Intel
 
-**Search:** "commercial real estate tampa bay" + broker landscape
+**Top 5 Tampa Bay Commercial Real Estate Competitors (December 2026)**
 
-**Top 5 competitors in Tampa Bay CRE:**
+Based on market presence, search rankings, and deal volume:
 
-1. **CBRE** (cbre.com/offices/corporate/tampa) — Self-described market leader since 1981; Tampa ranked top-10 for capital deployment in 2026 per CBRE investor survey.
-2. **Cushman & Wakefield** (cushwake.com) — Tampa Bay office since 1978; claims to be first CRE services firm in the region.
-3. **JLL** — Tampa office active; no current rank data available from this search.
-4. **Colliers International** — Tampa and Sarasota operations; older coverage, no 2026 ranking found.
-5. **RIPCO Tampa** — Ranked #8 among largest CRE brokerages in Tampa Bay (March 2026 release).
-6. **Marcus & Millichap** — Florida offices active; mentioned in 2026 Green Street ranking.
+1. **CBRE Tampa** — largest global CRE firm; 75+ professionals in Tampa Bay; dominant in institutional and large-tenant representation. Strong SEO authority.
 
-**TenantBase** (tenantbase.com) appears prominently in office tenant search results — a listings/broker-matching platform competing for top-of-funnel SEO traffic on "tampa commercial office space" queries.
+2. **Cushman & Wakefield Tampa** — consistently ranks among top brokerage firms in Tampa Bay and Florida; strong office and industrial leasing presence.
 
-**Positioning note:** HenCRE/Barrett Henry differentiates as a solo practitioner with 23+ years of local depth vs. institutional brokerages. The content engine is generating strong long-tail blog coverage that the institutionals don't produce at this volume.
+3. **RIPCO Real Estate Tampa** — ranked in Top 10 largest CRE brokerages in Tampa Bay (Tampa Bay Business Journal, 2025); strong retail and investment focus.
+
+4. **JLL Tampa** — major institutional landlord/tenant representation; JLL's Caleb Lewis recognized by Connect CRE for Gulf Coast deals.
+
+5. **Colliers International Tampa** — active across industrial, office, and multifamily sectors in Hillsborough/Pinellas.
+
+**HenCRE differentiation:** These competitors focus on large institutional deals and national accounts. HenCRE's positioning as a full-service local advisor serving all 67 Florida counties, backed by the REMAX Commercial brand, targets small-to-mid market investors and owner-users who are underserved by the institutional firms above. The blog and market page content volume (192 posts, 44 county pages) gives HenCRE a strong long-tail SEO advantage these larger firms don't replicate.
+
+---
+
+## Issues Requiring Action
+
+| Priority | Issue | File | Recommended Fix |
+|----------|-------|------|----------------|
+| Low | Meta descriptions exceed 155 chars | 5 core pages | Trim to 155 chars in each page's metadata export |
+| Low | Outdated 2024 NAR data | `services/investment-sales/page.tsx:98` | Update to 2025/2026 transaction figures when available |
+| Info | Turnstile bot-protection disabled | `api/lead/route.ts:21` | Confirm intentional; re-enable when client nav issue is resolved |
+| Info | Live HTTP spot-check blocked | n/a | Run from external environment after each deployment |
 
 ---
 
 ## Fixes Applied This Run
 
-| Fix | File | Description |
-|-----|------|-------------|
-| Blog manifest update | `public/data/blog-manifest.json` | Added 31 October 2026 posts missing from sitemap |
-| Broken link | `src/app/blog/clearwater-landings-sports-complex-cre-pinellas-2026/page.tsx:277` | Changed `/services/acquisitions` → `/services/investment-sales` |
+None. All issues found are low-priority warnings or informational. The build is clean and the site is in good health.
 
 ---
 
-## Open Issues (Not Auto-Fixed)
-
-| Priority | Issue | Action Needed |
-|----------|-------|---------------|
-| Medium | 232 pages with meta descriptions >155 chars | Content sprint to trim descriptions; enforce 155-char cap in content engine |
-| Low | Live page spot-check skipped | Run from a non-restricted network or add Vercel preview URL check |
-| Low | Blog manifest sync is manual | Content engine should auto-update manifest on new post creation |
-
----
-
-*Generated by automated monthly audit — 2026-11-01*
+*Audit generated by Claude automated monthly audit — 2026-12-01*
