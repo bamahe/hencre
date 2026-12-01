@@ -7394,7 +7394,7 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 - Updated dateModified to "2026-11-28"
 
 ## Batch 88 -- 2026-12-01
-**Commit:** TBD
+**Commit:** 6a5c76040cc050f1821afdfa56cc18972ebd67af
 **Focus:** img→Image fixes, author bio standardization across 10 pages
 
 ### 1. `/blog/brandon-florida-commercial-real-estate-tenant-investor-guide`
