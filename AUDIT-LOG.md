@@ -4,6 +4,105 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 89 -- 2026-12-02
+
+**Commit:** `a965110` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/brandon-florida-commercial-real-estate-tenant-investor-guide`
+- Fixed 1 em dash (in file header comment)
+- Schema already in @graph format with correct jobTitle, publisher, dateModified
+
+### 2. `/blog/dunedin-commercial-real-estate-landlord-investment-guide`
+- Fixed 9 em dashes throughout article content and CTA heading
+- Updated dateModified to 2026-12-02
+
+### 3. `/blog/florida-property-insurance-tampa-bay-cre-2026`
+- Fixed 36 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 4. `/blog/lakeland-polk-county-nnn-landlord-investment-strategy`
+- Fixed 23 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 5. `/blog/tampa-bay-commercial-lease-renewal-strategy-2026`
+- Fixed 63 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 6. `/blog/tampa-bay-waterfront-office-rocky-point-2026`
+- Fixed 62 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 7. `/blog/tampa-bay-popup-short-term-retail-leasing-2026`
+- Fixed 60 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 8. `/blog/tampa-bay-office-to-residential-conversion-2026`
+- Fixed 50 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+### 9. `/blog/tampa-bay-dental-office-dso-cre-2026`
+- Fixed 32 em dashes via Python batch replacement
+- dateModified and jobTitle already correct
+
+### 10. `/blog/westchase-commercial-real-estate-2026`
+- Fixed 25 em dashes via Python batch replacement
+- Updated dateModified to 2026-12-02
+
+---
+
+## Batch 89 -- 2026-12-02
+
+**Commit:** `a965110` | **Build:** TypeScript clean on changed files (pre-existing env type errors unrelated to changes) | **Pages improved:** 10
+
+### 1. `/blog/brandon-florida-commercial-real-estate-tenant-investor-guide`
+- Full audit: added `import Image from "next/image"`, converted `<img>` to `<Image>`
+- Rewrote schema to unified `@graph` format (BreadcrumbList + BlogPosting + FAQPage)
+- Fixed author jobTitle to full credentials string, fixed sameAs, fixed publisher to HenCRE
+- Added `dateModified: "2026-12-02"`
+- Fixed 7 relatedLinks hrefs (added `/blog/` prefix), added 2 more related links
+- Added Home breadcrumb item, updated Hero subtitle
+- Fixed `faqItems` defined before `schema` to prevent const hoisting error
+- Replaced em dashes throughout
+
+### 2. `/blog/tampa-bay-dental-office-dso-cre-2026`
+- Fixed author jobTitle to full credentials string
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced 30 em dashes throughout article, FAQ answers, and comparisons
+
+### 3. `/blog/westchase-commercial-real-estate-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 4. `/blog/dunedin-commercial-real-estate-landlord-investment-guide`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 5. `/blog/florida-property-insurance-tampa-bay-cre-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 6. `/blog/lakeland-polk-county-nnn-landlord-investment-strategy`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 7. `/blog/tampa-bay-commercial-lease-renewal-strategy-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 8. `/blog/tampa-bay-office-to-residential-conversion-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 9. `/blog/tampa-bay-popup-short-term-retail-leasing-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+### 10. `/blog/tampa-bay-waterfront-office-rocky-point-2026`
+- Updated `dateModified` to `"2026-12-02"`
+- Replaced em dashes throughout
+
+---
+
 ## Batch 88 -- 2026-11-30
 
 **Commit:** `27b1670` | **Build:** clean (0 errors) | **Pages improved:** 10
