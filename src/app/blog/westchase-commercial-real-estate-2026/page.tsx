@@ -39,7 +39,7 @@ const faqItems = [
   {
     question: "Is Westchase a good market for commercial real estate investment in 2026?",
     answer:
-      "Westchase is one of northwest Tampa's most defensible commercial markets in 2026. The community's master-planned design created a commercial inventory that serves a dense, high-income residential base with limited adjacent competition. Household incomes in the 33626 ZIP code consistently rank among the highest in Hillsborough County, and the population is a mix of established professional households and young families that sustain durable retail and service demand across economic cycles. The Westchase Town Center sale in 2026 — recognized by the Tampa Bay Business Journal as the Best Retail Deal of the year — signals that institutional and private capital see real value in the market. For investors, the most attractive assets are neighborhood retail centers and medical office buildings anchored by healthcare tenants in long-term leases. For landlords, vacancy remains low and tenant demand holds up even as asking rents have continued to increase through 2026.",
+      "Westchase is one of northwest Tampa's most defensible commercial markets in 2026. The community's master-planned design created a commercial inventory that serves a dense, high-income residential base with limited adjacent competition. Household incomes in the 33626 ZIP code consistently rank among the highest in Hillsborough County, and the population is a mix of established professional households and young families that sustain durable retail and service demand across economic cycles. The Westchase Town Center sale in 2026, recognized by the Tampa Bay Business Journal as the Best Retail Deal of the year, signals that institutional and private capital see real value in the market. For investors, the most attractive assets are neighborhood retail centers and medical office buildings anchored by healthcare tenants in long-term leases. For landlords, vacancy remains low and tenant demand holds up even as asking rents have continued to increase through 2026.",
   },
   {
     question: "What are the primary commercial corridors and nodes in Westchase?",
@@ -49,17 +49,17 @@ const faqItems = [
   {
     question: "What types of businesses do best in the Westchase commercial market?",
     answer:
-      "The Westchase demographic profile — dual-income professional households, a significant percentage of residents with advanced degrees, and household incomes well above the Tampa Bay median — creates specific and predictable commercial demand. Medical and dental practices consistently perform above expectations in Westchase. The income and insurance profile supports premium care across general dentistry, orthodontics, pediatric medicine, dermatology, and specialty care categories. Medical offices that locate near the Westchase Town Center node benefit from the walkability and visibility that the master-planned commercial layout was designed to create. Professional services including financial planning, estate law, mortgage origination, and certified public accounting are also well-matched to the resident demographic. Boutique fitness, yoga, Pilates, and wellness concepts have established strong presences in Westchase and continue to generate lease demand as new concepts enter the Tampa Bay market. Food and beverage demand is high, particularly for fast-casual concepts and independent restaurants serving the community's walkable retail nodes. Quick-service concepts competing for drive-through positions at the Linebaugh-Veterans interchange face a constrained land supply that makes existing positions highly valuable.",
+      "The Westchase demographic profile, dual-income professional households, a significant percentage of residents with advanced degrees, and household incomes well above the Tampa Bay median, creates specific and predictable commercial demand. Medical and dental practices consistently perform above expectations in Westchase. The income and insurance profile supports premium care across general dentistry, orthodontics, pediatric medicine, dermatology, and specialty care categories. Medical offices that locate near the Westchase Town Center node benefit from the walkability and visibility that the master-planned commercial layout was designed to create. Professional services including financial planning, estate law, mortgage origination, and certified public accounting are also well-matched to the resident demographic. Boutique fitness, yoga, Pilates, and wellness concepts have established strong presences in Westchase and continue to generate lease demand as new concepts enter the Tampa Bay market. Food and beverage demand is high, particularly for fast-casual concepts and independent restaurants serving the community's walkable retail nodes. Quick-service concepts competing for drive-through positions at the Linebaugh-Veterans interchange face a constrained land supply that makes existing positions highly valuable.",
   },
   {
     question: "How does the Westchase Town Center sale affect the market in 2026?",
     answer:
-      "The Westchase Town Center transaction in 2026 — recognized by the Tampa Bay Business Journal as the Best Retail Deal of the year — is significant for several reasons beyond the transaction itself. First, it confirms institutional appetite for well-located, master-planned community retail in Tampa Bay at a time when broader retail investment has been uneven nationally. Second, it establishes a pricing benchmark for Westchase retail that informs cap rate expectations across the submarket. Third, it signals that community-format retail — walkable, mixed-use, neighborhood-anchored — commands a valuation premium over traditional strip center product even when the strip centers carry comparable occupancy. For landlords and investors evaluating Westchase assets in 2026, the Town Center transaction provides direct comparable evidence that quality community retail in high-income northwest Tampa submarkets is valued by sophisticated buyers. For tenants, a new institutional owner at Town Center typically means a capital-backed landlord who can fund tenant improvement allowances for credit tenants seeking well-located space in the node.",
+      "The Westchase Town Center transaction in 2026, recognized by the Tampa Bay Business Journal as the Best Retail Deal of the year, is significant for several reasons beyond the transaction itself. First, it confirms institutional appetite for well-located, master-planned community retail in Tampa Bay at a time when broader retail investment has been uneven nationally. Second, it establishes a pricing benchmark for Westchase retail that informs cap rate expectations across the submarket. Third, it signals that community-format retail, walkable, mixed-use, neighborhood-anchored, commands a valuation premium over traditional strip center product even when the strip centers carry comparable occupancy. For landlords and investors evaluating Westchase assets in 2026, the Town Center transaction provides direct comparable evidence that quality community retail in high-income northwest Tampa submarkets is valued by sophisticated buyers. For tenants, a new institutional owner at Town Center typically means a capital-backed landlord who can fund tenant improvement allowances for credit tenants seeking well-located space in the node.",
   },
   {
     question: "Should business owners buy or lease commercial space in Westchase?",
     answer:
-      "Owner-user purchase economics in Westchase have improved in relative terms through 2026 as asking lease rates have risen faster than acquisition cap rates have compressed. For established medical practices, professional services firms, and service businesses expecting to remain in the same location for seven or more years, owning eliminates the rent escalation risk that now runs 3% to 4% annually on new Westchase leases. The corridor has sufficient commercial condo and owner-user sale inventory — particularly in the medical office category — to make purchase feasible for businesses in the 2,000 to 8,000 square foot range. SBA 504 financing, which requires only 10% down for owner-occupied commercial acquisitions, makes the capital barrier manageable for established practices. The primary risk for owner-users is liquidity: Westchase commercial properties transact, but not on the same timeline as residential real estate, so business owners should be confident in their five-to-ten-year location commitment before converting from lease to ownership.",
+      "Owner-user purchase economics in Westchase have improved in relative terms through 2026 as asking lease rates have risen faster than acquisition cap rates have compressed. For established medical practices, professional services firms, and service businesses expecting to remain in the same location for seven or more years, owning eliminates the rent escalation risk that now runs 3% to 4% annually on new Westchase leases. The corridor has sufficient commercial condo and owner-user sale inventory, particularly in the medical office category, to make purchase feasible for businesses in the 2,000 to 8,000 square foot range. SBA 504 financing, which requires only 10% down for owner-occupied commercial acquisitions, makes the capital barrier manageable for established practices. The primary risk for owner-users is liquidity: Westchase commercial properties transact, but not on the same timeline as residential real estate, so business owners should be confident in their five-to-ten-year location commitment before converting from lease to ownership.",
   },
 ];
 
@@ -85,7 +85,7 @@ const schema = {
       description:
         "Westchase combines award-winning retail transactions, strong medical and professional office demand, and high household incomes that sustain one of northwest Tampa's most resilient commercial markets in 2026.",
       datePublished: "2026-11-30",
-      dateModified: "2026-11-30",
+      dateModified: "2026-12-02",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -179,7 +179,7 @@ export default function BlogPost() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1524813686514-a57563d77965?w=1600&h=900&fit=crop"
         title="Westchase Commercial Real Estate 2026: Northwest Tampa's Most Affluent Master-Planned Market"
-        subtitle="Westchase Town Center won TBBJ&apos;s Best Retail Deal of 2026 — and that transaction is only the most visible sign of a commercial market that remains tight, well-capitalized, and strategically undervalued relative to its demographics."
+        subtitle="Westchase Town Center won TBBJ&apos;s Best Retail Deal of 2026, and that transaction is only the most visible sign of a commercial market that remains tight, well-capitalized, and strategically undervalued relative to its demographics."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -188,8 +188,8 @@ export default function BlogPost() {
           Investment Opportunities?
         </h2>
         <p>
-          Westchase is a master-planned community in northwest Hillsborough County — ZIP code
-          33626 — that occupies a geographic and demographic position rarely replicated elsewhere
+          Westchase is a master-planned community in northwest Hillsborough County, ZIP code
+          33626, that occupies a geographic and demographic position rarely replicated elsewhere
           in the Tampa Bay market. It sits between the Veterans Expressway to the east, the
           growing Pasco County residential pipeline to the north via Sheldon Road, and the
           established affluent communities of Carrollwood and Citrus Park to the east. The result
@@ -201,7 +201,7 @@ export default function BlogPost() {
           Unlike older suburban markets where strip centers sprawl along arterials with minimal
           planning, Westchase&apos;s commercial nodes were designed as neighborhood amenities rather
           than afterthoughts. That design decision created walkable, community-integrated retail
-          that is difficult to replicate and even harder to displace — which is exactly why
+          that is difficult to replicate and even harder to displace, which is exactly why
           institutional capital recognized the Westchase Town Center transaction in 2026 as the{" "}
           <strong>Best Retail Deal of the year</strong> according to the Tampa Bay Business
           Journal. When the market&apos;s most active capital allocators are recognizing
@@ -230,7 +230,7 @@ export default function BlogPost() {
         </p>
         <p>
           The practical effect for investors and tenants is a market where vacancy stays low
-          not primarily because demand is high — though it is — but because supply is structurally
+          not primarily because demand is high, though it is, but because supply is structurally
           capped. There is no undeveloped commercial land within the Westchase community boundaries
           waiting to absorb expansion demand. What exists is what exists: an acquisition and lease
           market, not a development market. That supply ceiling, combined with continued
@@ -259,8 +259,8 @@ export default function BlogPost() {
           <strong>Westchase Town Center:</strong> The community&apos;s signature commercial node
           sits at the heart of the master plan and features a mix of restaurants, boutique retail,
           personal services, fitness, and professional offices in a walkable, street-front format
-          that is rare in northwest Tampa. The 2026 sale of Westchase Town Center — awarded Best
-          Retail Deal of the year by the Tampa Bay Business Journal — signals both the asset&apos;s
+          that is rare in northwest Tampa. The 2026 sale of Westchase Town Center, awarded Best
+          Retail Deal of the year by the Tampa Bay Business Journal, signals both the asset&apos;s
           quality and institutional investors&apos; confidence in community-format retail in
           high-income suburban markets. For tenants, a new institutional owner typically brings
           capital for tenant improvement allowances and a professional leasing approach; expect
@@ -310,7 +310,7 @@ export default function BlogPost() {
         </p>
         <p>
           <strong>Embedded neighborhood nodes:</strong> The Westchase master plan includes
-          smaller commercial clusters within individual neighborhoods — the kind of
+          smaller commercial clusters within individual neighborhoods, the kind of
           five-to-fifteen-unit centers that house a dry cleaner, a neighborhood salon, a
           tutoring center, and a coffee shop within walking distance of residences. These nodes
           perform quietly but consistently, with long-term tenants who serve a captured
@@ -333,7 +333,7 @@ export default function BlogPost() {
           out-of-pocket care, and the population age distribution creates demand across pediatric,
           adult primary, dental, dermatology, and specialty aesthetics categories. The emergence
           of dental service organizations (DSOs) has increased competition for well-located
-          medical office space in high-income suburban markets like Westchase — if you are a
+          medical office space in high-income suburban markets like Westchase, if you are a
           practice evaluating ownership versus leasing, our{" "}
           <Link
             href="/blog/tampa-bay-dental-office-dso-cre-2026"
@@ -351,8 +351,8 @@ export default function BlogPost() {
           .
         </p>
         <p>
-          <strong>Financial and professional services</strong> — wealth management, estate law,
-          certified public accounting, mortgage origination, and insurance — consistently find
+          <strong>Financial and professional services</strong>, wealth management, estate law,
+          certified public accounting, mortgage origination, and insurance, consistently find
           the client base they need within the Westchase residential community. Established
           practitioners who have operated in the market for years tend to prefer ownership
           over long-term lease exposure; for those evaluating that decision, our{" "}
@@ -386,7 +386,7 @@ export default function BlogPost() {
           by Westchase&apos;s demographic typically outperform comparable concepts in lower-income
           suburban markets. Quick-service drive-through demand along Linebaugh remains strong,
           and the constrained land supply at the best positions means that existing drive-through
-          tenants are extremely sticky — which is good news for investors holding those assets.
+          tenants are extremely sticky, which is good news for investors holding those assets.
         </p>
         <p>
           <strong>Childcare and enrichment</strong> demand is a natural fit for the family-heavy
@@ -399,7 +399,7 @@ export default function BlogPost() {
         <p>
           Westchase commercial assets in 2026 trade at cap rates that reflect the market&apos;s
           demographic quality and supply constraints. Retail cap rates in the submarket are
-          broadly consistent with the northwest Tampa corridor range — anchored grocery and
+          broadly consistent with the northwest Tampa corridor range, anchored grocery and
           necessity retail trades in the mid-5% to low-6% range, while smaller inline strip
           centers and service-oriented retail trade in the 6% to 7% range depending on tenant
           credit quality and lease term remaining. Medical office in Westchase commands cap
@@ -439,7 +439,7 @@ export default function BlogPost() {
         <h2>How Does Westchase Compare to Nearby Northwest Tampa Submarkets?</h2>
         <p>
           Investors and tenants evaluating Westchase frequently compare it to Citrus Park,
-          Carrollwood, Odessa, and Lutz — the adjacent northwest Hillsborough corridors that
+          Carrollwood, Odessa, and Lutz, the adjacent northwest Hillsborough corridors that
           form a continuous band of high-income commercial opportunity.
         </p>
         <p>
