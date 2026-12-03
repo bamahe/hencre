@@ -4,6 +4,54 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 90 -- 2026-12-03
+
+**Commit:** `5cd66ce` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/tampa-bay-bank-branch-nnn-investment-2026`
+- Added 8 body `<Link>` tags (NNN investor, QSR, Hillsborough, Pasco, Wesley Chapel, ground lease, pharmacies, dollar stores)
+- Total body links: 10+
+
+### 2. `/blog/tampa-bay-dollar-store-nnn-investment-2026`
+- Fixed author jobTitle schema to full credentials string
+- Added 4 body `<Link>` tags (Pasco, Wesley Chapel, pharmacy, QSR, net-lease)
+- Total body links: 9+
+
+### 3. `/blog/tampa-bay-automotive-logistics-port-hookerspoint-cre-2026`
+- Added 5 body `<Link>` tags (auto dealers, Hillsborough, industrial investment, contact, Port Tampa Bay)
+- Total body links: 8+
+
+### 4. `/blog/tampa-bay-cre-year-end-planning-2026`
+- Added 6 body `<Link>` tags (1031 exchange, NNN retail, Wesley Chapel, tenant rep, Pasco, BOV)
+- Total body links: 9+
+
+### 5. `/blog/tampa-bay-manufacturing-space-cre-2026`
+- Added 3 body `<Link>` tags (Pasco market, Pinellas market, dispositions)
+- Total body links: 10+
+
+### 6. `/blog/tampa-bay-senior-housing-cre-investment-2026`
+- Fixed author jobTitle schema to full credentials string
+- Added 2 body `<Link>` tags (Hillsborough market, Pinellas market)
+- Total body links: 10+
+
+### 7. `/blog/tampa-bay-ambulatory-surgery-center-asc-cre-2026`
+- Added 3 body `<Link>` tags (Pinellas market, due-diligence-timeline, investment-sales)
+- Total body links: 10+
+
+### 8. `/blog/tampa-bay-distressed-apartment-sales-2026`
+- Em dash fixes throughout FAQ answers
+- Already at 10+ body links from prior batch
+
+### 9. `/blog/tampa-bay-urban-infill-last-mile-industrial-2026`
+- Em dash fixes throughout
+- Already at 10+ body links from prior batch
+
+### 10. `/blog/the-central-st-pete-police-hq-mixed-use-cre-2026`
+- Em dash fixes throughout
+- Already at 9+ body links from prior batch
+
+---
+
 ## Batch 89 -- 2026-12-02
 
 **Commit:** `a965110` | **Build:** clean (0 errors) | **Pages improved:** 10
