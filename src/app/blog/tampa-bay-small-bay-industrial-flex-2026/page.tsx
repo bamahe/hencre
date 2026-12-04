@@ -90,7 +90,9 @@ const schema = {
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
+        image: "https://hencre.com/images/barrett-henry-headshot.jpg",
+        sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
       },
       publisher: { "@type": "Organization", name: "HenCRE", url: "https://hencre.com" },
@@ -214,7 +216,7 @@ export default function TampaBaySmallBayIndustrialFlex2026Page() {
           JLL Capital Markets arranged $23.15 million in acquisition financing for East Capital Partners and Westport Capital Partners. At that loan amount for a 169,055-square-foot portfolio running at 90% occupancy, the implied per-square-foot pricing sits around $137 — a figure that reflects both the quality of the physical assets and the demand dynamics in the submarket.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Cap rates for well-leased small bay industrial in Tampa Bay&apos;s tightest submarkets have compressed materially over the past 24 months. Investors pricing deals in this segment today are generally working with going-in cap rates in the 5.5% to 6.5% range for 85%+ occupied product in premier locations. That is tighter than bulk industrial was at its peak, which reflects the combination of income diversification, low new supply, and strong tenant demand that makes small bay an attractive risk-adjusted play.
+          Cap rates for well-leased small bay industrial in Tampa Bay&apos;s tightest submarkets have compressed materially over the past 24 months. Investors pricing deals in this segment today are generally working with going-in <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">cap rates in the 5.5% to 6.5% range</Link> for 85%+ occupied product in premier locations. That is tighter than bulk industrial was at its peak, which reflects the combination of income diversification, low new supply, and strong tenant demand that makes small bay an attractive risk-adjusted play.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Off-market transactions — which this was — tend to price at a premium to comparable marketed deals because buyers are paying for exclusivity and certainty of close. In a market where this product type rarely lists formally, motivated buyers accept tighter pricing to win deals before competition emerges. For investors evaluating this segment, understanding how to <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">calculate commercial property ROI</Link> and building in realistic rent growth assumptions are non-negotiable underwriting steps.
@@ -244,13 +246,13 @@ export default function TampaBaySmallBayIndustrialFlex2026Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">Should Small Business Owners Buy or Lease Small Bay Industrial Space?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          One of the more interesting dynamics in Tampa Bay&apos;s tight small bay market is that some owner-operators are finding it advantageous to buy rather than lease — particularly if their business needs are stable and their balance sheet can support an SBA 504 loan structure. Owning your own unit or building eliminates lease renewal risk, allows you to build equity in a rising market, and gives you control over the space that leasing never provides.
+          One of the more interesting dynamics in Tampa Bay&apos;s tight small bay market is that some owner-operators are finding it advantageous to buy rather than lease — particularly if their business needs are stable and their balance sheet can support an <Link href="/blog/sba-504-loan-commercial-real-estate-tampa-bay" className="text-accent underline">SBA 504 loan</Link> structure. Owning your own unit or building eliminates lease renewal risk, allows you to build equity in a rising market, and gives you control over the space that leasing never provides.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           For businesses that need cash out of an existing property before buying, working with a commercial broker on a quickly marketed listing has become an increasingly viable off-ramp when owners want to simplify and redeploy capital into a new location or a different investment. The current Tampa Bay market means well-located small bay units and properties are moving without the extended listing periods that characterized slower markets.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The decision depends on how long your business needs the space, your capital availability, and your appetite for real estate investment risk alongside your operating business. A commercial broker with industrial expertise can model the lease-versus-buy comparison using current market rents, purchase prices, and financing terms specific to your situation.
+          The decision depends on how long your business needs the space, your capital availability, and your appetite for real estate investment risk alongside your operating business. A <Link href="/services/tenant-representation" className="text-accent underline">commercial broker with industrial expertise</Link> can model the lease-versus-buy comparison using current market rents, purchase prices, and financing terms specific to your situation.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What the Pioneer Park Deal Signals for 2026 and Beyond</h2>
@@ -264,9 +266,12 @@ export default function TampaBaySmallBayIndustrialFlex2026Page() {
           Whether you are a tenant looking for flex space, a small business owner evaluating whether to buy your building, or an investor building an industrial portfolio, Tampa Bay&apos;s small bay market warrants serious attention in 2026. The Pioneer Park deal just confirmed that sophisticated capital is paying attention — and they are not waiting for better pricing.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of commercial real estate experience across Tampa Bay, I help tenants find industrial and flex space, investors identify well-positioned acquisition targets, and business owners evaluate the lease-versus-buy decision with real market data. If you are in this segment or want to be, let&apos;s talk before the inventory gets even tighter.
+          With 23+ years of commercial real estate experience across Tampa Bay, I help tenants find industrial and flex space, <Link href="/services/investment-sales" className="text-accent underline">investors identify well-positioned acquisition targets</Link>, and business owners evaluate the lease-versus-buy decision with real market data. If you are in this segment or want to be, let&apos;s talk before the inventory gets even tighter.
         </p>
 
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          If you are evaluating an acquisition in this segment, a <Link href="/services/cre-valuation" className="text-accent underline">commercial property valuation</Link> gives you the market data to underwrite small bay industrial with confidence. For a step-by-step checklist before closing, see our guide to the <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial property due diligence timeline</Link>.
+        </p>
         <h2 className="mt-10 text-2xl font-bold text-black">Frequently Asked Questions</h2>
         <div className="mt-6">
           <FAQAccordion items={faqItems} />
@@ -280,7 +285,7 @@ export default function TampaBaySmallBayIndustrialFlex2026Page() {
       {/* ---- Author Bio ---- */}
       <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex items-start gap-6 rounded-lg border border-[#E5E5E5] p-6">
-          <img
+          <Image
             src="/images/barrett-henry-headshot.jpg"
             alt="Barrett Henry, Broker Associate at REMAX Collective"
             width={80}
