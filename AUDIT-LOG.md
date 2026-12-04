@@ -4,6 +4,58 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 91 -- 2026-12-04
+
+**Commit:** `24997d6` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/riverview-hillsborough-county-commercial-real-estate-2026`
+- Added 7 body `<Link>` tags (tenant-rep, investment-sales, Hillsborough market, Pasco, Pinellas, NNN lease, cre-valuation)
+- Total body links: 11
+
+### 2. `/blog/brandon-florida-commercial-real-estate-tenant-investor-guide`
+- Added missing `import Link from "next/link"`
+- Added 7 body `<Link>` tags (Hillsborough, tenant-rep, landlord-leasing, investment-sales, NNN, 1031, cre-valuation)
+- Total body links: 10
+
+### 3. `/blog/winter-haven-polk-county-commercial-real-estate`
+- Added 6 body `<Link>` tags (Polk market, tenant-rep, commercial-prop-mgmt, investment-sales, cre-valuation, Lakeland)
+- Total body links: 10
+
+### 4. `/blog/riverview-fl-retail-leasing-guide`
+- Added 7 body `<Link>` tags (Hillsborough, grocery-anchored, NNN lease, cap rates, investment-sales, tenant-rep, cre-valuation)
+- Total body links: 13
+
+### 5. `/blog/commercial-loi-letter-of-intent-tampa-bay-guide`
+- Added 8 body `<Link>` tags (NNN, CAM charges, small-bay industrial, investment-sales, TIA, lease-renewal, broker, closing paragraph)
+- Total body links: 14
+
+### 6. `/blog/riverview-fl-industrial-warehouse-space-2026`
+- Added 7 body `<Link>` tags (small-bay, Pinellas, Pasco, cap rates, Hillsborough, tenant-rep, investment-sales)
+- Total body links: 10
+
+### 7. `/blog/brooksville-hernando-county-commercial-real-estate-investor-guide`
+- Added missing `import Link` and `import Image`; fixed `<img>` -> `<Image>` in author bio
+- Fixed author jobTitle in bio to full credentials string
+- Added 8 body `<Link>` tags + closing paragraph
+- Total body links: 10
+
+### 8. `/blog/crystal-river-citrus-county-commercial-real-estate-investor-2026`
+- Added missing `import Link`
+- Added 6 body `<Link>` tags + closing paragraph (Hernando, investment-sales, cap rates, Pinellas, NNN, broker)
+- Total body links: 10
+
+### 9. `/blog/tampa-bay-small-bay-industrial-flex-2026`
+- Fixed `<img>` -> `<Image>` in author bio
+- Fixed schema `author.jobTitle` to full credentials; added `image` and `sameAs` fields
+- Added 6 body `<Link>` tags (cap rates, SBA 504, tenant-rep, investment-sales, cre-valuation, due-diligence)
+- Total body links: 10
+
+### 10. `/blog/pinellas-county-industrial-cre-2026`
+- Added 5 body `<Link>` tags (Pasco market, Polk market, Hillsborough corridors, investment-sales, cre-valuation)
+- Total body links: 11
+
+---
+
 ## Batch 90 -- 2026-12-03
 
 **Commit:** `5cd66ce` | **Build:** clean (0 errors) | **Pages improved:** 10
