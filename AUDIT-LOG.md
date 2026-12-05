@@ -4,6 +4,59 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 92 -- 2026-12-05
+
+**Commit:** `48abd7b` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/crystal-river-citrus-county-commercial-real-estate`
+- Added 9 body `<Link>` tags (retail-space, medical-office, industrial-warehouse, hospitality, property-insurance, due-diligence, investment-sales, what-makes-a-good, citrus market)
+- Total body links: 9+
+
+### 2. `/blog/termite-damage-investment-property-florida`
+- Added 5 body `<Link>` tags (cap-rate, due-diligence, insurance, about, markets)
+- Total body links: 10+
+
+### 3. `/blog/winter-haven-polk-county-commercial-real-estate-2026`
+- Fixed `<img>` → `<Image>` in author bio
+- Corrected author jobTitle to "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame"
+- Cleaned 3 " ,  " comma artifacts from prior em-dash removal
+- Added 5 body `<Link>` tags (medical-office, industrial, investment-sales, 1031-exchange, about)
+- Total body links: 10+
+
+### 4. `/blog/tampa-bay-cre-construction-costs-tariffs-2026`
+- Added 4 body `<Link>` tags (tenant-rep, industrial, retail, about)
+- Total body links: 8+
+
+### 5. `/blog/tampa-bay-dst-delaware-statutory-trust-cre-2026`
+- Added 4 body `<Link>` tags (retail-space, industrial-warehouse, investment-sales, cap-rate)
+- Total body links: 8+
+
+### 6. `/blog/tampa-bay-hospitality-hotel-cre-2026`
+- Fixed `<img>` → `<Image>` in author bio
+- Added 4 body `<Link>` tags (retail-space, investment-sales, about, industrial-warehouse)
+- Total body links: 11+
+
+### 7. `/blog/tampa-bay-owner-user-commercial-real-estate-buy-vs-lease`
+- Added 4 body `<Link>` tags (industrial-warehouse, medical-office, retail-space, about)
+- Total body links: 10+
+
+### 8. `/blog/tampa-bay-rental-property-exit-strategy-2026`
+- Added 4 body `<Link>` tags (due-diligence, hillsborough market, cap-rate, about)
+- Total body links: 10+
+
+### 9. `/blog/north-tampa-usf-corridor-commercial-real-estate-2026`
+- Added 3 body `<Link>` tags (medical-office, about, cap-rate)
+- Total body links: 10+
+
+### 10. `/blog/new-port-richey-nnn-landlord-investment-strategy-pasco`
+- Added `import Image from "next/image"`
+- Fixed schema `jobTitle` to "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame"
+- Fixed `<img>` → `<Image>` in author bio with correct alt text
+- Corrected author bio text from "REALTOR & Commercial Real Estate Advisor" to "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame"
+- Already had 10+ body links; no new links needed
+
+---
+
 ## Batch 91 -- 2026-12-04
 
 **Commit:** `24997d6` | **Build:** clean (0 errors) | **Pages improved:** 10
