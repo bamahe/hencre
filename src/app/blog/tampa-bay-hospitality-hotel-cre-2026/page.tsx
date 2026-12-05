@@ -265,12 +265,12 @@ export default function TampaBayHospitalityHotelCREPage() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Ground leases.</strong> Several Tampa Bay hospitality developments are being structured on ground leases, where a landowner receives long-term lease income while the developer builds and operates above. If you own land in a submarket where hotel developers are active, a ground lease can deliver bond-like income, typically 4 to 7 percent of land value annually with CPI escalations, without requiring you to participate in hotel operations.</li>
-          <li><strong>Retail and restaurant pads.</strong> Ground-floor commercial space within hotel-anchored mixed-use projects is often sold or leased separately from the hotel. Restaurant pads, lobby-adjacent retail, and event-facing food and beverage spaces are being priced at premiums that reflect the captive hotel demand. These are conventional commercial leases in unconventional demand environments.</li>
+          <li><strong><Link href="/commercial/retail-space" className="text-accent underline">Retail and restaurant pads.</Link></strong> Ground-floor commercial space within hotel-anchored mixed-use projects is often sold or leased separately from the hotel. Restaurant pads, lobby-adjacent retail, and event-facing food and beverage spaces are being priced at premiums that reflect the captive hotel demand. These are conventional commercial leases in unconventional demand environments.</li>
           <li><strong>Branded residential.</strong> The Pendry Tampa and Hotel ORA both combine hotel rooms with branded private residences in the same tower. The residential component, sold to buyers who receive hotel services and amenities, is a commercial structure that delivers developer capital recovery through residential sellout while creating a permanent owner base that contributes to hotel food and beverage demand. As a buyer or investor in these residences, you are purchasing real estate with hotel amenity access, not a hotel room.</li>
           <li><strong>Adjacent commercial acquisitions.</strong> The most accessible play for most private investors is simply acquiring well-located commercial property in submarkets where hospitality development is concentrating. Retail, office, and restaurant space near the Riverwalk, in Ybor City, and around Water Street are all benefiting from hospitality-driven demand growth that is still being priced into the market.</li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          If you are considering selling a hospitality-adjacent commercial property or business and want to capture the current demand premium, the right move is engaging a commercial broker who understands how to position the asset to hotel developers, mixed-use operators, and the institutional capital following the hospitality pipeline in Tampa Bay. Reach Barrett Henry at <Link href="/contact" className="text-accent underline">/contact</Link> to discuss your situation.
+          If you are considering selling a hospitality-adjacent commercial property or business and want to capture the current demand premium, the right move is engaging a <Link href="/services/investment-sales" className="text-accent underline">commercial broker</Link> who understands how to position the asset to hotel developers, mixed-use operators, and the institutional capital following the hospitality pipeline in Tampa Bay. Reach Barrett Henry at <Link href="/contact" className="text-accent underline">/contact</Link> to discuss your situation.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are the Key Submarkets for Hospitality CRE in Tampa Bay?</h2>
@@ -298,7 +298,7 @@ export default function TampaBayHospitalityHotelCREPage() {
           For commercial real estate investors, the actionable question is where you are positioned relative to this pipeline. If you own retail, office, or restaurant space near the Riverwalk, in Ybor City, or in downtown St. Pete, the hospitality buildout is a demand driver you may not have fully priced into your hold strategy. If you are looking to acquire commercial assets in Tampa Bay, the submarkets where hospitality is concentrating deserve attention before the hotel openings make the demand effect visible to every buyer in the market.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of commercial real estate experience across Tampa Bay, working with investors, tenants, and property owners across every asset class from retail and office to industrial and mixed-use, I track the deals and the pipeline that shape these markets before the mainstream market catches up. If you own commercial property near a hotel development or are looking to position in a submarket where hospitality is creating commercial real estate opportunities, let&apos;s have that conversation.
+          With <Link href="/about" className="text-accent underline">23+ years of commercial real estate experience</Link> across Tampa Bay, working with investors, tenants, and property owners across every asset class from retail and office to <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial</Link> and mixed-use, I track the deals and the pipeline that shape these markets before the mainstream market catches up. If you own commercial property near a hotel development or are looking to position in a submarket where hospitality is creating commercial real estate opportunities, let&apos;s have that conversation.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Frequently Asked Questions</h2>
@@ -314,7 +314,7 @@ export default function TampaBayHospitalityHotelCREPage() {
       {/* ---- Author Bio ---- */}
       <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex items-start gap-6 rounded-lg border border-[#E5E5E5] p-6">
-          <img
+          <Image
             src="/images/barrett-henry-headshot.jpg"
             alt="Barrett Henry, Broker Associate at REMAX Collective"
             width={80}

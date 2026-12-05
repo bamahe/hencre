@@ -175,10 +175,10 @@ export default function TampaBayRentalPropertyExitStrategyPage() {
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
           Tampa Bay&apos;s rental market attracted substantial investor attention from 2018 through 2023.
-          Population growth, rising rents, and relatively low entry costs made Hillsborough, Pinellas,
+          Population growth, rising rents, and relatively low entry costs made <Link href="/markets/hillsborough" className="text-accent underline">Hillsborough</Link>, Pinellas,
           and Pasco County single-family rentals compelling yield plays. The 2026 reality is more
           complicated. Insurance costs have surged, investment property tax assessments have increased
-          without the caps that protect owner-occupied properties, and deferred maintenance on aging
+          without the caps that protect owner-occupied properties, and <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">deferred maintenance</Link> on aging
           inventory is reaching a point where significant capital reinvestment is required. For a
           growing number of Tampa Bay rental property owners, the sell-vs-hold calculation has
           shifted significantly.
@@ -216,7 +216,7 @@ export default function TampaBayRentalPropertyExitStrategyPage() {
           </li>
         </ul>
         <p className="mt-4 text-[#666666]">
-          Total annual carrying cost: $14,500 to $21,900. Net operating income before mortgage
+          Total annual carrying cost: $14,500 to $21,900. <Link href="/calculators/cap-rate" className="text-accent underline">Net operating income</Link> before mortgage
           on a property grossing $25,200 per year: approximately $3,300 to $10,700. After debt
           service on a remaining mortgage, many Tampa Bay investment properties at this price
           point are generating neutral to negative cash flow in 2026. Use our{" "}
@@ -281,7 +281,7 @@ export default function TampaBayRentalPropertyExitStrategyPage() {
         <p className="mt-4 text-[#666666]">
           Barrett Henry at HenCRE evaluates Tampa Bay investment properties against all three
           exit paths, providing an honest side-by-side comparison before any commitment is made.
-          With 23+ years of real estate experience and offices in Tampa, Largo, and Brandon,
+          With <Link href="/about" className="text-accent underline">23+ years of real estate experience</Link> and offices in Tampa, Largo, and Brandon,
           Barrett brings the market knowledge to help you choose the right path at the right time.
           Explore our{" "}
           <Link href="/services/investment-sales" className="text-accent underline">investment sales services</Link>.

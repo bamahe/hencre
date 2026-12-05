@@ -227,7 +227,7 @@ export default function TermiteDamageInvestmentPropertyPage() {
         </ul>
         <p className="mt-4 text-[#666666]">
           On an investment property generating $1,800 to $2,200 per month in gross rent with
-          net operating income of $600 to $900 per month after carrying costs, a $25,000 remediation
+          <Link href="/calculators/cap-rate" className="text-accent underline">net operating income</Link> of $600 to $900 per month after carrying costs, a $25,000 remediation
           represents 28 to 42 months of net operating income. The capital reinvestment payback period
           on major structural remediation often exceeds the investor&apos;s intended hold horizon. Use
           our{" "}
@@ -252,7 +252,7 @@ export default function TermiteDamageInvestmentPropertyPage() {
           The as-is sale path outperforms when: remediation costs are substantial relative to
           net proceeds, the investor needs to exit within a defined timeframe, or the property
           has compounding condition issues beyond termite damage, such as roof age, deferred HVAC,
-          or electrical, that would require additional capital regardless of WDO remediation. For
+          or electrical, that would require additional capital regardless of WDO remediation. Our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">due diligence checklist</Link> covers these additional inspection items. For
           properties with tenants in place, our guide on{" "}
           <Link href="/blog/selling-tenant-occupied-investment-property-florida" className="text-accent underline">
             selling tenant-occupied Florida investment property
@@ -263,7 +263,7 @@ export default function TermiteDamageInvestmentPropertyPage() {
           A direct cash sale to an investor buyer eliminates the repair obligation, closes in
           7 to 21 days, and transfers the remediation cost and risk to the buyer, who prices
           it into their offer. For many Florida investment property owners, this produces better
-          net proceeds after accounting for carrying costs during a repair-and-list process,
+          net proceeds after accounting for carrying costs during a repair-and-list process (see our <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">guide to Florida insurance and carrying costs</Link>),
           contractor delays, and continued vacancy during remediation.
         </p>
         <p className="mt-4 text-[#666666]">
@@ -279,11 +279,11 @@ export default function TermiteDamageInvestmentPropertyPage() {
           Run the Numbers Before You Commit
         </h2>
         <p className="mt-4 text-[#666666]">
-          Barrett Henry at HenCRE evaluates Florida investment properties with WDO findings
+          <Link href="/about" className="text-accent underline">Barrett Henry</Link> at HenCRE evaluates Florida investment properties with WDO findings
           across all exit scenarios, including repair-and-list, as-is conventional listing, and
           direct cash sale. He provides a side-by-side net proceeds comparison before any capital
           commitment is made. With 23+ years of real estate experience and offices in Tampa,
-          Largo, and Brandon, Barrett serves all 67 Florida counties. Contact us to schedule
+          Largo, and Brandon, Barrett serves <Link href="/markets" className="text-accent underline">all 67 Florida counties</Link>. Contact us to schedule
           an investment property evaluation.
         </p>
 
