@@ -215,7 +215,7 @@ export default function TampaBayAutomotiveLogisticsPortHookersPointCRE2026() {
             </p>
             <p>
               The dynamics are straightforward: when a port terminal operator commits to a 66% expansion, the supply
-              chain tenants who depend on proximity to that operation, vehicle processors, parts distributors,
+              chain <Link href="/services/tenant-representation" className="text-accent underline">tenants who depend on proximity</Link> to that operation, vehicle processors, parts distributors,
               customs brokers, fleet service companies, begin looking for nearby space. Some of that demand is
               immediate; some plays out over 12 to 24 months as supply chain commitments are restructured around
               the expanded terminal footprint. For investors and tenants already in the corridor, the GLOVIS
@@ -246,7 +246,7 @@ export default function TampaBayAutomotiveLogisticsPortHookersPointCRE2026() {
               <li>
                 <strong>OEM automotive parts warehouses.</strong> International vehicle brands importing through
                 Tampa Bay need parts warehousing to support dealer networks across Florida, Georgia, and the
-                Carolinas. These are typically bulk distribution facilities requiring dock-high loading, 32-foot
+                Carolinas. These are typically <Link href="/commercial/industrial-warehouse" className="text-accent underline">bulk distribution facilities</Link> requiring dock-high loading, 32-foot
                 or higher clear heights, and cross-dock configurations.
               </li>
               <li>
@@ -314,7 +314,7 @@ export default function TampaBayAutomotiveLogisticsPortHookersPointCRE2026() {
             <p>
               <strong>Cap rates and pricing.</strong> Port-adjacent single-tenant industrial in the Hooker&apos;s
               Point zone trades at compressed cap rates, typically <strong>5.0% to 5.75%</strong> for well-leased
-              assets, reflecting the scarcity premium. Multi-tenant industrial in the Port Sutton and US-41 South
+              assets, reflecting the scarcity premium. <Link href="/blog/tampa-bay-small-bay-industrial-flex-2026" className="text-accent underline">Multi-tenant industrial</Link> in the Port Sutton and US-41 South
               corridor is more accessible, with cap rates running <strong>5.5% to 6.5%</strong> depending on
               tenancy quality, lease term, and building vintage. Land in heavy-industrial zones near the port has
               appreciated materially as new development sites have been absorbed by port-related users.

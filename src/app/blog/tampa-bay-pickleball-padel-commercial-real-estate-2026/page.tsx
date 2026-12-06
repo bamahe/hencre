@@ -282,7 +282,7 @@ export default function TampaBayPickleballPadelCREPage() {
           </li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Operators evaluating their first Tampa Bay location will find that a commercial tenant representation broker, one with specific experience in large-format retail and industrial leasing, is the highest-ROI investment they can make before signing a lease. The broker is paid by the landlord. The market knowledge and negotiating leverage they provide belongs to you at no incremental cost. The <Link href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">mistakes first-time commercial tenants make</Link> are almost entirely avoidable with the right representation.
+          Operators evaluating their first Tampa Bay location will find that a <Link href="/services/tenant-representation" className="text-accent underline">commercial tenant representation broker</Link>, one with specific experience in large-format retail and industrial leasing, is the highest-ROI investment they can make before signing a lease. The broker is paid by the landlord. The market knowledge and negotiating leverage they provide belongs to you at no incremental cost. The <Link href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">mistakes first-time commercial tenants make</Link> are almost entirely avoidable with the right representation.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Is Indoor Racquet Sports Facility Real Estate a Good Investment in Tampa Bay?</h2>
@@ -313,7 +313,7 @@ export default function TampaBayPickleballPadelCREPage() {
           Operators entering the Tampa Bay market have genuine opportunity, but navigating the specific building requirements, the lease economics, and the zoning complexity requires local market knowledge and experienced tenant representation. Investors evaluating the category need to underwrite both the lease and the operator, and think clearly about re-tenanting scenarios before acquiring a sports-facility-occupied asset.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of real estate experience across Tampa Bay, I work with commercial tenants finding large-format spaces for specialized uses, and with investors evaluating acquisitions throughout Hillsborough, Pinellas, Pasco, and Manatee Counties. If you are evaluating an indoor sports facility location or a commercial building that could serve this market, let&apos;s talk about what the current market looks like for your specific situation.
+          With 23+ years of real estate experience across Tampa Bay, I work with commercial tenants finding large-format spaces for specialized uses, and with investors evaluating acquisitions throughout <Link href="/markets/hillsborough" className="text-accent underline">Hillsborough</Link>, Pinellas, <Link href="/markets/pasco" className="text-accent underline">Pasco</Link>, and Manatee Counties. If you are evaluating an indoor sports facility location or a commercial building that could serve this market, let&apos;s talk about what the current market looks like for your specific situation.
         </p>
 
         <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>

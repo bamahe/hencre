@@ -227,9 +227,9 @@ export default function TampaBayLEEDGreenBuildingCREPage() {
           For existing buildings, the cost depends on where the building currently sits relative to LEED thresholds. A well-maintained class A office building built in the last decade may need relatively modest upgrades, primarily documentation, an HVAC commissioning study, and low-flow fixture retrofits, to achieve LEED Silver. An older building with aging mechanical systems faces a more substantial investment. Landlords considering a certification push should commission a LEED gap analysis from a certified LEED consultant before committing to a certification timeline. This analysis typically costs $5,000 to $20,000 and identifies exactly which credits are within reach and which system upgrades would yield the most points per dollar invested.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          If HVAC systems are a bottleneck, that is both a certification issue and a pre-sale preparation issue. Well-maintained mechanical systems are a standard item in commercial due diligence, and{" "}
-          <a href="https://bestbayservices.com" target="_blank" rel="noopener noreferrer" className="text-accent underline">Best Bay Services</a>,{" "}
-          a Tampa Bay HVAC and handyman services company, handles commercial system maintenance and improvements that landlords often need before pursuing certification or listing a property for sale.
+          If HVAC systems are a bottleneck, that is both a certification issue and a pre-sale preparation issue. Well-maintained mechanical systems are a standard item in commercial due diligence, and landlords preparing assets for certification or sale can explore{" "}
+          <Link href="/services/landlord-leasing" className="text-accent underline">landlord leasing and property preparation services</Link>{" "}
+          to ensure their buildings show well and meet tenant expectations before going to market.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are the Specific LEED Credit Categories That Matter Most in Florida&apos;s Climate?</h2>
@@ -267,9 +267,9 @@ export default function TampaBayLEEDGreenBuildingCREPage() {
           For class C office and most retail and industrial product, the certification premium is less acute, and buyers and tenants in these segments are generally not filtering on LEED status. However, as tenant requirements evolve and institutional ownership of Tampa Bay commercial inventory increases, this is a floor that is likely to rise over time.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Owners of non-certified buildings who are considering a sale in the next two to four years should evaluate whether a targeted certification push ahead of marketing would be value-accretive. In many cases it is, particularly for office assets in Westshore and downtown Tampa where the buyer pool is most sensitive to sustainability credentials. For owners who want to sell quickly and are not positioned to invest in a certification process,{" "}
-          <a href="https://fastselleasysale.com" target="_blank" rel="noopener noreferrer" className="text-accent underline">Fast Sell Easy Sale</a>{" "}
-          provides options for selling commercial properties, businesses, and land quickly for cash in Tampa Bay. The right path depends on asset quality, hold period, and capital availability.
+          Owners of non-certified buildings who are considering a sale in the next two to four years should evaluate whether a targeted certification push ahead of marketing would be value-accretive. In many cases it is, particularly for office assets in Westshore and downtown Tampa where the buyer pool is most sensitive to sustainability credentials. For owners who want to exit without investing in a certification process, our{" "}
+          <Link href="/services/dispositions" className="text-accent underline">commercial property disposition services</Link>{" "}
+          cover pricing strategy and buyer identification for assets at every quality tier. The right path depends on asset quality, hold period, and capital availability.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line for Tampa Bay Commercial Real Estate in 2026</h2>
@@ -280,7 +280,7 @@ export default function TampaBayLEEDGreenBuildingCREPage() {
           For investors evaluating acquisitions in Tampa Bay&apos;s office and medical office markets, LEED status and core building system age are now inseparable value factors. For landlords managing existing assets, understanding where their buildings sit relative to certification thresholds, and what a targeted improvement program would cost and yield, is a planning question that belongs on every asset management agenda in 2026.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of experience across Tampa Bay&apos;s commercial markets, I help investors and landlords evaluate assets with the full picture, including sustainability credentials, building system condition, and tenant demand dynamics. Whether you are evaluating a potential acquisition, managing an existing office asset, or considering a sale, let&apos;s talk through where the market is headed and what it means for your property.
+          With 23+ years of experience across Tampa Bay&apos;s commercial markets, I help <Link href="/services/investment-sales" className="text-accent underline">investors evaluating acquisitions</Link> and <Link href="/services/tenant-representation" className="text-accent underline">tenants seeking certified space</Link> navigate assets with the full picture, including sustainability credentials, building system condition, and demand dynamics. Whether you are evaluating a potential acquisition, managing an existing office asset, or considering a sale, let&apos;s talk through where the market is headed and what it means for your property.
         </p>
 
         <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
