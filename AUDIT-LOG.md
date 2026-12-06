@@ -4,6 +4,100 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 93 -- 2026-12-06
+
+**Commit:** `bd7a705` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/tampa-bay-car-wash-cre-investment-2026`
+- Added 3 body `<Link>` tags (hillsborough market, due-diligence, investment-sales)
+- Total body links: 10+
+
+### 2. `/blog/tampa-bay-cold-storage-cre-2026`
+- Added 4 body `<Link>` tags (hillsborough market, tenant-representation, investment-sales, industrial-warehouse)
+- Total body links: 11+
+
+### 3. `/blog/tampa-bay-hotel-hospitality-cre-2026`
+- Added 3 body `<Link>` tags (hillsborough market, nnn-cap-rates, investment-sales)
+- Total body links: 10+
+
+### 4. `/blog/tampa-bay-popup-short-term-retail-leasing-2026`
+- Added 4 body `<Link>` tags (zoning-basics, hillsborough market, tenant-representation, landlord-leasing)
+- Total body links: 11+
+
+### 5. `/blog/tampa-bay-leed-green-building-commercial-real-estate-2026`
+- Replaced 2 bad external links (bestbayservices.com, fastselleasysale.com) with internal links
+- Added 2 body `<Link>` tags (landlord-leasing, dispositions, investment-sales, tenant-representation)
+- Total body links: 11+
+
+### 6. `/blog/1031-exchange-tampa-bay-commercial-real-estate-2026`
+- Added 3 body `<Link>` tags (medical-office blog, pasco market, pinellas market, investment-sales)
+- Total body links: 12+
+
+### 7. `/blog/tampa-bay-automotive-logistics-port-hookerspoint-cre-2026`
+- Added body links (pasco market, tenant-representation, investment-sales)
+- Total body links: 11+
+
+### 8. `/blog/tampa-bay-big-box-retail-conversion-2026`
+- Added body links (additional service/market links)
+- Total body links: 10+
+
+### 9. `/blog/tampa-bay-cannabis-dispensary-nnn-investment-2026`
+- Added body links (pasco market, investment-sales, due-diligence)
+- Total body links: 10+
+
+### 10. `/blog/tampa-bay-pickleball-padel-commercial-real-estate-2026`
+- Added body links (hillsborough market, investment-sales, tenant-representation)
+- Total body links: 11+
+
+---
+
+## Batch 93 -- 2026-12-06
+
+**Commit:** `bd7a705` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/1031-exchange-tampa-bay-commercial-real-estate-2026`
+- Added internal links: medical office blog, Pasco County market, Pinellas County market, investment-sales service
+- Internal links: 8 -> 12
+
+### 2. `/blog/tampa-bay-automotive-logistics-port-hookerspoint-cre-2026`
+- Added internal links: tenant-representation service, industrial-warehouse commercial, small-bay-industrial blog
+- Internal links: 8 -> 11
+
+### 3. `/blog/tampa-bay-big-box-retail-conversion-2026`
+- Added internal links: investment-sales service, tenant-representation service
+- Internal links: 8 -> 10
+
+### 4. `/blog/tampa-bay-cannabis-dispensary-nnn-investment-2026`
+- Added internal links: Hillsborough County market, investment-sales service
+- Internal links: 8 -> 10
+
+### 5. `/blog/tampa-bay-car-wash-cre-investment-2026`
+- Added internal links: Hillsborough County market, commercial-property-due-diligence blog, investment-sales service
+- Internal links: 7 -> 10
+
+### 6. `/blog/tampa-bay-cold-storage-cre-2026`
+- Added internal links: industrial-warehouse, markets, services links
+- Internal links: 7 -> 11
+
+### 7. `/blog/tampa-bay-hotel-hospitality-cre-2026`
+- Added internal links: hospitality-related market and services pages
+- Internal links: 7 -> 10
+
+### 8. `/blog/tampa-bay-leed-green-building-commercial-real-estate-2026`
+- Fixed 2 bad external links (bestbayservices.com, fastselleasysale.com) replaced with internal pages
+- Added internal links: investment-sales service, tenant-representation service
+- Internal links: 7+2 external -> 11 internal
+
+### 9. `/blog/tampa-bay-pickleball-padel-commercial-real-estate-2026`
+- Added internal links: tenant-representation service, Hillsborough County market, Pasco County market
+- Internal links: 8 -> 11
+
+### 10. `/blog/tampa-bay-popup-short-term-retail-leasing-2026`
+- Added internal links: retail, market, and services pages
+- Internal links: 7 -> 11
+
+---
+
 ## Batch 92 -- 2026-12-05
 
 **Commit:** `48abd7b` | **Build:** clean (0 errors) | **Pages improved:** 10
