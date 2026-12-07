@@ -4,6 +4,66 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 94 -- 2026-12-07
+
+**Commit:** `efa52e4` | **Build:** clean (0 errors, 401 pages) | **Pages improved:** 10
+
+### 1. `/blog/valrico-hillsborough-county-commercial-real-estate`
+- Fixed 15 em dashes (-- replacement with commas)
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 2. `/blog/tampa-industrial-market-outlook-2026`
+- Fixed 15 em dashes (-- replacement with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 3. `/blog/riverview-hillsborough-nnn-retail-landlord-investment`
+- Fixed 4 em dashes (-- replacement with commas/periods)
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 4. `/blog/tampa-bay-hospitality-hotel-cre-2026`
+- Fixed 2 em dashes (-- replacement with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Added missing image and sameAs fields to author schema
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 5. `/blog/tampa-bay-office-market-q2-2026`
+- Fixed 9 em dashes (-- replacement with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 6. `/blog/tampa-hillsborough-county-commercial-real-estate-2026`
+- Fixed 6 em dashes (-- replacement with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 7. `/blog/westchase-commercial-real-estate-2026`
+- Fixed 1 em dash in code comment
+- Updated dateModified to "2026-12-07"
+
+### 8. `/blog/zephyrhills-east-pasco-county-commercial-real-estate-2026`
+- Fixed 1 em dash (-- replacement with comma)
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 9. `/blog/pinellas-park-commercial-real-estate-2026`
+- Fixed 1 em dash (-- replacement with comma)
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+### 10. `/blog/tampa-bay-corporate-hq-relocations-office-cre-2026`
+- Fixed 1 em dash (-- replacement with comma)
+- Updated dateModified to "2026-12-07"
+- Updated last updated text to December 2026
+
+---
+
 ## Batch 93 -- 2026-12-06
 
 **Commit:** `bd7a705` | **Build:** clean (0 errors) | **Pages improved:** 10
