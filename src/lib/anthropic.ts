@@ -11,16 +11,16 @@ const anthropic = new Anthropic({
 });
 
 /** Haiku model for fast, cost-effective first drafts */
-const DRAFT_MODEL = 'claude-haiku-4-5-20250901';
+const DRAFT_MODEL = 'claude-haiku-4-5';
 
 /** Sonnet model for quality oversight and editing */
-const OVERSEE_MODEL = 'claude-sonnet-4-20250514';
+const OVERSEE_MODEL = 'claude-sonnet-5-5';
 
 /** System prompt baked into every content engine call */
 const SYSTEM_PROMPT = `You are a commercial real estate content writer for Barrett Henry, Commercial Real Estate Advisor at REMAX Collective in Tampa Bay, Florida.
 
 Key rules:
-- Always say "REMAX" (never "REMAX")
+- Always say "REMAX" (never "RE/MAX" — no slash)
 - Always say "REALTOR®" with the registered trademark symbol
 - Always say "owners suite" (never "master suite")
 - Barrett has 23+ years of real estate experience (NEVER tie this to Tampa Bay or any specific location)
@@ -61,7 +61,10 @@ export async function oversee(
 ): Promise<string> {
   const response = await anthropic.messages.create({
     model: OVERSEE_MODEL,
-    max_tokens: options?.maxTokens ?? 4096,
+    // Sonnet 5.5 always thinks (thinking cannot be disabled) and thinking
+    // tokens share this budget. Oversight returns the full edited piece, so
+    // 4096 left no room once thinking was accounted for.
+    max_tokens: options?.maxTokens ?? 8192,
     system: SYSTEM_PROMPT,
     messages: [{ role: 'user', content: prompt }],
   });
