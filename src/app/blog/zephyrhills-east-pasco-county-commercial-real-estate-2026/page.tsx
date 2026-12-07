@@ -89,7 +89,7 @@ const schema = {
       description:
         "AdventHealth's new 35,000 SF medical campus expansion, US-301 corridor demand, and east Pasco County's population surge are driving CRE opportunities in Zephyrhills. A market guide for investors, tenants, and owner-users.",
       datePublished: "2026-10-23",
-      dateModified: "2026-11-04",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -285,7 +285,7 @@ export default function ZephyrhillsEastPascoCommercialRealEstate2026Page() {
           <strong>Quick-service restaurants</strong> with drive-through configurations are beginning to evaluate east Pasco County sites as the residential rooftop counts in their traffic analysis models have crossed threshold criteria. National QSR operators are more cautious about speculative markets than dollar stores — they typically require demonstrated traffic before committing to a new submarket — but the combination of population growth, improving infrastructure, and AdventHealth campus traffic is moving Zephyrhills closer to QSR site criteria thresholds.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Private and regional investors</strong> represent the dominant buyer profile for Zephyrhills commercial assets in 2026. Institutional capital has not yet moved into east Pasco County at scale -- the market is below the minimum deal size and liquidity thresholds that large funds require. That institutional absence creates opportunity for private investors and regional operators who can move at smaller scale, accept longer hold periods, and execute on value-add strategies that larger buyers cannot pursue cost-effectively. If you are considering a commercial property sale or ownership transition in this corridor,{" "}
+          <strong>Private and regional investors</strong> represent the dominant buyer profile for Zephyrhills commercial assets in 2026. Institutional capital has not yet moved into east Pasco County at scale, as the market is below the minimum deal size and liquidity thresholds that large funds require. That institutional absence creates opportunity for private investors and regional operators who can move at smaller scale, accept longer hold periods, and execute on value-add strategies that larger buyers cannot pursue cost-effectively. If you are considering a commercial property sale or ownership transition in this corridor,{" "}
           <Link href="/services/dispositions" className="text-accent underline">
             Barrett&apos;s dispositions service
           </Link>{" "}
@@ -334,7 +334,7 @@ export default function ZephyrhillsEastPascoCommercialRealEstate2026Page() {
           With 23+ years of commercial real estate experience and deep coverage of the Pasco County market, I help investors identify acquisition targets across east Pasco County&apos;s emerging commercial corridors and help tenants evaluate and negotiate space in the Zephyrhills market. Whether you are pursuing a healthcare-adjacent investment, a value-add strip center, or a first-time retail or office lease in this submarket, I bring the market knowledge and transaction experience to help you make the right call.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

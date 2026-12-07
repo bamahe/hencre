@@ -9,7 +9,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Blog: Westchase Commercial Real Estate 2026
- * Northwest Tampa's master-planned community -- Westchase Town Center
+ * Northwest Tampa's master-planned community, Westchase Town Center
  * sale wins TBBJ Best Retail Deal, office and medical demand strong.
  * ----------------------------------------------------------------- */
 
@@ -85,7 +85,7 @@ const schema = {
       description:
         "Westchase combines award-winning retail transactions, strong medical and professional office demand, and high household incomes that sustain one of northwest Tampa's most resilient commercial markets in 2026.",
       datePublished: "2026-11-30",
-      dateModified: "2026-12-02",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

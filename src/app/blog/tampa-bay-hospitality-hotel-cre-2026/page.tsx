@@ -86,11 +86,13 @@ const schema = {
       description:
         "Tampa Bay's hotel development pipeline is the strongest in a decade. Here is what the luxury hotel boom means for commercial real estate investors across downtown Tampa, Ybor City, and St. Petersburg.",
       datePublished: "2026-07-31",
-      dateModified: "2026-11-06",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
+        image: "https://hencre.com/images/barrett-henry-headshot.jpg",
+        sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
       },
       publisher: { "@type": "Organization", name: "HenCRE", url: "https://hencre.com" },
@@ -253,7 +255,7 @@ export default function TampaBayHospitalityHotelCREPage() {
           Ground-floor retail and restaurant space in hotel-anchored mixed-use projects is among the strongest commercial real estate in Tampa Bay right now. Hotel-captive consumers, guests who need breakfast, lunch, cocktails, and dinner without a car, drive sales volumes for restaurant operators that pure street-traffic locations cannot match. This makes retail and restaurant spaces embedded within or immediately adjacent to full-service hotels among the most defensible commercial leases in the market.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Parking structures serving hospitality mixed-use are a related opportunity. Branded hotels generate significant parking demand from both guests and restaurant patrons, and a well-located parking asset in a dense downtown submarket can function as a commercial real estate investment with hotel-grade demand characteristics. For investors evaluating these assets, understanding <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">what makes a good commercial investment</Link> -- particularly how demand drivers translate to sustainable occupancy and rents -- is essential underwriting discipline.
+          Parking structures serving hospitality mixed-use are a related opportunity. Branded hotels generate significant parking demand from both guests and restaurant patrons, and a well-located parking asset in a dense downtown submarket can function as a commercial real estate investment with hotel-grade demand characteristics. For investors evaluating these assets, understanding <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">what makes a good commercial investment</Link>, particularly how demand drivers translate to sustainable occupancy and rents, is essential underwriting discipline.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The broader mixed-use retail pattern follows the hospitality pipeline. Our analysis of <Link href="/blog/tampa-mall-redevelopment-mixed-use-2026" className="text-accent underline">Tampa Bay mall redevelopment and mixed-use projects</Link> shows how former retail anchors are being repositioned with hotel components specifically because hotel demand stabilizes mixed-use projects that would struggle on retail alone. If you own commercial property near a planned hotel development or in a submarket where hospitality is concentrating, the lease demand and valuation dynamics have already begun to shift.
@@ -306,7 +308,7 @@ export default function TampaBayHospitalityHotelCREPage() {
           <FAQAccordion items={faqItems} />
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Keep Reading" links={relatedLinks} />

@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     question: "How do I find off-market commercial properties in Riverview?",
-    answer: "Off-market commercial properties in Riverview are typically surfaced through advisor relationships, owner outreach, and local market networks -- not public listing platforms, which is why working with an experienced CRE advisor like Barrett Henry at REMAX Collective gives buyers a real sourcing advantage.",
+    answer: "Off-market commercial properties in Riverview are typically surfaced through advisor relationships, owner outreach, and local market networks, not public listing platforms, which is why working with an experienced CRE advisor like Barrett Henry at REMAX Collective gives buyers a real sourcing advantage.",
   },
   {
     question: "What is a reasonable lease term to target as a Riverview commercial landlord?",
@@ -70,7 +70,7 @@ const schema = {
       headline: "Riverview FL NNN & Retail Investment Guide 2026",
       description: "Riverview, FL commercial real estate is outpacing expectations. Barrett Henry breaks down NNN, retail, and landlord opportunities.",
       datePublished: "2026-08-03",
-      dateModified: "2026-10-31",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -207,7 +207,7 @@ export default function BlogPost() {
 
       {/* ---- Last updated ---- */}
       <section className="mx-auto max-w-3xl px-4 pb-2 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#999999]">Last updated: October 2026</p>
+        <p className="text-xs text-[#999999]">Last updated: December 2026</p>
       </section>
 
       {/* ---- Legal Disclaimer ---- */}
@@ -218,8 +218,8 @@ export default function BlogPost() {
       </section>
 
       <CTASection
-        heading="Riverview Is Moving Fast -- Don&apos;t Miss the Window"
-        body="Tenant demand in South Hillsborough is outpacing quality available inventory. Call Barrett Henry at REMAX Collective -- (813) 733-7907 -- he&apos;ll show you what&apos;s available, what&apos;s worth your time, and what to avoid."
+        heading="Riverview Is Moving Fast. Don&apos;t Miss the Window"
+        body="Tenant demand in South Hillsborough is outpacing quality available inventory. Call Barrett Henry at REMAX Collective at (813) 733-7907 and he&apos;ll show you what&apos;s available, what&apos;s worth your time, and what to avoid."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

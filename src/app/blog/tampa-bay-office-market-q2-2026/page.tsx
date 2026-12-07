@@ -73,11 +73,11 @@ const schema = {
       headline: "Tampa Bay Office Market Q2 2026",
       description: "Tampa Bay office vacancy fell to an 18.2% four-year low in Q2 2026, with two consecutive quarters of positive absorption. What it means for tenants and investors.",
       datePublished: "2026-07-20",
-      dateModified: "2026-10-12",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -181,7 +181,7 @@ export default function TampaBayOfficeMarketQ2Page() {
           The premium segment is tighter still. Class A and Class A-plus buildings - rated 4 and 5 stars by JLL - saw their availability rate fall to 16.8% in Q2 2026, a three-year low. The direct vacancy rate across leased space in the market hit 13.9% - down 160 basis points year-over-year.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Perhaps the most telling data point is the bifurcation within the market. Approximately 20% of Tampa Bay office buildings account for more than 70% of all vacant space. Meanwhile, roughly 35% of buildings have no vacancy whatsoever. The aggregate numbers are improving, but the distribution is deeply uneven -- which means the market you experience depends entirely on what class and location you are searching in. For context on what drives these dynamics across different property types, see our overview of <Link href="/blog/why-tampa-bay-cre-is-booming" className="text-accent underline">why Tampa Bay commercial real estate continues to attract demand</Link>.
+          Perhaps the most telling data point is the bifurcation within the market. Approximately 20% of Tampa Bay office buildings account for more than 70% of all vacant space. Meanwhile, roughly 35% of buildings have no vacancy whatsoever. The aggregate numbers are improving, but the distribution is deeply uneven,which means the market you experience depends entirely on what class and location you are searching in. For context on what drives these dynamics across different property types, see our overview of <Link href="/blog/why-tampa-bay-cre-is-booming" className="text-accent underline">why Tampa Bay commercial real estate continues to attract demand</Link>.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Is Tampa Bay Office Absorption Actually Recovering?</h2>
@@ -207,7 +207,7 @@ export default function TampaBayOfficeMarketQ2Page() {
           <li><strong>Brandon / Lakeland corridor.</strong> The eastern suburbs offer affordable Class B space for businesses serving Hillsborough and Polk County populations. Rates range from $18 to $26 per square foot depending on building quality and build-out status.</li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Understanding <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">how commercial leases differ from residential agreements</Link> -- including gross versus NNN structures and <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">how CAM charges work</Link> -- is essential before committing to any office lease in this market.
+          Understanding <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">how commercial leases differ from residential agreements</Link>,including gross versus NNN structures and <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">how CAM charges work</Link>,is essential before committing to any office lease in this market.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Does the Bifurcated Market Mean for Tenants?</h2>
@@ -221,7 +221,7 @@ export default function TampaBayOfficeMarketQ2Page() {
           <li><strong>Start your search 9 to 12 months early.</strong> Class A space in Westshore and downtown Tampa is leasing quickly. Tenants who begin planning a year before their needed move-in date consistently have more options and negotiate better concessions than those who start at 6 months.</li>
           <li><strong>Do not assume concessions will hold.</strong> Tenant improvement allowances and free rent periods - which were generous during the 2022-2023 correction - are compressing as landlords regain leverage in the top-quality buildings. If you are negotiating for Class A space, move with more urgency than you would have 18 months ago.</li>
           <li><strong>Consider Class B as a genuine alternative.</strong> The 20% of buildings driving most of the vacancy are predominantly older Class B and Class C product. If your business does not require a Class A address, this segment offers significant leverage - higher TI packages, more free rent, and lower base rents - as landlords compete aggressively for tenants who have flexibility.</li>
-          <li><strong>Use a <Link href="/services/tenant-representation" className="text-accent underline">tenant representative</Link>.</strong> The market bifurcation makes local expertise more valuable, not less. A tenant rep knows which buildings are actually available, which landlords are motivated, and where the off-market options are. Their commission is paid by the landlord -- you get professional negotiation at no direct cost.</li>
+          <li><strong>Use a <Link href="/services/tenant-representation" className="text-accent underline">tenant representative</Link>.</strong> The market bifurcation makes local expertise more valuable, not less. A tenant rep knows which buildings are actually available, which landlords are motivated, and where the off-market options are. Their commission is paid by the landlord,you get professional negotiation at no direct cost.</li>
         </ul>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Does the Office Recovery Mean for CRE Investors?</h2>
@@ -230,9 +230,9 @@ export default function TampaBayOfficeMarketQ2Page() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Core Class A is compressing.</strong> Well-leased, well-located Class A office is attracting institutional capital again. Cap rates on the best product are moving toward 6 to 6.5%, reflecting the improved demand signal. For private investors without institutional capital costs, the numbers are tighter, but the risk profile of a fully leased Class A building in Westshore is genuinely lower than it was 18 months ago.</li>
-          <li><strong>Value-add opportunity in Class B.</strong> The concentration of vacancy in a small subset of buildings creates targeted opportunity. Older Class B product in strong suburban locations -- particularly near the USF corridor, Wesley Chapel, and Brandon -- can be repositioned with capital for HVAC, lobbies, and common areas to capture tenants who want quality but cannot afford Class A rents. This is where experienced operators are finding yield in the current market. Understanding <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">how to calculate ROI on commercial property</Link> and conducting thorough <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">due diligence</Link> are non-negotiable before any acquisition.</li>
+          <li><strong>Value-add opportunity in Class B.</strong> The concentration of vacancy in a small subset of buildings creates targeted opportunity. Older Class B product in strong suburban locations,particularly near the USF corridor, Wesley Chapel, and Brandon,can be repositioned with capital for HVAC, lobbies, and common areas to capture tenants who want quality but cannot afford Class A rents. This is where experienced operators are finding yield in the current market. Understanding <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">how to calculate ROI on commercial property</Link> and conducting thorough <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">due diligence</Link> are non-negotiable before any acquisition.</li>
           <li><strong>Avoid the stranded 20%.</strong> The buildings carrying most of Tampa Bay&apos;s vacant office space are not simply distressed assets waiting to recover - many face structural challenges around floor plate efficiency, parking ratios, building systems, or location that will not be resolved by market improvement. Adaptive reuse - conversion to residential, medical, or mixed-use - may be the right long-term answer for some of them, but that is a different thesis from a standard leased-office investment. Do your homework on which bucket a target property falls into.</li>
-          <li><strong>Insurance underwriting.</strong> Florida&apos;s insurance market remains a significant cost variable for investment property underwriting. Tampa Bay office buildings, depending on age and construction type, carry meaningfully different insurance cost profiles. Factor current insurance costs -- not historical ones -- into your cap rate analysis. Our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis and investment properties</Link> covers the underwriting implications in detail.</li>
+          <li><strong>Insurance underwriting.</strong> Florida&apos;s insurance market remains a significant cost variable for investment property underwriting. Tampa Bay office buildings, depending on age and construction type, carry meaningfully different insurance cost profiles. Factor current insurance costs,not historical ones,into your cap rate analysis. Our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis and investment properties</Link> covers the underwriting implications in detail.</li>
         </ul>
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line on Tampa Bay Office in Mid-2026</h2>
@@ -248,13 +248,13 @@ export default function TampaBayOfficeMarketQ2Page() {
           With 23+ years of real estate experience across Tampa Bay&apos;s commercial market, I work with tenants identifying space and investors evaluating acquisitions across Hillsborough, Pinellas, and Pasco Counties. If you are making an office decision in the next 12 months, let&apos;s talk before the market makes it for you.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
-          <h2 className="mb-8 text-2xl font-bold text-black sm:text-3xl">Tampa Bay Office Market -- Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-2xl font-bold text-black sm:text-3xl">Tampa Bay Office Market,Frequently Asked Questions</h2>
           <FAQAccordion items={faqItems} />
         </div>
       </section>

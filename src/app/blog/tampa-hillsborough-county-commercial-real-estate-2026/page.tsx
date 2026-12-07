@@ -42,7 +42,7 @@ const faqItems = [
   {
     question: "Are commercial property prices in Tampa still rising?",
     answer:
-      "Price growth has moderated compared to the 2021-2022 peak, but values in high-demand submarkets -- particularly industrial and well-located retail -- remain elevated. Opportunities for value-add acquisitions still exist, especially in secondary submarkets and transitional asset classes.",
+      "Price growth has moderated compared to the 2021-2022 peak, but values in high-demand submarkets, particularly industrial and well-located retail, remain elevated. Opportunities for value-add acquisitions still exist, especially in secondary submarkets and transitional asset classes.",
   },
   {
     question: "Which Tampa submarkets are best for retail investment?",
@@ -83,11 +83,11 @@ const schema = {
       description:
         "Explore Tampa and Hillsborough County commercial real estate in 2026. Office, retail, industrial, and investment opportunities across one of Florida's fastest-growing metros.",
       datePublished: "2026-08-26",
-      dateModified: "2026-10-26",
+      dateModified: "2026-12-07",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -203,7 +203,7 @@ export default function BlogPost() {
           Hillsborough County&apos;s industrial market remains one of its strongest performing asset classes. The county&apos;s position at the intersection of I-4 and I-75 makes it a critical node for regional distribution and last-mile logistics serving Central and South Florida&apos;s massive consumer base.
         </p>
         <p>
-          Demand for modern distribution facilities, cold storage, and flex industrial space continues to outpace available supply in many submarkets. Areas along the I-4 corridor, near Port Tampa Bay, and in proximity to Tampa International Airport are particularly active. Port Tampa Bay itself -- the largest port in Florida by tonnage -- generates significant industrial demand from maritime logistics, manufacturing, and import-export businesses. Learn more about how{" "}
+          Demand for modern distribution facilities, cold storage, and flex industrial space continues to outpace available supply in many submarkets. Areas along the I-4 corridor, near Port Tampa Bay, and in proximity to Tampa International Airport are particularly active. Port Tampa Bay itself, the largest port in Florida by tonnage, generates significant industrial demand from maritime logistics, manufacturing, and import-export businesses. Learn more about how{" "}
           <Link href="/blog/port-tampa-bay-expansion-industrial-cre-investors" className="text-accent underline">Port Tampa Bay expansion is driving industrial CRE demand</Link>.
         </p>
         <p>
@@ -212,7 +212,7 @@ export default function BlogPost() {
 
         <h2>Retail: Suburban Corridors Outperform</h2>
         <p>
-          Tampa&apos;s retail market tells a tale of two environments. Urban street retail, while improving, still faces headwinds from shifting consumer habits and delivery competition. However, suburban retail corridors throughout Hillsborough County -- particularly in high-growth communities like Wesley Chapel, Riverview, and the New Tampa area -- are thriving. See our{" "}
+          Tampa&apos;s retail market tells a tale of two environments. Urban street retail, while improving, still faces headwinds from shifting consumer habits and delivery competition. However, suburban retail corridors throughout Hillsborough County, particularly in high-growth communities like Wesley Chapel, Riverview, and the New Tampa area, are thriving. See our{" "}
           <Link href="/blog/riverview-fl-retail-leasing-guide" className="text-accent underline">Riverview retail leasing guide</Link>{" "}
           for a closer look at one of the county&apos;s most active suburban markets.
         </p>
@@ -290,7 +290,7 @@ export default function BlogPost() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="text-xs text-[#666666] mt-2">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666] mt-2">Last updated: December 2026</p>
       </section>
 
       <CTASection
