@@ -254,8 +254,12 @@ Respond in JSON format:
     : "No verified county data for this page.";
 
   const response = await anthropic.messages.create({
-    model: "claude-sonnet-4-5",
-    max_tokens: 3000,
+    model: "claude-sonnet-5-5",
+    // This call returns the FULL revised page content inside a JSON object, so
+    // the budget has to cover the whole draft again. Sonnet 5.5 always thinks
+    // (thinking cannot be disabled) and those tokens share this budget — at
+    // 3000 the JSON truncated mid-string and the parse below fell back to {}.
+    max_tokens: 8000,
     system: systemPrompt,
     messages: [
       {
