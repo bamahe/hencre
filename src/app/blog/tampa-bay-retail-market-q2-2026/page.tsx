@@ -10,19 +10,19 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Blog: Tampa Bay Retail Market Q2 2026
- * 3.8% vacancy — what the tightest retail market in years means for
+ * 3.8% vacancy, what the tightest retail market in years means for
  * tenants looking to lease and investors looking to buy.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
   title: "Tampa Bay Retail Market Q2 2026 | HenCRE",
   description:
-    "Tampa Bay retail vacancy held at 3.8% in Q2 2026 — well below the national average of 6.0% and near historic lows for strip centers and grocery-anchored properties. Here is what that means if you are leasing or investing.",
+    "Tampa Bay retail vacancy held at 3.8% in Q2 2026, well below the national average of 6.0% and near historic lows for strip centers and grocery-anchored properties. Here is what that means if you are leasing or investing.",
   alternates: { canonical: "https://hencre.com/blog/tampa-bay-retail-market-q2-2026" },
   openGraph: {
     title: "Tampa Bay Retail Market Q2 2026",
     description:
-      "Tampa Bay retail vacancy is 3.8% vs. a 6.0% national average — strip centers and grocery-anchored centers are near historic lows. What the tight market means for tenants and CRE investors.",
+      "Tampa Bay retail vacancy is 3.8% vs. a 6.0% national average, strip centers and grocery-anchored centers are near historic lows. What the tight market means for tenants and CRE investors.",
     url: "https://hencre.com/blog/tampa-bay-retail-market-q2-2026",
     type: "article",
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const faqItems = [
   {
     question: "What is the retail vacancy rate in Tampa Bay in 2026?",
-    answer: "Tampa Bay retail availability came in at approximately 3.8% in Q2 2026, up a modest 30 basis points year-over-year but still well below the national retail vacancy average of 6.0%. Strip centers, neighborhood centers, and grocery-anchored community centers are operating near historic low vacancy. The tightest submarkets — South Tampa, Westshore, and key Hillsborough County corridors — are seeing even tighter conditions in the 2% to 3% range for well-positioned inline and end-cap space.",
+    answer: "Tampa Bay retail availability came in at approximately 3.8% in Q2 2026, up a modest 30 basis points year-over-year but still well below the national retail vacancy average of 6.0%. Strip centers, neighborhood centers, and grocery-anchored community centers are operating near historic low vacancy. The tightest submarkets, South Tampa, Westshore, and key Hillsborough County corridors, are seeing even tighter conditions in the 2% to 3% range for well-positioned inline and end-cap space.",
   },
   {
     question: "What are retail rental rates in Tampa Bay in 2026?",
@@ -47,15 +47,15 @@ const faqItems = [
   },
   {
     question: "What types of retail tenants are driving demand in Tampa Bay?",
-    answer: "Healthcare services — urgent care, dental, vision, physical therapy, and behavioral health — are among the most active retail lease signers in Tampa Bay right now, drawn by the region's rapidly growing population of all age groups. Off-price and value retail (Ross, TJX brands, Five Below) has remained resilient. Fast-casual dining, fitness and wellness studios, and essential services (nail salons, barbers, dry cleaners) are filling smaller spaces. Drive-through concepts — coffee, quick service food, and even financial services — command the highest per-foot premiums in the current market.",
+    answer: "Healthcare services, urgent care, dental, vision, physical therapy, and behavioral health, are among the most active retail lease signers in Tampa Bay right now, drawn by the region's rapidly growing population of all age groups. Off-price and value retail (Ross, TJX brands, Five Below) has remained resilient. Fast-casual dining, fitness and wellness studios, and essential services (nail salons, barbers, dry cleaners) are filling smaller spaces. Drive-through concepts, coffee, quick service food, and even financial services, command the highest per-foot premiums in the current market.",
   },
   {
     question: "Is Tampa Bay retail a good investment in 2026?",
-    answer: "Tampa Bay retail fundamentals — 3.8% vacancy, 35% five-year rent growth, population growth well above the national average, and limited new supply — make it one of the more defensible retail investment cases in the Sun Belt. Cap rates on grocery-anchored centers are trading in the 5.5% to 6.5% range depending on lease term and credit quality. Strip centers with strong inline tenancy are pricing at 6% to 7.5%. The risk to underwriting is rent growth assumptions: rents have already grown substantially, and further outsized growth requires continued population absorption. For investors who can hold through a slower-growth period, the occupancy story is sound.",
+    answer: "Tampa Bay retail fundamentals, 3.8% vacancy, 35% five-year rent growth, population growth well above the national average, and limited new supply, make it one of the more defensible retail investment cases in the Sun Belt. Cap rates on grocery-anchored centers are trading in the 5.5% to 6.5% range depending on lease term and credit quality. Strip centers with strong inline tenancy are pricing at 6% to 7.5%. The risk to underwriting is rent growth assumptions: rents have already grown substantially, and further outsized growth requires continued population absorption. For investors who can hold through a slower-growth period, the occupancy story is sound.",
   },
   {
     question: "Should retail tenants sign long leases in this market?",
-    answer: "In a market with 3.8% vacancy and landlords holding pricing power, locking in a long-term lease at today's rents makes sense for most tenants — provided the space genuinely fits your business model. Five-to-ten-year leases with modest annual rent escalations (typically 3% per year) give you rent certainty in a market where rents have grown 35% over five years. The risk of signing long is that your space needs change; the risk of signing short is that renewal options will likely come at market rents that are higher than today's. Engage a tenant representative to negotiate escalation caps, renewal option language, and co-tenancy protections before signing.",
+    answer: "In a market with 3.8% vacancy and landlords holding pricing power, locking in a long-term lease at today's rents makes sense for most tenants, provided the space genuinely fits your business model. Five-to-ten-year leases with modest annual rent escalations (typically 3% per year) give you rent certainty in a market where rents have grown 35% over five years. The risk of signing long is that your space needs change; the risk of signing short is that renewal options will likely come at market rents that are higher than today's. Engage a tenant representative to negotiate escalation caps, renewal option language, and co-tenancy protections before signing.",
   },
 ];
 
@@ -79,9 +79,9 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Tampa Bay Retail Market Q2 2026",
       description:
-        "Tampa Bay retail vacancy held at 3.8% in Q2 2026 — well below the national average and near historic lows for strip centers and grocery-anchored properties. What that means if you are leasing or investing.",
+        "Tampa Bay retail vacancy held at 3.8% in Q2 2026, well below the national average and near historic lows for strip centers and grocery-anchored properties. What that means if you are leasing or investing.",
       datePublished: "2026-08-14",
-      dateModified: "2026-10-27",
+      dateModified: "2026-12-08",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -148,7 +148,7 @@ const relatedLinks = [
   {
     title: "Tenant Representation Services",
     href: "/services/tenant-representation",
-    description: "How Barrett helps retail tenants find and negotiate the right space — at no cost to the tenant.",
+    description: "How Barrett helps retail tenants find and negotiate the right space, at no cost to the tenant.",
   },
   {
     title: "Investment Sales Services",
@@ -178,10 +178,10 @@ export default function TampaBayRetailMarketQ2Page() {
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          Tampa Bay&apos;s retail market entered the second half of 2026 with one of the tightest supply-demand balances in the region&apos;s recent history. Retail availability finished Q2 at 3.8% — up a modest 30 basis points year-over-year, but still nearly 40% below the national retail vacancy average of 6.0%. For context: the national average itself reflects a market that most real estate economists consider healthy. Tampa Bay retail, at 3.8%, is operating in a different category entirely — one where tenants face real scarcity and investors hold a structurally strong hand.
+          Tampa Bay&apos;s retail market entered the second half of 2026 with one of the tightest supply-demand balances in the region&apos;s recent history. Retail availability finished Q2 at 3.8%, up a modest 30 basis points year-over-year, but still nearly 40% below the national retail vacancy average of 6.0%. For context: the national average itself reflects a market that most real estate economists consider healthy. Tampa Bay retail, at 3.8%, is operating in a different category entirely, one where tenants face real scarcity and investors hold a structurally strong hand.
         </p>
         <p className="mt-4 text-lg leading-relaxed text-[#666666]">
-          Understanding what is driving this tightness, where the opportunities remain, and what the numbers mean for specific decisions — whether you are signing a lease or evaluating an acquisition — is the point of this post.
+          Understanding what is driving this tightness, where the opportunities remain, and what the numbers mean for specific decisions, whether you are signing a lease or evaluating an acquisition, is the point of this post.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Is Driving Tampa Bay&apos;s Retail Vacancy Below 4%?</h2>
@@ -189,13 +189,13 @@ export default function TampaBayRetailMarketQ2Page() {
           Three structural factors are holding Tampa Bay retail vacancy at levels well below the national average, and they are not going away quickly.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Population growth that keeps outrunning supply.</strong> Tampa Bay has added residents at one of the highest rates among major Sun Belt metros for five consecutive years. More people means more spending power, more service demand, and more businesses needing physical locations to serve them. Retail supply — new construction of strip centers, neighborhood centers, and grocery-anchored properties — has not kept pace. Permitting, construction costs, and financing constraints have all limited the pipeline, which means existing space is absorbing demand that would otherwise have had new options.
+          <strong>Population growth that keeps outrunning supply.</strong> Tampa Bay has added residents at one of the highest rates among major Sun Belt metros for five consecutive years. More people means more spending power, more service demand, and more businesses needing physical locations to serve them. Retail supply, new construction of strip centers, neighborhood centers, and grocery-anchored properties, has not kept pace. Permitting, construction costs, and financing constraints have all limited the pipeline, which means existing space is absorbing demand that would otherwise have had new options.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>A resilient consumer base across the income spectrum.</strong> Tampa Bay&apos;s retail demand is unusually broad. High-income households concentrated in South Tampa, Davis Islands, and the coastal communities of Pinellas County support premium concepts. The region&apos;s enormous middle-income base — spread across Hillsborough County&apos;s suburban corridors — drives the strip center and value retail demand that keeps those properties full. And the continued growth of workforce and affordable housing in areas like Riverview, Brandon, and northern Pasco County is creating new retail demand nodes faster than landlords can build to serve them.
+          <strong>A resilient consumer base across the income spectrum.</strong> Tampa Bay&apos;s retail demand is unusually broad. High-income households concentrated in South Tampa, Davis Islands, and the coastal communities of Pinellas County support premium concepts. The region&apos;s enormous middle-income base, spread across Hillsborough County&apos;s suburban corridors, drives the strip center and value retail demand that keeps those properties full. And the continued growth of workforce and affordable housing in areas like Riverview, Brandon, and northern Pasco County is creating new retail demand nodes faster than landlords can build to serve them.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Healthcare and services replacing traditional softline retail.</strong> The single most important structural shift in Tampa Bay&apos;s retail market over the past decade has been the replacement of apparel and discretionary softline tenants — the casualty of e-commerce competition — with healthcare services, fitness, wellness, and personal services that cannot be replicated online. Urgent care centers, dental offices, physical therapy practices, behavioral health providers, and optometry studios are now among the most active retail lease signers in the region. These tenants are creditworthy, sign long leases, and actually drive traffic. For landlords, the trade has been excellent. For the broader retail market, it has kept vacancy low in space that, in other markets, might have been left dark. This parallels what we have seen in <Link href="/blog/why-tampa-bay-cre-is-booming" className="text-accent underline">Tampa Bay&apos;s broader commercial real estate expansion</Link>.
+          <strong>Healthcare and services replacing traditional softline retail.</strong> The single most important structural shift in Tampa Bay&apos;s retail market over the past decade has been the replacement of apparel and discretionary softline tenants, the casualty of e-commerce competition, with healthcare services, fitness, wellness, and personal services that cannot be replicated online. Urgent care centers, dental offices, physical therapy practices, behavioral health providers, and optometry studios are now among the most active retail lease signers in the region. These tenants are creditworthy, sign long leases, and actually drive traffic. For landlords, the trade has been excellent. For the broader retail market, it has kept vacancy low in space that, in other markets, might have been left dark. This parallels what we have seen in <Link href="/blog/why-tampa-bay-cre-is-booming" className="text-accent underline">Tampa Bay&apos;s broader commercial real estate expansion</Link>.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Which Tampa Bay Retail Submarkets Are Tightest Right Now?</h2>
@@ -204,7 +204,7 @@ export default function TampaBayRetailMarketQ2Page() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li>
-            <strong>South Tampa and Hyde Park.</strong> The most undersupplied retail corridor in the metro. New construction is essentially impossible due to land constraints and neighborhood resistance, so vacancy in well-positioned South Tampa retail has hovered near 2% for several years. Rents for inline space in top corridors — South Howard Avenue, Bayshore Boulevard, MacDill Avenue — reflect that scarcity. End-caps with drive-through capability rarely come available, and when they do, they generate multiple competitive offers.
+            <strong>South Tampa and Hyde Park.</strong> The most undersupplied retail corridor in the metro. New construction is essentially impossible due to land constraints and neighborhood resistance, so vacancy in well-positioned South Tampa retail has hovered near 2% for several years. Rents for inline space in top corridors, South Howard Avenue, Bayshore Boulevard, MacDill Avenue, reflect that scarcity. End-caps with drive-through capability rarely come available, and when they do, they generate multiple competitive offers.
           </li>
           <li>
             <strong>Wesley Chapel and North Pasco.</strong> The fastest-growing residential submarket in Tampa Bay is generating sustained retail demand from residents who have fewer nearby options than their counterparts in more established corridors. Community center vacancy in Wesley Chapel and Land O&apos; Lakes is near 2%, and new pads at major intersections are leasing quickly. Fast-casual food, urgent care, and fitness concepts are particularly active here.
@@ -213,7 +213,7 @@ export default function TampaBayRetailMarketQ2Page() {
             <strong>Riverview and southern Hillsborough County.</strong> The population growth in the US-301 and US-41 corridors south of Tampa is translating directly into retail demand. Strip centers along Brandon Boulevard and near the Riverview Crossings and FishHawk ranch areas are seeing historically low vacancy, with landlords able to push rents meaningfully above 2023 levels. <Link href="/blog/riverview-fl-retail-leasing-guide" className="text-accent underline">Riverview retail leasing</Link> has become one of the more active segments in the county.
           </li>
           <li>
-            <strong>Westshore and Veterans Expressway corridor.</strong> The commercial density around Tampa International Airport and the Westshore business district — the largest office submarket in Tampa Bay — generates sustained retail demand from daytime workers, hotel guests, and residents of the growing apartment and condo base. Retail vacancy in grocery-anchored centers along this corridor is consistently near or below 3%.
+            <strong>Westshore and Veterans Expressway corridor.</strong> The commercial density around Tampa International Airport and the Westshore business district, the largest office submarket in Tampa Bay, generates sustained retail demand from daytime workers, hotel guests, and residents of the growing apartment and condo base. Retail vacancy in grocery-anchored centers along this corridor is consistently near or below 3%.
           </li>
           <li>
             <strong>St. Pete Beach and Pinellas coastal corridors.</strong> Tourism-driven retail along the Pinellas coast has its own seasonal rhythm, but off-season vacancy has tightened in recent years as more year-round residents have moved into previously seasonal markets. Ground-floor retail in mixed-use and hotel-adjacent positions is particularly competitive.
@@ -222,7 +222,7 @@ export default function TampaBayRetailMarketQ2Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are Retail Rental Rates in Tampa Bay in Mid-2026?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Tampa Bay retail rents have grown approximately 35% over the past five years — one of the strongest five-year runs on record for the market. As of Q2 2026, the general ranges by property type and submarket look like this:
+          Tampa Bay retail rents have grown approximately 35% over the past five years, one of the strongest five-year runs on record for the market. As of Q2 2026, the general ranges by property type and submarket look like this:
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li>
@@ -235,38 +235,38 @@ export default function TampaBayRetailMarketQ2Page() {
             <strong>End-caps and drive-through pads.</strong> Premium over inline of 25% to 50% is typical for end-cap positions with visibility and drive-through capability. In-demand corridors in Wesley Chapel, Riverview, and South Tampa have seen drive-through pad rents exceed $50 per square foot NNN for fast-food and coffee concepts.
           </li>
           <li>
-            <strong>Urban storefronts (South Tampa, Hyde Park, downtown Tampa).</strong> Ground-floor retail in the most walkable urban corridors commands $35 to $60 per square foot NNN or equivalent gross, depending on size and frontage. The premium reflects the irreplaceable nature of these locations — you simply cannot build more South Howard Avenue.
+            <strong>Urban storefronts (South Tampa, Hyde Park, downtown Tampa).</strong> Ground-floor retail in the most walkable urban corridors commands $35 to $60 per square foot NNN or equivalent gross, depending on size and frontage. The premium reflects the irreplaceable nature of these locations, you simply cannot build more South Howard Avenue.
           </li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Regardless of submarket, <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">understanding CAM charges</Link> is essential for any retail tenant. Triple-net retail leases pass property taxes, insurance, and common area maintenance costs to tenants on top of base rent — and those costs have risen materially in Florida as insurance markets have tightened. Model the fully loaded occupancy cost, not just the base rent, before committing to a lease.
+          Regardless of submarket, <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">understanding CAM charges</Link> is essential for any retail tenant. Triple-net retail leases pass property taxes, insurance, and common area maintenance costs to tenants on top of base rent, and those costs have risen materially in Florida as insurance markets have tightened. Model the fully loaded occupancy cost, not just the base rent, before committing to a lease.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Should Retail Tenants Know About Leasing Space in This Market?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The leverage balance in Tampa Bay retail has shifted toward landlords — and it has been shifting steadily for three years. That does not mean tenants have no negotiating room, but it does mean the rules have changed from what many small business owners experienced during the tenant-friendly conditions of 2020 and 2021.
+          The leverage balance in Tampa Bay retail has shifted toward landlords, and it has been shifting steadily for three years. That does not mean tenants have no negotiating room, but it does mean the rules have changed from what many small business owners experienced during the tenant-friendly conditions of 2020 and 2021.
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li>
-            <strong>Start your search 12 months before you need to open.</strong> In a 3.8% vacancy market, the best spaces go quickly and rarely come back to market. If you are targeting a specific submarket or corridor, 12 months of lead time gives you the ability to wait for the right space rather than settling for a second-choice location because you ran out of time. Starting at 6 months — which is what most small business tenants do — means you are competing for whatever is currently available, not what best fits your concept.
+            <strong>Start your search 12 months before you need to open.</strong> In a 3.8% vacancy market, the best spaces go quickly and rarely come back to market. If you are targeting a specific submarket or corridor, 12 months of lead time gives you the ability to wait for the right space rather than settling for a second-choice location because you ran out of time. Starting at 6 months, which is what most small business tenants do, means you are competing for whatever is currently available, not what best fits your concept.
           </li>
           <li>
-            <strong>Tenant improvement allowances have compressed.</strong> During the looser market of 2020 through 2022, landlords were offering generous TI packages — $60 to $100 per square foot in some cases — to attract tenants to vacant space. In the current tight market, those numbers have compressed significantly, particularly for smaller tenants without strong credit history. Budget for more of your own build-out capital and negotiate TI as part of a comprehensive lease package, not as an assumed line item.
+            <strong>Tenant improvement allowances have compressed.</strong> During the looser market of 2020 through 2022, landlords were offering generous TI packages, $60 to $100 per square foot in some cases, to attract tenants to vacant space. In the current tight market, those numbers have compressed significantly, particularly for smaller tenants without strong credit history. Budget for more of your own build-out capital and negotiate TI as part of a comprehensive lease package, not as an assumed line item.
           </li>
           <li>
             <strong>Free rent is shorter.</strong> One to three months of free rent during the build-out period remains standard in most strip center leases. The six-to-nine-month free rent packages that were common during the COVID-era correction are largely gone in the Tampa Bay market. There are still motivated landlords with specific spaces where the economics support it, but they are exceptions.
           </li>
           <li>
-            <strong>Co-tenancy clauses and kick-out rights are negotiable — if you ask.</strong> In tight markets, landlords resist tenant-protective lease provisions more aggressively. Co-tenancy clauses (which let you reduce rent or exit if anchor tenants leave) and kick-out rights (which let you exit early if sales thresholds are not met) still get done, but they require a skilled tenant representative and a landlord who values a long-term credit tenant over short-term economics. Engage a <Link href="/services/tenant-representation" className="text-accent underline">tenant representative</Link> early — their fee is paid by the landlord and their knowledge of which landlords will move on these terms is worth significantly more than their commission.
+            <strong>Co-tenancy clauses and kick-out rights are negotiable, if you ask.</strong> In tight markets, landlords resist tenant-protective lease provisions more aggressively. Co-tenancy clauses (which let you reduce rent or exit if anchor tenants leave) and kick-out rights (which let you exit early if sales thresholds are not met) still get done, but they require a skilled tenant representative and a landlord who values a long-term credit tenant over short-term economics. Engage a <Link href="/services/tenant-representation" className="text-accent underline">tenant representative</Link> early, their fee is paid by the landlord and their knowledge of which landlords will move on these terms is worth significantly more than their commission.
           </li>
           <li>
-            <strong>Consider off-market options.</strong> Not every available space is listed on CoStar or LoopNet. Landlords with upcoming lease expirations, tenants in financial distress, and properties under new ownership often represent off-market leasing opportunities that never reach the public market. A locally connected broker knows where these opportunities are before they are listed — in a 3.8% vacancy environment, the off-market inventory is where the best options tend to hide.
+            <strong>Consider off-market options.</strong> Not every available space is listed on CoStar or LoopNet. Landlords with upcoming lease expirations, tenants in financial distress, and properties under new ownership often represent off-market leasing opportunities that never reach the public market. A locally connected broker knows where these opportunities are before they are listed, in a 3.8% vacancy environment, the off-market inventory is where the best options tend to hide.
           </li>
         </ul>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Is Tampa Bay Retail a Good Investment Right Now?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The honest answer is yes — but with specific parameters. Tampa Bay retail fundamentals are among the strongest in the market&apos;s modern history: 3.8% vacancy, 35% five-year rent growth, a population base that is still expanding, and limited new supply coming online to relieve the pressure. For investors who evaluate retail through the lens of long-term occupancy stability, Tampa Bay presents a compelling case.
+          The honest answer is yes, but with specific parameters. Tampa Bay retail fundamentals are among the strongest in the market&apos;s modern history: 3.8% vacancy, 35% five-year rent growth, a population base that is still expanding, and limited new supply coming online to relieve the pressure. For investors who evaluate retail through the lens of long-term occupancy stability, Tampa Bay presents a compelling case.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Current cap rate ranges by product type:
@@ -279,11 +279,11 @@ export default function TampaBayRetailMarketQ2Page() {
             <strong>Unanchored strip centers (5,000 to 30,000 sq ft).</strong> 6.0% to 7.5% cap rates, with meaningful variation based on lease duration, tenant credit quality, and location. Strip centers with healthcare, QSR, and essential service tenants on five-to-ten-year leases are trading toward the tighter end. Centers with shorter lease terms or more speculative tenants price wider.
           </li>
           <li>
-            <strong>Single-tenant NNN retail (fast food, drug stores, dollar stores).</strong> <Link href="/blog/tampa-bay-nnn-cap-rates-2026" className="text-accent underline">NNN cap rates</Link> vary significantly by brand and lease term. Corporate-guaranteed QSR concepts with 10-plus years of remaining term are trading at 5.0% to 5.75%. Dollar store and auto parts assets — which have seen more investor concern about credit — are pricing at 6.25% to 7.25% depending on location and operator.
+            <strong>Single-tenant NNN retail (fast food, drug stores, dollar stores).</strong> <Link href="/blog/tampa-bay-nnn-cap-rates-2026" className="text-accent underline">NNN cap rates</Link> vary significantly by brand and lease term. Corporate-guaranteed QSR concepts with 10-plus years of remaining term are trading at 5.0% to 5.75%. Dollar store and auto parts assets, which have seen more investor concern about credit, are pricing at 6.25% to 7.25% depending on location and operator.
           </li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The key risk for retail investors in Tampa Bay right now is rent growth assumption. Rents have already grown 35% in five years. Underwriting another 35% over the next five years requires the same structural conditions to persist — continued population growth, continued supply constraint, and continued demand from healthcare and services tenants. Those conditions could persist; they could also moderate. Underwrite rent growth conservatively (3% to 4% annually) and let the occupancy story carry the investment thesis.
+          The key risk for retail investors in Tampa Bay right now is rent growth assumption. Rents have already grown 35% in five years. Underwriting another 35% over the next five years requires the same structural conditions to persist, continued population growth, continued supply constraint, and continued demand from healthcare and services tenants. Those conditions could persist; they could also moderate. Underwrite rent growth conservatively (3% to 4% annually) and let the occupancy story carry the investment thesis.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Before any acquisition, run a full <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">due diligence process</Link> and model your <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">return on investment</Link> with current insurance costs, not trailing data. Florida insurance premiums are a material variable in retail underwriting that surprises investors who rely on historical figures.
@@ -307,7 +307,7 @@ export default function TampaBayRetailMarketQ2Page() {
             <strong>Fitness and wellness.</strong> Club-format gyms, boutique fitness studios (cycling, pilates, yoga), and spa/wellness concepts are major strip center tenants throughout the market. Tampa Bay&apos;s outdoor lifestyle and health-conscious demographic make it a fertile market for this category. Many concepts that started in South Tampa and Hyde Park have expanded to suburban corridors in Wesley Chapel, Riverview, and Land O&apos; Lakes over the past three years.
           </li>
           <li>
-            <strong>Fast-casual food and beverage.</strong> <Link href="/blog/tampa-bay-restaurant-food-beverage-space-2026" className="text-accent underline">Food and beverage</Link> remains one of the most active retail leasing categories, though it is also one of the highest-risk for landlords. Drive-through concepts command the premium positions. Sit-down concepts in high-traffic neighborhoods perform well; concepts in secondary locations that depend on destination traffic carry more operational risk. National fast-casual chains with drive-through capability — coffee, tacos, chicken sandwiches — are actively seeking end-cap and pad positions throughout the metro.
+            <strong>Fast-casual food and beverage.</strong> <Link href="/blog/tampa-bay-restaurant-food-beverage-space-2026" className="text-accent underline">Food and beverage</Link> remains one of the most active retail leasing categories, though it is also one of the highest-risk for landlords. Drive-through concepts command the premium positions. Sit-down concepts in high-traffic neighborhoods perform well; concepts in secondary locations that depend on destination traffic carry more operational risk. National fast-casual chains with drive-through capability, coffee, tacos, chicken sandwiches, are actively seeking end-cap and pad positions throughout the metro.
           </li>
           <li>
             <strong>Essential personal services.</strong> Nail salons, hair salons and barbershops, dry cleaners, pet grooming, and similar essential-service concepts continue to fill smaller strip center spaces (800 to 2,500 sq ft) with good credit performance. These tenants have proven remarkably resilient through economic cycles and represent stable, low-glamour occupancy that landlords value more than many give credit for.
@@ -316,10 +316,10 @@ export default function TampaBayRetailMarketQ2Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Is the New Retail Construction Pipeline in Tampa Bay?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          New retail supply remains constrained — which is a primary reason vacancy has stayed so low. The construction pipeline for traditional strip center and neighborhood center product is thin, limited primarily to pad sites within larger residential and mixed-use developments in the growth corridors of northern Hillsborough, Pasco County, and southern Manatee County.
+          New retail supply remains constrained, which is a primary reason vacancy has stayed so low. The construction pipeline for traditional strip center and neighborhood center product is thin, limited primarily to pad sites within larger residential and mixed-use developments in the growth corridors of northern Hillsborough, Pasco County, and southern Manatee County.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The more active form of new retail supply in the Tampa Bay market is ground-floor retail embedded in mixed-use residential developments — the 5,000 to 30,000 square feet of street-level commercial space that comes with new apartment and condo towers in urban submarkets like downtown Tampa, the Water Street district, and the emerging Gasworx development in Ybor City. This form of retail tends to serve the immediate residential community rather than drawing regional traffic, which makes it well-suited to restaurants, coffee shops, fitness, and neighborhood services rather than the larger-format tenants who drive traffic to suburban strip centers.
+          The more active form of new retail supply in the Tampa Bay market is ground-floor retail embedded in mixed-use residential developments, the 5,000 to 30,000 square feet of street-level commercial space that comes with new apartment and condo towers in urban submarkets like downtown Tampa, the Water Street district, and the emerging Gasworx development in Ybor City. This form of retail tends to serve the immediate residential community rather than drawing regional traffic, which makes it well-suited to restaurants, coffee shops, fitness, and neighborhood services rather than the larger-format tenants who drive traffic to suburban strip centers.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The bottom line on supply: do not expect new construction to relieve vacancy pressure in established corridors over the next 12 to 24 months. If you need space in a specific location, the constraint is real and will stay real.
@@ -327,10 +327,10 @@ export default function TampaBayRetailMarketQ2Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line on Tampa Bay Retail in Mid-2026</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Tampa Bay retail at 3.8% vacancy is one of the tightest major-market retail environments in the country — and the structural drivers that created that tightness are not going to unwind quickly. Population growth continues to outrun supply. Healthcare and services tenants are filling space that traditional softline retail once occupied. And the financing environment for new construction remains challenging enough to suppress most speculative development.
+          Tampa Bay retail at 3.8% vacancy is one of the tightest major-market retail environments in the country, and the structural drivers that created that tightness are not going to unwind quickly. Population growth continues to outrun supply. Healthcare and services tenants are filling space that traditional softline retail once occupied. And the financing environment for new construction remains challenging enough to suppress most speculative development.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          For tenants, the message is simple: if you need space, start early, bring professional representation, and do not assume the space you want will be available when you finally decide to move. For investors, the message is equally clear: Tampa Bay retail offers some of the best fundamental support in the Sun Belt, and the current pricing reflects that — which means underwriting discipline on rent growth assumptions and insurance costs is what separates a sound acquisition from an overpriced one.
+          For tenants, the message is simple: if you need space, start early, bring professional representation, and do not assume the space you want will be available when you finally decide to move. For investors, the message is equally clear: Tampa Bay retail offers some of the best fundamental support in the Sun Belt, and the current pricing reflects that, which means underwriting discipline on rent growth assumptions and insurance costs is what separates a sound acquisition from an overpriced one.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           With 23+ years of real estate experience across Tampa Bay, I work with retail tenants finding space and investors evaluating retail acquisitions throughout Hillsborough, Pinellas, Pasco, and Manatee Counties. Whether you are opening a first location, expanding a concept, or evaluating a strip center purchase, local market knowledge makes the difference in a 3.8% vacancy environment. Let&apos;s talk about what fits your situation.
@@ -346,7 +346,7 @@ export default function TampaBayRetailMarketQ2Page() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-8 text-2xl font-bold text-black sm:text-3xl">
-            Tampa Bay Retail Market — Frequently Asked Questions
+            Tampa Bay Retail Market, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqItems} />
         </div>

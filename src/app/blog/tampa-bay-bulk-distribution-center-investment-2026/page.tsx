@@ -11,7 +11,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 /* -------------------------------------------------------------------
  * Blog: Tampa Bay Bulk Distribution Center Investment 2026
  * $133M Sherwin-Williams sale in Winter Haven spotlights the I-4
- * corridor bulk distribution market — cap rates, site criteria,
+ * corridor bulk distribution market, cap rates, site criteria,
  * and what institutional buyers are targeting.
  * ----------------------------------------------------------------- */
 
@@ -45,19 +45,19 @@ const faqItems = [
     question:
       "What did the Sherwin-Williams distribution center in Winter Haven sell for in 2026?",
     answer:
-      "A 685,000-square-foot Sherwin-Williams distribution center in Winter Haven, Florida sold for $133 million in October 2026 — approximately $194 per square foot. An East Coast-based company was the buyer, and SRS Real Estate Partners brokered the transaction. The price per square foot is consistent with recent bulk distribution trades in the I-4 corridor, where well-leased, modern distribution centers with strong tenant credit and clear-height specifications that meet current logistics requirements have been trading in the $180 to $220 per square foot range. The deal is one of the largest single-asset industrial transactions to close in the Tampa Bay / Polk County region in 2026 and underscores the sustained institutional appetite for credit-tenanted distribution assets in Florida's central logistics corridor.",
+      "A 685,000-square-foot Sherwin-Williams distribution center in Winter Haven, Florida sold for $133 million in October 2026, approximately $194 per square foot. An East Coast-based company was the buyer, and SRS Real Estate Partners brokered the transaction. The price per square foot is consistent with recent bulk distribution trades in the I-4 corridor, where well-leased, modern distribution centers with strong tenant credit and clear-height specifications that meet current logistics requirements have been trading in the $180 to $220 per square foot range. The deal is one of the largest single-asset industrial transactions to close in the Tampa Bay / Polk County region in 2026 and underscores the sustained institutional appetite for credit-tenanted distribution assets in Florida's central logistics corridor.",
   },
   {
     question:
       "What cap rates are bulk distribution centers trading at in the Tampa Bay area in 2026?",
     answer:
-      "Bulk distribution centers (500,000 SF and above) with long-term leases to investment-grade or strong-credit tenants are trading at cap rates in the 5.0% to 5.75% range in the Tampa Bay and I-4 corridor market in 2026. Single-tenant net-leased distribution assets with 10 or more years of lease term remaining and corporate guarantee from a publicly rated tenant represent the tightest pricing — those deals are clearing at 4.75% to 5.25%. Assets with shorter remaining lease term, smaller tenant credit profiles, or functional obsolescence (inadequate clear height, insufficient dock doors, older fire suppression systems) trade at wider cap rates in the 5.75% to 6.5% range, reflecting the re-leasing execution risk investors are pricing in. The Sherwin-Williams Winter Haven sale at approximately $194 per square foot implies a cap rate consistent with the mid-5% range for a well-leased asset with a strong national credit tenant — in line with where the market has been pricing similar transactions throughout 2026.",
+      "Bulk distribution centers (500,000 SF and above) with long-term leases to investment-grade or strong-credit tenants are trading at cap rates in the 5.0% to 5.75% range in the Tampa Bay and I-4 corridor market in 2026. Single-tenant net-leased distribution assets with 10 or more years of lease term remaining and corporate guarantee from a publicly rated tenant represent the tightest pricing, those deals are clearing at 4.75% to 5.25%. Assets with shorter remaining lease term, smaller tenant credit profiles, or functional obsolescence (inadequate clear height, insufficient dock doors, older fire suppression systems) trade at wider cap rates in the 5.75% to 6.5% range, reflecting the re-leasing execution risk investors are pricing in. The Sherwin-Williams Winter Haven sale at approximately $194 per square foot implies a cap rate consistent with the mid-5% range for a well-leased asset with a strong national credit tenant, in line with where the market has been pricing similar transactions throughout 2026.",
   },
   {
     question:
       "Why are investors targeting distribution centers in the Tampa Bay / I-4 corridor?",
     answer:
-      "The Tampa Bay and central Florida I-4 corridor has become one of the most strategically important logistics nodes in the southeastern United States. Several structural factors drive institutional investor demand. First, geographic centrality: the I-4 corridor connects Tampa's Port on the Gulf Coast with Orlando's distribution hubs and provides efficient access to I-75, I-95, and the broader Southeast US highway network — a location profile that matches the requirements of regional distribution operations serving Florida's 23-million-person consumer market. Second, population growth: Florida continues to grow faster than almost any other state, and the households being added in Tampa Bay, Central Florida, and the I-4 corridor represent incremental demand for last-mile and regional distribution capacity. Third, the Port of Tampa Bay: ongoing investment at Port Tampa Bay, including new terminal capacity, has made Tampa a more competitive import gateway, supporting demand for distribution assets within efficient reach of port facilities. Fourth, supply discipline: while Tampa Bay has absorbed significant new industrial development, the speculative pipeline has remained more disciplined than in some competing Sun Belt markets, supporting vacancy rates and rent growth that have justified the cap rates institutional buyers are paying.",
+      "The Tampa Bay and central Florida I-4 corridor has become one of the most strategically important logistics nodes in the southeastern United States. Several structural factors drive institutional investor demand. First, geographic centrality: the I-4 corridor connects Tampa's Port on the Gulf Coast with Orlando's distribution hubs and provides efficient access to I-75, I-95, and the broader Southeast US highway network, a location profile that matches the requirements of regional distribution operations serving Florida's 23-million-person consumer market. Second, population growth: Florida continues to grow faster than almost any other state, and the households being added in Tampa Bay, Central Florida, and the I-4 corridor represent incremental demand for last-mile and regional distribution capacity. Third, the Port of Tampa Bay: ongoing investment at Port Tampa Bay, including new terminal capacity, has made Tampa a more competitive import gateway, supporting demand for distribution assets within efficient reach of port facilities. Fourth, supply discipline: while Tampa Bay has absorbed significant new industrial development, the speculative pipeline has remained more disciplined than in some competing Sun Belt markets, supporting vacancy rates and rent growth that have justified the cap rates institutional buyers are paying.",
   },
   {
     question:
@@ -69,7 +69,7 @@ const faqItems = [
     question:
       "Should private investors consider bulk distribution centers in Tampa Bay?",
     answer:
-      "Bulk distribution centers are predominantly an institutional product category — the absolute price point (typically $50 million to $200 million+ for quality assets), lease complexity, and tenant sophistication required to underwrite these investments places most single-asset bulk distribution deals outside the practical reach of private investors. However, smaller-format distribution and warehouse assets in the 50,000 to 200,000 square foot range offer private investors access to the same fundamental trends at more accessible price points, particularly in Polk County and eastern Hillsborough County where cap rates remain wider than the Tampa core. The SBA 504 loan program provides an effective financing structure for owner-users and investors purchasing industrial assets in the $3 million to $20 million range. Investors seeking to sell distribution or warehouse assets — whether to exit a position or access capital for redeployment — can connect with buyers through Barrett Henry's commercial dispositions service at hencre.com/services/dispositions.",
+      "Bulk distribution centers are predominantly an institutional product category, the absolute price point (typically $50 million to $200 million+ for quality assets), lease complexity, and tenant sophistication required to underwrite these investments places most single-asset bulk distribution deals outside the practical reach of private investors. However, smaller-format distribution and warehouse assets in the 50,000 to 200,000 square foot range offer private investors access to the same fundamental trends at more accessible price points, particularly in Polk County and eastern Hillsborough County where cap rates remain wider than the Tampa core. The SBA 504 loan program provides an effective financing structure for owner-users and investors purchasing industrial assets in the $3 million to $20 million range. Investors seeking to sell distribution or warehouse assets, whether to exit a position or access capital for redeployment, can connect with buyers through Barrett Henry's commercial dispositions service at hencre.com/services/dispositions.",
   },
 ];
 
@@ -105,7 +105,7 @@ const schema = {
       description:
         "A 685,000-SF Sherwin-Williams distribution center in Winter Haven sold for $133 million in October 2026. Here is what the deal reveals about cap rates, buyer profiles, and the investment outlook for bulk distribution assets in the Tampa Bay / I-4 corridor.",
       datePublished: "2026-10-29",
-      dateModified: "2026-11-02",
+      dateModified: "2026-12-08",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -140,7 +140,7 @@ const relatedLinks = [
       "Vacancy, rent, and absorption data for Tampa Bay industrial heading into Q4 2026.",
   },
   {
-    title: "Tampa Bay Spec Industrial Pipeline 2026–2027",
+    title: "Tampa Bay Spec Industrial Pipeline 2026-2027",
     href: "/blog/tampa-bay-spec-industrial-pipeline-2026-2027",
     description:
       "What is under construction and delivering across the Tampa Bay industrial market.",
@@ -149,7 +149,7 @@ const relatedLinks = [
     title: "East Tampa US-301 Industrial Corridor 2026",
     href: "/blog/east-tampa-us-301-industrial-corridor-2026",
     description:
-      "Tampa Bay's primary bulk industrial submarket — sites, rents, and investment fundamentals.",
+      "Tampa Bay's primary bulk industrial submarket, sites, rents, and investment fundamentals.",
   },
   {
     title: "Lakeland Warehouse & Industrial Growth",
@@ -167,13 +167,13 @@ const relatedLinks = [
     title: "Tampa Bay Small-Bay Industrial & Flex 2026",
     href: "/blog/tampa-bay-small-bay-industrial-flex-2026",
     description:
-      "The 5,000–30,000 SF industrial flex market for owner-users and private investors.",
+      "The 5,000-30,000 SF industrial flex market for owner-users and private investors.",
   },
   {
     title: "Tampa Bay Industrial REITs & Institutional Capital 2026",
     href: "/blog/tampa-bay-industrial-reit-institutional-capital-2026",
     description:
-      "Who is buying Tampa Bay industrial — the institutional buyer landscape.",
+      "Who is buying Tampa Bay industrial, the institutional buyer landscape.",
   },
   {
     title: "Port Tampa Bay Expansion & Industrial CRE",
@@ -191,7 +191,7 @@ const relatedLinks = [
     title: "Tampa Bay Cold Storage CRE 2026",
     href: "/blog/tampa-bay-cold-storage-cre-2026",
     description:
-      "Temperature-controlled distribution — the highest-rent segment of the industrial market.",
+      "Temperature-controlled distribution, the highest-rent segment of the industrial market.",
   },
 ];
 
@@ -220,8 +220,8 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
           In October 2026, a 685,000-square-foot Sherwin-Williams distribution
-          center in Winter Haven sold for $133 million — approximately $194 per
-          square foot — in one of the largest single-asset industrial
+          center in Winter Haven sold for $133 million, approximately $194 per
+          square foot, in one of the largest single-asset industrial
           transactions to close in the Tampa Bay / Polk County region this year.
           The deal is a benchmark for what institutional buyers are paying for
           bulk distribution assets in the I-4 corridor, and it reinforces the
@@ -239,14 +239,14 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           The $133 million price tag reflects three intersecting factors that
           define premium pricing in the bulk industrial market: tenant credit,
           building specification, and location. Sherwin-Williams is a
-          publicly-traded, investment-grade company — the kind of credit profile
+          publicly-traded, investment-grade company, the kind of credit profile
           that institutional buyers pay the tightest cap rates to acquire. A
           685,000-square-foot building in the Winter Haven / Polk County
           submarket represents a scale and footprint that serves as a true
           regional distribution asset, not a local warehousing play. And the
-          I-4 corridor location provides exactly the logistical connectivity —
+          I-4 corridor location provides exactly the logistical connectivity,
           efficient access to Tampa, Orlando, and the broader Southeast US
-          highway network — that makes a distribution facility operationally
+          highway network, that makes a distribution facility operationally
           valuable to a national manufacturer.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
@@ -260,7 +260,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           figures.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The buyer — an unidentified East Coast company — is consistent with
+          The buyer, an unidentified East Coast company, is consistent with
           the profile of the institutional investors and private equity funds
           that have been the primary acquirers of credit-tenanted industrial
           assets across the Sun Belt in 2026. These buyers are making long-term
@@ -295,15 +295,15 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           exceeds 23 million residents, and the Tampa Bay metro has grown faster
           than almost any comparable market in the country over the past decade.
           Every new household in the region represents incremental demand for
-          the goods that move through distribution facilities — groceries,
+          the goods that move through distribution facilities, groceries,
           e-commerce deliveries, building materials, consumer packaged goods.
           That demand does not require an economic cycle to generate; it is a
           function of population, and the population is still growing.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Port Tampa Bay investment.</strong> Ongoing capital investment
-          at Port Tampa Bay — including new terminal capacity and channel
-          improvements — has strengthened Tampa&apos;s position as a Gulf Coast
+          at Port Tampa Bay, including new terminal capacity and channel
+          improvements, has strengthened Tampa&apos;s position as a Gulf Coast
           import gateway. A more competitive port creates upstream demand for
           distribution capacity within efficient trucking distance of port
           facilities. Our{" "}
@@ -320,7 +320,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           single most important logistics spine in the state of Florida. A
           distribution center positioned along I-4 between Tampa and Orlando can
           serve the entire Florida consumer market with a single-shift drive
-          radius — a geographic efficiency that no other in-state location can
+          radius, a geographic efficiency that no other in-state location can
           match. The Lakeland / Winter Haven / Plant City nodes along I-4 in
           Polk County sit at the geographic midpoint of this corridor, which is
           why they have attracted the largest concentration of bulk distribution
@@ -330,7 +330,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           <strong>Disciplined supply.</strong> While Tampa Bay has delivered
           significant new industrial square footage since 2021, the speculative
           pipeline has remained more measured than in competing Sun Belt markets
-          — Phoenix, Atlanta, Dallas — that overbuilt and are working through
+         , Phoenix, Atlanta, Dallas, that overbuilt and are working through
           elevated vacancy as a result. Tampa Bay industrial vacancy has stayed
           below 6% throughout 2026, compared to national averages that reached
           7% to 8% in some reports. Our full{" "}
@@ -369,7 +369,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           <li>
             <strong>Dock doors.</strong> One dock door per 8,000 to 10,000
             square feet is standard for distribution use. Cross-dock
-            configurations — dock doors on both long walls — are preferred by
+            configurations, dock doors on both long walls, are preferred by
             high-throughput distribution and parcel operations and command
             premium pricing when combined with Class A clear height.
           </li>
@@ -510,7 +510,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           near-term lease expiration, below-market rents, or functional
           obsolescence that can be corrected. These buyers target entry cap
           rates of 5.5% to 6.5% and underwrite to mark-to-market upside at
-          lease renewal — a viable strategy in Tampa Bay where market rents for
+          lease renewal, a viable strategy in Tampa Bay where market rents for
           Class A distribution space have increased 20% to 30% since 2021 and
           many existing leases still reflect below-market base rents from prior
           cycles.
@@ -521,12 +521,12 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           attracted by the state&apos;s population growth story, the no-income-tax
           environment, and the relative value comparison to coastal markets in
           the Northeast and Mid-Atlantic where industrial cap rates have
-          compressed to sub-4.5%. The Sherwin-Williams buyer — described as an
-          East Coast company — is consistent with this pattern.
+          compressed to sub-4.5%. The Sherwin-Williams buyer, described as an
+          East Coast company, is consistent with this pattern.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Owner-users</strong> represent the primary buyer category for
-          industrial assets below $15 million in the Tampa Bay market — the
+          industrial assets below $15 million in the Tampa Bay market, the
           smaller-format distribution, flex, and light industrial buildings that
           make up the majority of transaction volume by count if not by dollar
           volume. For these buyers, the SBA 504 loan program provides a 10%
@@ -548,7 +548,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
         </h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The $194 per square foot on the Sherwin-Williams trade sits at the
-          premium end of the Tampa Bay industrial transaction range — but it is
+          premium end of the Tampa Bay industrial transaction range, but it is
           important to understand that bulk distribution trades at a different
           standard than the broader industrial market. The comparison across
           product types helps clarify what institutional pricing actually means
@@ -565,7 +565,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           >
             Tampa Bay small-bay industrial and flex guide
           </Link>{" "}
-          covers this segment in detail — it is the most accessible entry point
+          covers this segment in detail, it is the most accessible entry point
           for private investors and owner-users in the industrial market.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
@@ -613,7 +613,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Rent growth sustainability.</strong> Class A bulk distribution
           rents in the I-4 corridor are running $8.50 to $11.00 per square foot
-          NNN in 2026 — a level that makes development economics pencil for
+          NNN in 2026, a level that makes development economics pencil for
           build-to-suit projects but not for highly speculative development at
           current construction costs and land prices. That supply discipline
           should support continued, if more moderate, rent growth through 2027
@@ -623,8 +623,8 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Nearshoring tailwind.</strong> Continued reshoring of
           manufacturing and distribution operations from Asia to the United
-          States — driven by supply chain resilience concerns and shifting trade
-          policy — benefits Southeast US logistics markets disproportionately.
+          States, driven by supply chain resilience concerns and shifting trade
+          policy, benefits Southeast US logistics markets disproportionately.
           Florida&apos;s ports, highway network, and business environment position
           Tampa Bay and the I-4 corridor as natural beneficiaries of
           nearshoring-driven demand for distribution space.
@@ -637,14 +637,14 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
           in-place yield, and be rigorous about re-leasing assumptions on assets
           with near-term lease expiration. The Sherwin-Williams sale
           demonstrates that institutional-grade assets in premier locations will
-          continue to attract institutional capital at premium pricing — the
+          continue to attract institutional capital at premium pricing, the
           question for any individual acquisition is whether the specific asset
           justifies that premium or belongs in a different pricing tier.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           With 23+ years of commercial real estate experience across Tampa Bay
           and the I-4 corridor, I work with investors evaluating industrial
-          acquisitions at every price point — from owner-user flex buildings
+          acquisitions at every price point, from owner-user flex buildings
           financed with SBA 504 to larger institutional-quality distribution
           assets. Whether you are looking to buy, sell, or assess the market
           value of a distribution center in Hillsborough, Polk, or Pasco County,
@@ -659,7 +659,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-8 text-2xl font-bold text-black sm:text-3xl">
-            Tampa Bay Bulk Distribution Center Investment — Frequently Asked
+            Tampa Bay Bulk Distribution Center Investment, Frequently Asked
             Questions
           </h2>
           <FAQAccordion items={faqItems} />
@@ -704,7 +704,7 @@ export default function TampaBayBulkDistributionCenterInvestmentPage() {
 
       <CTASection
         heading="Looking to Buy or Sell a Distribution Center in Tampa Bay?"
-        body="I help industrial investors evaluate acquisitions and help owner-users purchase warehouse and distribution space across Tampa Bay and the I-4 corridor. Call (813) 733-7907 or reach out below — let's talk about what the current distribution center market means for your situation."
+        body="I help industrial investors evaluate acquisitions and help owner-users purchase warehouse and distribution space across Tampa Bay and the I-4 corridor. Call (813) 733-7907 or reach out below, let's talk about what the current distribution center market means for your situation."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
