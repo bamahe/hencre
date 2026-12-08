@@ -2698,5 +2698,21 @@
     "county": "Pasco",
     "businessType": null,
     "image": null
+  },
+  {
+    "slug": "wesley-chapel-commercial-real-estate-market-guide-2026",
+    "title": "Wesley Chapel CRE: What Investors & Tenants Must Know",
+    "excerpt": "Wesley Chapel is one of Florida's fastest-growing commercial submarkets, with high-traffic retail corridors, industrial demand near I-75, and a consumer base that keeps expanding. Here's what investors and tenants need to know right now.",
+    "date": "2026-12-08",
+    "category": "city-market",
+    "city": "Wesley Chapel",
+    "county": "Pasco",
+    "businessType": null,
+    "image": {
+      "url": "/images/blog/wesley-chapel-commercial-real-estate-market-guide-2026.jpg",
+      "alt": "A row of white houses sitting next to a lush green park",
+      "photographer": "Brian Zajac",
+      "link": "https://unsplash.com/@brianzajac"
+    }
   }
 ]
