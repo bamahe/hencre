@@ -7750,3 +7750,49 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/lakeland-polk-county-nnn-cap-rate-investor-strategy-2026`
 - Fixed 13 em dashes (-- replacement with commas)
 - Updated dateModified to "2026-11-28"
+
+---
+
+## Batch 88 -- 2026-12-08
+
+**Commit:** `97bef91` | **Build:** clean (0 errors, 402 pages) | **Pages improved:** 10
+
+### 1. `/blog/tampa-bay-cre-debt-maturity-wall-2026`
+- Fixed 59 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 2. `/blog/tampa-bay-bulk-distribution-center-investment-2026`
+- Fixed 41 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 3. `/blog/thea-downtown-tampa-redevelopment-cre-2026`
+- Fixed 50 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 4. `/blog/tampa-bay-retail-market-q2-2026`
+- Fixed 50 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 5. `/blog/tampa-bay-industrial-market-q4-2026`
+- Fixed 52 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 6. `/blog/plant-city-commercial-real-estate-2026`
+- Fixed 48 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 7. `/blog/north-tampa-usf-corridor-commercial-real-estate-2026`
+- Fixed 50 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 8. `/blog/tampa-bay-retail-market-q4-2026`
+- Fixed 45 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 9. `/blog/tampa-rays-ballpark-dale-mabry-cre-2026`
+- Fixed 51 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
+
+### 10. `/blog/tampa-bay-retail-space-shortage-tenants-2026`
+- Fixed 47 em/en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-08"
