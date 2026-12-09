@@ -4,6 +4,60 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 95 -- 2026-12-09
+
+**Commit:** `098f4a4` | **Build:** clean (0 errors) | **Pages improved:** 10
+
+### 1. `/blog/tampa-bay-spec-suites-office-2026`
+- Fixed 45 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 2. `/blog/water-street-tampa-33-story-tower-downtown-cre-2026`
+- Fixed 41 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 3. `/blog/tampa-bay-qsr-drive-thru-nnn-investment-2026`
+- Fixed 44 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 4. `/blog/wesley-chapel-commercial-real-estate-2026`
+- Fixed 42 em dashes and 1 en dash (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 5. `/blog/lakeland-warehouse-industrial-growth`
+- Fixed 40 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 6. `/blog/wesley-chapel-i75-industrial-warehouse-q4-2026`
+- Fixed 35 em dashes and 1 en dash (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-09"
+
+### 7. `/blog/tampa-international-airport-cre-2026`
+- Fixed 29 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 8. `/blog/tampa-bay-cannabis-dispensary-nnn-investment-2026`
+- Fixed 47 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+
+### 9. `/blog/florida-business-rent-tax-repeal-tampa-bay`
+- Fixed 30 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+### 10. `/blog/tampa-mall-redevelopment-mixed-use-2026`
+- Fixed 38 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-09"
+- Updated last updated text to December 2026
+
+---
+
 ## Batch 94 -- 2026-12-07
 
 **Commit:** `efa52e4` | **Build:** clean (0 errors, 401 pages) | **Pages improved:** 10
