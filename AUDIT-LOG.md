@@ -7850,3 +7850,53 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/tampa-bay-retail-space-shortage-tenants-2026`
 - Fixed 47 em/en dashes (replaced with commas/hyphens)
 - Updated dateModified to "2026-12-08"
+
+---
+
+## Batch 89 -- 2026-12-10
+
+**Commit:** `` | **Build:** clean (0 errors, 403 pages) | **Pages improved:** 10
+
+### 1. `/blog/bradenton-manatee-county-cre-hidden-gem-2026`
+- Added dateModified "2026-12-10"
+- Fixed jobTitle from "Commercial Real Estate Advisor" to full credentials format
+- Fixed 7 em dashes (replaced with commas)
+
+### 2. `/blog/wesley-chapel-commercial-real-estate-market-guide-2026`
+- Added dateModified "2026-12-10"
+- Fixed jobTitle from "Commercial Real Estate Advisor" to full credentials format
+- Fixed 20 em dashes (replaced with commas)
+
+### 3. `/blog/tampa-bay-corporate-hq-relocations-office-cre-2026`
+- Fixed 45 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-10"
+
+### 4. `/blog/zephyrhills-east-pasco-county-commercial-real-estate-2026`
+- Fixed 45 em dashes and 2 en dashes (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-10"
+
+### 5. `/blog/pinellas-park-commercial-real-estate-2026`
+- Fixed 38 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-10"
+
+### 6. `/blog/tampa-bay-office-market-q4-2026`
+- Fixed 31 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-10"
+
+### 7. `/blog/st-pete-edge-district-cre-2026`
+- Fixed 41 em dashes (replaced with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-10"
+
+### 8. `/blog/tampa-bay-small-bay-industrial-flex-2026`
+- Fixed 33 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-10"
+
+### 9. `/blog/tampa-bay-industrial-market-q2-2026`
+- Fixed 31 em dashes (replaced with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-10"
+
+### 10. `/blog/port-tampa-bay-expansion-industrial-cre-investors`
+- Fixed 35 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-10"

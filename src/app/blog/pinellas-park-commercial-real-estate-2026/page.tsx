@@ -10,8 +10,8 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Blog: Pinellas Park Commercial Real Estate 2026
- * The geographic center of Pinellas County — US-19, Park Blvd,
- * 49th Street corridors — is an underappreciated CRE market.
+ * The geographic center of Pinellas County, US-19, Park Blvd,
+ * 49th Street corridors, is an underappreciated CRE market.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pinellas Park Commercial Real Estate 2026",
     description:
-      "Industrial, retail, and office opportunities along the US-19 and Park Boulevard corridors in Pinellas Park — the underappreciated commercial hub at the center of Pinellas County.",
+      "Industrial, retail, and office opportunities along the US-19 and Park Boulevard corridors in Pinellas Park, the underappreciated commercial hub at the center of Pinellas County.",
     url: "https://hencre.com/blog/pinellas-park-commercial-real-estate-2026",
     type: "article",
     images: [
@@ -40,27 +40,27 @@ const faqItems = [
   {
     question: "What types of commercial property are available in Pinellas Park?",
     answer:
-      "Pinellas Park offers a broad cross-section of commercial inventory dominated by industrial and flex space. Industrial — including warehouse, distribution, and light manufacturing — accounts for roughly 55% of the commercial space available for lease, with over 2.8 million square feet in the market. Retail space is tightly held along the US-19 and Park Boulevard corridors, with vacancy below 4%. Office inventory is limited by design, though multi-tenant professional parks and medical office clusters exist near the 49th Street N corridor and the Interstate 275 interchange area.",
+      "Pinellas Park offers a broad cross-section of commercial inventory dominated by industrial and flex space. Industrial, including warehouse, distribution, and light manufacturing, accounts for roughly 55% of the commercial space available for lease, with over 2.8 million square feet in the market. Retail space is tightly held along the US-19 and Park Boulevard corridors, with vacancy below 4%. Office inventory is limited by design, though multi-tenant professional parks and medical office clusters exist near the 49th Street N corridor and the Interstate 275 interchange area.",
   },
   {
     question: "What are industrial asking rents in Pinellas Park in 2026?",
     answer:
-      "Industrial asking rents in Pinellas Park range from approximately $10.00 to $15.00 per square foot NNN depending on building age, clear height, and bay configuration. Small-bay flex product — spaces between 1,500 and 8,000 square feet serving contractors, light manufacturers, and distributors — consistently commands the upper end of the range given severe supply constraints. Larger-bay warehouse product with 24-foot or higher clear height runs $10.50 to $13.00 per square foot NNN. Rents have risen sharply since 2021 and have not meaningfully corrected despite the broader Pinellas County industrial vacancy increase.",
+      "Industrial asking rents in Pinellas Park range from approximately $10.00 to $15.00 per square foot NNN depending on building age, clear height, and bay configuration. Small-bay flex product, spaces between 1,500 and 8,000 square feet serving contractors, light manufacturers, and distributors, consistently commands the upper end of the range given severe supply constraints. Larger-bay warehouse product with 24-foot or higher clear height runs $10.50 to $13.00 per square foot NNN. Rents have risen sharply since 2021 and have not meaningfully corrected despite the broader Pinellas County industrial vacancy increase.",
   },
   {
     question: "Is Pinellas Park a good place to invest in commercial real estate?",
     answer:
-      "Pinellas Park offers compelling fundamentals for the right buyer. Land is scarce across all of Pinellas County, so functional existing industrial and flex product in Pinellas Park benefits from geographic supply constraints that do not exist in the I-4 corridor or South Hillsborough. The city's central location — equidistant between St. Pete and Clearwater, with direct access to I-275 and US-19 — gives tenants multimodal access without the land cost premium of Clearwater Beach-adjacent markets. Owner-users and small investors seeking sub-$5 million industrial acquisitions find better cap rates here than in the Westshore or downtown St. Pete markets.",
+      "Pinellas Park offers compelling fundamentals for the right buyer. Land is scarce across all of Pinellas County, so functional existing industrial and flex product in Pinellas Park benefits from geographic supply constraints that do not exist in the I-4 corridor or South Hillsborough. The city's central location, equidistant between St. Pete and Clearwater, with direct access to I-275 and US-19, gives tenants multimodal access without the land cost premium of Clearwater Beach-adjacent markets. Owner-users and small investors seeking sub-$5 million industrial acquisitions find better cap rates here than in the Westshore or downtown St. Pete markets.",
   },
   {
     question: "What are Pinellas Park's main commercial corridors?",
     answer:
-      "US-19 (34th Street N heading south toward St. Petersburg) is the city's primary retail spine, home to auto-oriented retail, fast food, and regional service tenants. Park Boulevard (CR-694) runs east-west through the city's commercial core and intersects with US-19 at one of Pinellas County's most trafficked commercial nodes. The 49th Street N corridor is the industrial backbone — a working zone of warehouse, flex, and light manufacturing properties from the city's southern boundary up through the Clearwater transition. 66th Street N serves as a secondary retail and service corridor with lower rents and higher vacancy than the US-19 nodes.",
+      "US-19 (34th Street N heading south toward St. Petersburg) is the city's primary retail spine, home to auto-oriented retail, fast food, and regional service tenants. Park Boulevard (CR-694) runs east-west through the city's commercial core and intersects with US-19 at one of Pinellas County's most trafficked commercial nodes. The 49th Street N corridor is the industrial backbone, a working zone of warehouse, flex, and light manufacturing properties from the city's southern boundary up through the Clearwater transition. 66th Street N serves as a secondary retail and service corridor with lower rents and higher vacancy than the US-19 nodes.",
   },
   {
     question: "How does Pinellas Park compare to Largo and Clearwater for commercial tenants?",
     answer:
-      "Pinellas Park generally offers lower asking rents and more available industrial square footage than Clearwater, which has absorbed much of its developable industrial land over the past decade. Compared to Largo — which anchors the central Pinellas retail market — Pinellas Park has less premium retail but substantially more industrial and flex product. Tenants who need functional warehouse or manufacturing space with immediate highway access and a workforce drawn from both St. Pete and the mid-county population often find Pinellas Park the sweet spot between affordability and location.",
+      "Pinellas Park generally offers lower asking rents and more available industrial square footage than Clearwater, which has absorbed much of its developable industrial land over the past decade. Compared to Largo, which anchors the central Pinellas retail market, Pinellas Park has less premium retail but substantially more industrial and flex product. Tenants who need functional warehouse or manufacturing space with immediate highway access and a workforce drawn from both St. Pete and the mid-county population often find Pinellas Park the sweet spot between affordability and location.",
   },
 ];
 
@@ -86,7 +86,7 @@ const schema = {
       description:
         "Pinellas Park sits at the geographic center of Pinellas County with over 2.8 million square feet of industrial space and retail vacancy well below 4%. Here is what investors and tenants need to know.",
       datePublished: "2026-09-23",
-      dateModified: "2026-12-07",
+      dateModified: "2026-12-10",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -143,7 +143,7 @@ const relatedLinks = [
   {
     title: "What Is a Triple-Net (NNN) Lease?",
     href: "/blog/what-is-triple-net-nnn-lease-and-why-investors-love-it",
-    description: "Most industrial leases in Pinellas Park are NNN — here is what that means for tenants and buyers.",
+    description: "Most industrial leases in Pinellas Park are NNN, here is what that means for tenants and buyers.",
   },
   {
     title: "SBA 504 Loan for Commercial Real Estate",
@@ -178,7 +178,7 @@ export default function PinellasParkCREPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1600&h=900&fit=crop"
         title="Pinellas Park Commercial Real Estate 2026"
-        subtitle="More than 2.8 million square feet of industrial space. Retail vacancy under 4%. The geographic center of Pinellas County is an underappreciated commercial market — here is the full picture for tenants and investors."
+        subtitle="More than 2.8 million square feet of industrial space. Retail vacancy under 4%. The geographic center of Pinellas County is an underappreciated commercial market, here is the full picture for tenants and investors."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -188,14 +188,14 @@ export default function PinellasParkCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">Why Is Pinellas Park Considered the Commercial Hub of Mid-Pinellas County?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Geography explains Pinellas Park&apos;s commercial importance. Pinellas County is a peninsula with a finite land supply — new industrial development is essentially impossible at meaningful scale anywhere in the county, which means the existing industrial inventory in Pinellas Park represents an irreplaceable asset base. The city sits directly between St. Petersburg to the south and Clearwater to the north, roughly equidistant from both, with Interstate 275 forming its eastern edge. This positioning gives tenants a central location that serves the entire county&apos;s workforce and customer base.
+          Geography explains Pinellas Park&apos;s commercial importance. Pinellas County is a peninsula with a finite land supply, new industrial development is essentially impossible at meaningful scale anywhere in the county, which means the existing industrial inventory in Pinellas Park represents an irreplaceable asset base. The city sits directly between St. Petersburg to the south and Clearwater to the north, roughly equidistant from both, with Interstate 275 forming its eastern edge. This positioning gives tenants a central location that serves the entire county&apos;s workforce and customer base.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The 49th Street N industrial corridor is the city&apos;s commercial backbone. Running roughly north-south through the heart of Pinellas Park, this corridor concentrates warehouse, distribution, light manufacturing, and flex space in a tight urban-industrial district that has been in continuous use since the postwar era. Buildings range from functional 1970s-vintage masonry warehouses to newer concrete tilt-wall product built in the 2000s and 2010s. The variety of building ages and bay configurations gives tenants more choices at different price points than a pure Class A industrial park, which is part of what makes Pinellas Park attractive to small and mid-size businesses.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The broader{" "}
-          <Link href="/blog/pinellas-county-industrial-cre-2026" className="text-accent underline">Pinellas County industrial market</Link> has faced the same supply-demand dynamics as the rest of Tampa Bay, with vacancy rising modestly from historic lows as a modest pipeline of new product delivered. But Pinellas Park specifically has held up well because there is no new supply pipeline to worry about — you cannot build a new industrial park in a city where every parcel is already developed.
+          <Link href="/blog/pinellas-county-industrial-cre-2026" className="text-accent underline">Pinellas County industrial market</Link> has faced the same supply-demand dynamics as the rest of Tampa Bay, with vacancy rising modestly from historic lows as a modest pipeline of new product delivered. But Pinellas Park specifically has held up well because there is no new supply pipeline to worry about, you cannot build a new industrial park in a city where every parcel is already developed.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are the Main Commercial Corridors in Pinellas Park?</h2>
@@ -204,13 +204,13 @@ export default function PinellasParkCREPage() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-3">
           <li>
-            <strong>US-19 (34th Street N).</strong> The primary retail spine running north-south through the city. Auto-oriented retail, quick-service restaurants, service retailers, and regional strip centers line this corridor, which carries some of the highest traffic counts in Pinellas County. Vacancy along US-19 is tight — well below the countywide retail average — because the corridor has strong traffic volume and an established tenant base of national and regional retailers who understand the demographics. New retail development here is essentially impossible given lot sizes and FDOT right-of-way constraints, which keeps existing retail landlords in a structurally strong position.
+            <strong>US-19 (34th Street N).</strong> The primary retail spine running north-south through the city. Auto-oriented retail, quick-service restaurants, service retailers, and regional strip centers line this corridor, which carries some of the highest traffic counts in Pinellas County. Vacancy along US-19 is tight, well below the countywide retail average, because the corridor has strong traffic volume and an established tenant base of national and regional retailers who understand the demographics. New retail development here is essentially impossible given lot sizes and FDOT right-of-way constraints, which keeps existing retail landlords in a structurally strong position.
           </li>
           <li>
             <strong>Park Boulevard (CR-694).</strong> The east-west commercial corridor that intersects US-19 at one of Pinellas County&apos;s busiest commercial nodes. Park Boulevard supports a mix of retail, service, and automotive tenants. The intersection of Park Boulevard and US-19 functions as a small regional commercial hub, anchored by box retail and surrounded by strip center tenants, fast food, and national service users.
           </li>
           <li>
-            <strong>49th Street N industrial corridor.</strong> The working commercial core. This is where Pinellas Park&apos;s industrial and flex inventory concentrates — warehouse buildings, distribution operations, light manufacturing facilities, contractor shops, and small-bay flex users. Rents here are lower than comparable Clearwater product but functional buildings are in constant demand, particularly small-bay spaces of 2,000 to 8,000 square feet that remain the county&apos;s most undersupplied commercial product type.
+            <strong>49th Street N industrial corridor.</strong> The working commercial core. This is where Pinellas Park&apos;s industrial and flex inventory concentrates, warehouse buildings, distribution operations, light manufacturing facilities, contractor shops, and small-bay flex users. Rents here are lower than comparable Clearwater product but functional buildings are in constant demand, particularly small-bay spaces of 2,000 to 8,000 square feet that remain the county&apos;s most undersupplied commercial product type.
           </li>
           <li>
             <strong>66th Street N.</strong> A secondary commercial corridor with a mix of retail, automotive, and service tenants. Rents are lower than US-19, vacancy is slightly higher, and the tenant mix skews toward local and regional operators rather than national credit tenants. For tenants who need a physical storefront without paying US-19 rates, 66th Street offers an accessible alternative.
@@ -219,16 +219,16 @@ export default function PinellasParkCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Is Driving Industrial Demand in Pinellas Park in 2026?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Industrial demand in Pinellas Park in 2026 is being driven by the same broad forces as the rest of Tampa Bay — logistics, last-mile delivery, healthcare supply chain, contractors, and light manufacturing — but with a Pinellas-specific overlay that reflects the county&apos;s unique geography.
+          Industrial demand in Pinellas Park in 2026 is being driven by the same broad forces as the rest of Tampa Bay, logistics, last-mile delivery, healthcare supply chain, contractors, and light manufacturing, but with a Pinellas-specific overlay that reflects the county&apos;s unique geography.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Last-mile delivery users value Pinellas Park&apos;s central location in a county with 1.1 million residents. A distribution hub in Pinellas Park can serve St. Petersburg, Clearwater, Largo, Dunedin, and Palm Harbor within 20 to 30 minutes, making it an ideal staging point for last-mile routes. E-commerce growth — driven by the county&apos;s large and growing retiree and young professional population alike — has kept demand for small and mid-size distribution spaces consistently strong.
+          Last-mile delivery users value Pinellas Park&apos;s central location in a county with 1.1 million residents. A distribution hub in Pinellas Park can serve St. Petersburg, Clearwater, Largo, Dunedin, and Palm Harbor within 20 to 30 minutes, making it an ideal staging point for last-mile routes. E-commerce growth, driven by the county&apos;s large and growing retiree and young professional population alike, has kept demand for small and mid-size distribution spaces consistently strong.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Contractors are another major driver. Pinellas County&apos;s tight residential market has generated sustained renovation, maintenance, and new construction activity. HVAC contractors, plumbers, electricians, and building materials distributors need accessible, functional small-bay space close to their job sites — and Pinellas Park&apos;s 49th Street corridor serves exactly that need. The county&apos;s lack of new industrial land means contractor users who find space in Pinellas Park tend to stay, creating low turnover in a tight market.
+          Contractors are another major driver. Pinellas County&apos;s tight residential market has generated sustained renovation, maintenance, and new construction activity. HVAC contractors, plumbers, electricians, and building materials distributors need accessible, functional small-bay space close to their job sites, and Pinellas Park&apos;s 49th Street corridor serves exactly that need. The county&apos;s lack of new industrial land means contractor users who find space in Pinellas Park tend to stay, creating low turnover in a tight market.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Medical and healthcare supply chain users have also expanded in Pinellas Park. The county&apos;s large retiree population drives extraordinary per-capita healthcare demand, and the distribution and supply chain infrastructure supporting that demand — medical supplies, durable medical equipment, home health logistics — requires warehouse and flex space accessible from a Pinellas County base. Pinellas Park&apos;s proximity to BayCare, AdventHealth, and HCA facilities throughout the county makes it a logical location for these users.
+          Medical and healthcare supply chain users have also expanded in Pinellas Park. The county&apos;s large retiree population drives extraordinary per-capita healthcare demand, and the distribution and supply chain infrastructure supporting that demand, medical supplies, durable medical equipment, home health logistics, requires warehouse and flex space accessible from a Pinellas County base. Pinellas Park&apos;s proximity to BayCare, AdventHealth, and HCA facilities throughout the county makes it a logical location for these users.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Is Pinellas Park a Good Market for Commercial Real Estate Investors?</h2>
@@ -239,11 +239,11 @@ export default function PinellasParkCREPage() {
           Acquisition prices for Pinellas Park industrial reflect this dynamic. Small multi-tenant flex buildings in the 49th Street corridor trade at lower per-square-foot values than comparable Westshore or North Tampa industrial product, which creates an opportunity for investors who understand that the land scarcity premium should be higher in Pinellas than in markets with abundant undeveloped industrial land.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          NNN-leased retail on US-19 offers a different investment profile — higher prices, creditworthy tenants, and the stable income characteristic of well-located grocery-shadow or auto-oriented retail. The{" "}
+          NNN-leased retail on US-19 offers a different investment profile, higher prices, creditworthy tenants, and the stable income characteristic of well-located grocery-shadow or auto-oriented retail. The{" "}
           <Link href="/blog/what-is-triple-net-nnn-lease-and-why-investors-love-it" className="text-accent underline">NNN lease structure</Link> is the standard for both retail and industrial investment product in Pinellas Park, meaning the landlord&apos;s operating expense exposure is minimal while the tenant handles taxes, insurance, and maintenance.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Owner-users who want to acquire their own facility — rather than continue leasing — have a strong window in 2026. SBA 504 financing allows business owners to purchase a commercial building with as little as 10% down at fixed below-market rates, which can make a Pinellas Park industrial acquisition cash-flow positive from day one in many cases. Our guide to{" "}
+          Owner-users who want to acquire their own facility, rather than continue leasing, have a strong window in 2026. SBA 504 financing allows business owners to purchase a commercial building with as little as 10% down at fixed below-market rates, which can make a Pinellas Park industrial acquisition cash-flow positive from day one in many cases. Our guide to{" "}
           <Link href="/blog/sba-504-loan-commercial-real-estate-tampa-bay" className="text-accent underline">SBA 504 loans for Tampa Bay commercial real estate</Link> explains the mechanics in detail. If the current building needs work before a sale or a lease-up, the team at{" "}
           <Link href="/services/commercial-property-management" className="text-accent underline">Barrett&apos;s commercial property management team</Link> can coordinate pre-sale and pre-lease repairs across Pinellas County.
         </p>
@@ -254,7 +254,7 @@ export default function PinellasParkCREPage() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-3">
           <li>
-            <strong>Small-bay flex space is critically undersupplied.</strong> If your business needs 2,000 to 8,000 square feet of flex industrial space in Pinellas Park, expect competition and limited options. Units in this size range — essential for contractors, service businesses, and small distributors — have the lowest vacancy of any commercial product type in the market. When spaces come available, they go quickly, often without making it to public listing sites. Working with a broker who knows off-market availability is essential in this segment.
+            <strong>Small-bay flex space is critically undersupplied.</strong> If your business needs 2,000 to 8,000 square feet of flex industrial space in Pinellas Park, expect competition and limited options. Units in this size range, essential for contractors, service businesses, and small distributors, have the lowest vacancy of any commercial product type in the market. When spaces come available, they go quickly, often without making it to public listing sites. Working with a broker who knows off-market availability is essential in this segment.
           </li>
           <li>
             <strong>Building vintage matters.</strong> Much of the 49th Street corridor inventory dates from the 1970s to 1990s. Older masonry warehouses often have lower clear heights (18 to 22 feet), older electrical service, and outdated loading dock configurations that may not suit modern logistics users. Understand your operational requirements before committing to a building, and include adequate tenant improvement allowance in your lease negotiation if the space needs upgrades.
@@ -263,7 +263,7 @@ export default function PinellasParkCREPage() {
             <strong>NNN costs are real and need to be budgeted.</strong> Industrial leases in Pinellas Park are almost universally structured as NNN or modified gross with significant tenant responsibility for operating expenses. Property taxes, insurance, and maintenance contributions add $1.50 to $3.00 per square foot annually on top of base rent. First-time commercial tenants who budget only for the base rent figure are frequently surprised by the total occupancy cost.
           </li>
           <li>
-            <strong>Use a tenant representative — at no cost to you.</strong> In a tight market with limited publicly available inventory, having a broker who can identify off-market options and negotiate on your behalf is genuinely valuable. The{" "}
+            <strong>Use a tenant representative, at no cost to you.</strong> In a tight market with limited publicly available inventory, having a broker who can identify off-market options and negotiate on your behalf is genuinely valuable. The{" "}
             <Link href="/services/tenant-representation" className="text-accent underline">tenant rep</Link> is paid by the landlord, so there is no cost to the tenant for professional representation. Our post on the{" "}
             <Link href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">5 mistakes first-time commercial tenants make</Link> covers common pitfalls that a good tenant rep helps you avoid.
           </li>
@@ -271,28 +271,28 @@ export default function PinellasParkCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">How Does Pinellas Park Fit Into the Broader Pinellas County CRE Market?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Pinellas Park occupies a distinct position in the Pinellas County commercial hierarchy. It is not the premium office and mixed-use market of downtown St. Pete or the waterfront retail market of Clearwater Beach. It is the county&apos;s working commercial core — the place where businesses that need functional space at accessible prices find their home.
+          Pinellas Park occupies a distinct position in the Pinellas County commercial hierarchy. It is not the premium office and mixed-use market of downtown St. Pete or the waterfront retail market of Clearwater Beach. It is the county&apos;s working commercial core, the place where businesses that need functional space at accessible prices find their home.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Compared to{" "}
           <Link href="/blog/largo-fl-commercial-real-estate-hidden-gem-pinellas" className="text-accent underline">Largo</Link>, which anchors the central Pinellas retail market with stronger anchor-tenant traffic, Pinellas Park offers more industrial depth and lower rents for smaller users. Compared to{" "}
-          <Link href="/blog/clearwater-office-space-professional-services-firms" className="text-accent underline">Clearwater</Link>, it offers lower occupancy costs for industrial tenants who do not need the Clearwater address premium. For investors evaluating Pinellas County broadly, understanding how these three markets — Pinellas Park, Largo, and Clearwater — interact is essential to identifying where the best risk-adjusted returns sit.
+          <Link href="/blog/clearwater-office-space-professional-services-firms" className="text-accent underline">Clearwater</Link>, it offers lower occupancy costs for industrial tenants who do not need the Clearwater address premium. For investors evaluating Pinellas County broadly, understanding how these three markets, Pinellas Park, Largo, and Clearwater, interact is essential to identifying where the best risk-adjusted returns sit.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           If you are considering selling an investment property in Pinellas Park or anywhere in the Tampa Bay area, Barrett&apos;s <Link href="/services/dispositions" className="text-accent underline">commercial dispositions services</Link> can identify the right strategy, whether that is a traditional listing, off-market sale, or 1031 exchange coordination.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of real estate experience across Tampa Bay, I work with commercial tenants finding industrial, retail, and flex space in Pinellas Park and investors evaluating acquisitions throughout Pinellas County. The right opportunity here often requires local knowledge of off-market availability and a clear-eyed understanding of building condition and lease structure — not just a LoopNet search. Call or reach out below and let&apos;s talk about what you are looking for.
+          With 23+ years of real estate experience across Tampa Bay, I work with commercial tenants finding industrial, retail, and flex space in Pinellas Park and investors evaluating acquisitions throughout Pinellas County. The right opportunity here often requires local knowledge of off-market availability and a clear-eyed understanding of building condition and lease structure, not just a LoopNet search. Call or reach out below and let&apos;s talk about what you are looking for.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last Updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-8 text-2xl font-bold text-black sm:text-3xl">
-            Pinellas Park Commercial Real Estate — Frequently Asked Questions
+            Pinellas Park Commercial Real Estate, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqItems} />
         </div>
@@ -323,7 +323,7 @@ export default function PinellasParkCREPage() {
 
       <CTASection
         heading="Looking for Commercial Space or an Investment Property in Pinellas Park?"
-        body="I help tenants find industrial and flex space and investors evaluate acquisitions across Pinellas Park and Pinellas County. Call (813) 733-7907 or reach out below — let&apos;s talk about what you are looking for."
+        body="I help tenants find industrial and flex space and investors evaluate acquisitions across Pinellas Park and Pinellas County. Call (813) 733-7907 or reach out below, let&apos;s talk about what you are looking for."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
