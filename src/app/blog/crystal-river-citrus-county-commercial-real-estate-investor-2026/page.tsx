@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-11-24
+ * Auto-generated blog post, 2026-11-24
  * Crystal River & Citrus County Commercial Real Estate: Investing in Florida's Nature Coast
  * ----------------------------------------------------------------- */
 
@@ -42,7 +42,7 @@ const schema = {
       headline: "Crystal River & Citrus County Commercial Real Estate: Investing in Florida's Nature Coast",
       description: "Discover why Crystal River and Citrus County FL are emerging CRE investment destinations. Explore retail, hospitality, and mixed-use opportunities on Florida's Nature Coast in 2026.",
       datePublished: "2026-11-24",
-      dateModified: "2026-11-24",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -126,7 +126,7 @@ const faqItems = [
   },
   {
     question: "What cap rates can investors expect in Crystal River commercial real estate?",
-    answer: "Cap rates in Citrus County tend to run higher than in Tampa Bay or the I-4 corridor, often in the 6–8% range depending on asset type and tenant credit quality, making this market appealing for income-focused investors.",
+    answer: "Cap rates in Citrus County tend to run higher than in Tampa Bay or the I-4 corridor, often in the 6-8% range depending on asset type and tenant credit quality, making this market appealing for income-focused investors.",
   },
   {
     question: "Are there special zoning or environmental considerations when buying commercial property in Crystal River?",
@@ -209,7 +209,7 @@ export default function BlogPost() {
 
       <CTASection
         heading="Ready to Explore Crystal River & Citrus County Commercial Real Estate?"
-        body="The Nature Coast is one of Florida's most underappreciated commercial real estate markets — and the window to acquire at today's prices won't stay open forever. Whether you're looking for NNN retail investments, hospitality assets, or development sites, the team at HenCRE is ready to help you identify and underwrite the right opportunity. Contact us today to start the conversation."
+        body="The Nature Coast is one of Florida's most underappreciated commercial real estate markets, and the window to acquire at today's prices won't stay open forever. Whether you're looking for NNN retail investments, hospitality assets, or development sites, the team at HenCRE is ready to help you identify and underwrite the right opportunity. Contact us today to start the conversation."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

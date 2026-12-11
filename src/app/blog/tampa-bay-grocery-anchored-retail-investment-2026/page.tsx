@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog: Tampa Bay Grocery-Anchored Retail Centers – Investor Guide 2026
+ * Blog: Tampa Bay Grocery-Anchored Retail Centers, Investor Guide 2026
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -84,7 +84,7 @@ const schema = {
       description:
         "Cap rates, anchor operators, and acquisition criteria for grocery-anchored shopping centers across Tampa Bay's tight retail market.",
       datePublished: "2026-08-25",
-      dateModified: "2026-11-09",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

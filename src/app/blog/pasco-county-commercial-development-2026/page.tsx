@@ -16,12 +16,12 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Pasco County Commercial Development 2026 | HenCRE",
   description:
-    "Pasco County is one of Florida&apos;s fastest-growing commercial markets — new retail, industrial, and mixed-use development along the Suncoast Parkway and US 41.",
+    "Pasco County is one of Florida&apos;s fastest-growing commercial markets, new retail, industrial, and mixed-use development along the Suncoast Parkway and US 41.",
   alternates: { canonical: "https://hencre.com/blog/pasco-county-commercial-development-2026" },
   openGraph: {
     title: "Pasco County Commercial Development 2026",
     description:
-      "Pasco County CRE growth — retail, industrial, and mixed-use development along the Suncoast Parkway and US 41.",
+      "Pasco County CRE growth, retail, industrial, and mixed-use development along the Suncoast Parkway and US 41.",
     url: "https://hencre.com/blog/pasco-county-commercial-development-2026",
     type: "article",
     images: [
@@ -39,12 +39,12 @@ const faqItems = [
   {
     question: "What types of commercial property are in highest demand in Pasco County?",
     answer:
-      "Retail pads, grocery-anchored strip centers, medical office, and light industrial are all in demand, but the highest activity is in neighborhood retail serving new residential communities and in medical office near AdventHealth and BayCare satellite campuses. Light industrial and flex space is undersupplied relative to growing demand from last-mile logistics and service contractors. Land for commercial development — especially at Suncoast Parkway interchanges — is among the most actively traded commercial assets in the county.",
+      "Retail pads, grocery-anchored strip centers, medical office, and light industrial are all in demand, but the highest activity is in neighborhood retail serving new residential communities and in medical office near AdventHealth and BayCare satellite campuses. Light industrial and flex space is undersupplied relative to growing demand from last-mile logistics and service contractors. Land for commercial development, especially at Suncoast Parkway interchanges, is among the most actively traded commercial assets in the county.",
   },
   {
     question: "How do Pasco County commercial real estate prices compare to Hillsborough County?",
     answer:
-      "Pasco County commercial land and buildings remain priced well below Hillsborough County levels, though the gap is narrowing in Wesley Chapel and along SR-56. Retail and office rental rates in Pasco run 15 to 30 percent below comparable Tampa locations, making Pasco attractive for businesses that need cost-effective space close to a growing residential customer base. For investors, this pricing differential offers better cap rates — typically 6.5 to 8 percent in Pasco versus 5.5 to 7 percent in core Hillsborough submarkets.",
+      "Pasco County commercial land and buildings remain priced well below Hillsborough County levels, though the gap is narrowing in Wesley Chapel and along SR-56. Retail and office rental rates in Pasco run 15 to 30 percent below comparable Tampa locations, making Pasco attractive for businesses that need cost-effective space close to a growing residential customer base. For investors, this pricing differential offers better cap rates, typically 6.5 to 8 percent in Pasco versus 5.5 to 7 percent in core Hillsborough submarkets.",
   },
   {
     question: "Which Pasco corridors have the strongest commercial development activity in 2026?",
@@ -59,7 +59,7 @@ const faqItems = [
   {
     question: "What due diligence items are most important for Pasco County commercial properties?",
     answer:
-      "Flood zone designation is critical in Pasco — the county has a higher proportion of flood-prone parcels than many buyers expect. Wetland setbacks can significantly reduce the usable area of what appears to be a well-priced parcel. Utility capacity and connection fees vary by location. Zoning and comprehensive plan designation must match your intended use, and concurrency requirements (traffic, schools, utilities) can delay or restrict development. A local broker and a commercial real estate attorney familiar with Pasco County permitting are both valuable for any acquisition.",
+      "Flood zone designation is critical in Pasco, the county has a higher proportion of flood-prone parcels than many buyers expect. Wetland setbacks can significantly reduce the usable area of what appears to be a well-priced parcel. Utility capacity and connection fees vary by location. Zoning and comprehensive plan designation must match your intended use, and concurrency requirements (traffic, schools, utilities) can delay or restrict development. A local broker and a commercial real estate attorney familiar with Pasco County permitting are both valuable for any acquisition.",
   },
 ];
 
@@ -78,13 +78,13 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Pasco County Commercial Development 2026",
       description:
-        "Pasco County commercial real estate growth — development trends, key corridors, and investment opportunities.",
+        "Pasco County commercial real estate growth, development trends, key corridors, and investment opportunities.",
       datePublished: "2026-06-07",
-      dateModified: "2026-11-09",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -221,7 +221,7 @@ export default function PascoCountyDevelopmentPage() {
           <li><strong>Medical office.</strong> Purpose-built medical office buildings and outpatient facilities near hospital campuses and residential growth areas.</li>
           <li><strong><Link href="/commercial/industrial-warehouse" className="text-accent underline">Industrial.</Link></strong> Spec warehouse and flex industrial space along the I-75 and US 41 corridors. Small-bay industrial for local businesses is particularly underserved.</li>
           <li><strong><Link href="/commercial/multifamily" className="text-accent underline">Multifamily.</Link></strong> Apartment development continues to be active, supported by job growth and household formation.</li>
-          <li><strong>Mixed-use.</strong> Projects combining retail, office, and residential components — particularly in the Wesley Chapel and central Land O&apos; Lakes areas.</li>
+          <li><strong>Mixed-use.</strong> Projects combining retail, office, and residential components, particularly in the Wesley Chapel and central Land O&apos; Lakes areas.</li>
         </ul>
 
         <div className="my-8">
@@ -242,12 +242,12 @@ export default function PascoCountyDevelopmentPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Risks Should Investors Consider?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Pasco&apos;s growth story is compelling, but investors should be aware of potential risks. Infrastructure — roads, utilities, and public services — does not always keep pace with development, which can affect traffic patterns and accessibility. Flood zone and wetland issues affect many parcels, requiring careful <Link href="/insights/cre-due-diligence-checklist" className="text-accent underline">due diligence</Link>. And while population growth has been strong, the commercial market is still maturing, meaning tenant demand in some areas may take time to catch up with new supply. Understanding how to <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">calculate commercial property ROI</Link> and stress-test assumptions is essential before committing to any Pasco acquisition.
+          Pasco&apos;s growth story is compelling, but investors should be aware of potential risks. Infrastructure, roads, utilities, and public services, does not always keep pace with development, which can affect traffic patterns and accessibility. Flood zone and wetland issues affect many parcels, requiring careful <Link href="/insights/cre-due-diligence-checklist" className="text-accent underline">due diligence</Link>. And while population growth has been strong, the commercial market is still maturing, meaning tenant demand in some areas may take time to catch up with new supply. Understanding how to <Link href="/blog/how-to-calculate-commercial-property-roi" className="text-accent underline">calculate commercial property ROI</Link> and stress-test assumptions is essential before committing to any Pasco acquisition.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Pasco County is no longer a market to watch — it is a market to be in. The combination of population growth, infrastructure investment, and available land is creating commercial opportunities across every property type. As a Broker Associate at REMAX Collective with 23+ years of real estate experience, Barrett Henry helps investors and business owners identify the right opportunities in Pasco County and across the broader <Link href="/markets" className="text-accent underline">Tampa Bay region</Link>. Whether you are looking at <Link href="/services/investment-sales" className="text-accent underline">acquiring an investment property</Link>, finding space for your business, or evaluating <Link href="/commercial/land-development" className="text-accent underline">development land</Link>, the growth is real — the question is which opportunities match your goals.
+          Pasco County is no longer a market to watch, it is a market to be in. The combination of population growth, infrastructure investment, and available land is creating commercial opportunities across every property type. As a Broker Associate at REMAX Collective with 23+ years of real estate experience, Barrett Henry helps investors and business owners identify the right opportunities in Pasco County and across the broader <Link href="/markets" className="text-accent underline">Tampa Bay region</Link>. Whether you are looking at <Link href="/services/investment-sales" className="text-accent underline">acquiring an investment property</Link>, finding space for your business, or evaluating <Link href="/commercial/land-development" className="text-accent underline">development land</Link>, the growth is real, the question is which opportunities match your goals.
         </p>
 
         <FAQAccordion items={faqItems} />

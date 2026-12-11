@@ -87,7 +87,7 @@ const schema = {
       description:
         "Trinity's SR-54 corridor is one of the strongest commercial real estate growth stories in Pasco County. St. John Properties acquired 93 acres for Mitchell Business Park, the Marketplace at Trinity is breaking ground, and industrial supply is delivering. Here is what tenants and investors need to know in 2026.",
       datePublished: "2026-11-23",
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -134,17 +134,17 @@ const relatedLinks = [
   {
     title: "Tampa Bay Flex Office and Coworking 2026",
     href: "/blog/tampa-bay-flex-office-coworking-2026",
-    description: "The growing flex and R&D office market across Tampa Bay — the product type St. John Properties is building in Trinity.",
+    description: "The growing flex and R&D office market across Tampa Bay, the product type St. John Properties is building in Trinity.",
   },
   {
     title: "Wesley Chapel I-75 Industrial Warehouse Corridor Q4 2026",
     href: "/blog/wesley-chapel-i75-industrial-warehouse-q4-2026",
-    description: "New industrial product delivering along I-75 north of Tampa — context for understanding the Trinity industrial market.",
+    description: "New industrial product delivering along I-75 north of Tampa, context for understanding the Trinity industrial market.",
   },
   {
     title: "Tampa Bay Retail Market Q4 2026",
     href: "/blog/tampa-bay-retail-market-q4-2026",
-    description: "Current retail vacancy, rents, and absorption across Tampa Bay — the market context for Trinity's new retail anchors.",
+    description: "Current retail vacancy, rents, and absorption across Tampa Bay, the market context for Trinity's new retail anchors.",
   },
   {
     title: "What Makes a Good Commercial Investment",

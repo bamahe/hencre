@@ -39,7 +39,7 @@ const faqData = [
   {
     question: "Is tenant representation free for the tenant?",
     answer:
-      "In most commercial lease transactions, the landlord pays both the listing broker's commission and the tenant representative's commission. As a tenant, you receive professional representation at no direct out-of-pocket cost. This is one of the most misunderstood aspects of commercial real estate — there is no reason to walk into a lease negotiation without a broker in your corner.",
+      "In most commercial lease transactions, the landlord pays both the listing broker's commission and the tenant representative's commission. As a tenant, you receive professional representation at no direct out-of-pocket cost. This is one of the most misunderstood aspects of commercial real estate, there is no reason to walk into a lease negotiation without a broker in your corner.",
   },
   {
     question: "What is the difference between a tenant rep and a listing agent?",
@@ -59,12 +59,12 @@ const faqData = [
   {
     question: "Can a commercial broker help with lease renewals, not just new leases?",
     answer:
-      "Absolutely. Lease renewals are one of the highest-value situations where a broker adds ROI. The landlord knows what the market looks like — you may not. A broker analyzes current market rents, identifies leverage points, and negotiates improved renewal terms including rent reductions, TI allowances for improvements, and more favorable escalation schedules.",
+      "Absolutely. Lease renewals are one of the highest-value situations where a broker adds ROI. The landlord knows what the market looks like, you may not. A broker analyzes current market rents, identifies leverage points, and negotiates improved renewal terms including rent reductions, TI allowances for improvements, and more favorable escalation schedules.",
   },
   {
     question: "Do I need a broker if I am buying commercial property as an investment?",
     answer:
-      "Yes. The financial analysis involved in evaluating a commercial investment — verifying NOI, assessing tenant risk, analyzing lease terms, and determining fair market value — requires specialized expertise. Errors in underwriting can cost you tens of thousands of dollars or more. A broker who understands investment analysis provides a different level of service than one who only handles leasing.",
+      "Yes. The financial analysis involved in evaluating a commercial investment, verifying NOI, assessing tenant risk, analyzing lease terms, and determining fair market value, requires specialized expertise. Errors in underwriting can cost you tens of thousands of dollars or more. A broker who understands investment analysis provides a different level of service than one who only handles leasing.",
   },
 ];
 
@@ -85,7 +85,7 @@ const schema = {
       description:
         "When and why to hire a commercial real estate broker: tenant representation, buyer advocacy, and lease negotiation.",
       datePublished: "2026-04-28",
-      dateModified: "2026-11-09",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -177,7 +177,7 @@ export default function NeedABrokerPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1672380135241-c024f7fbfa13?w=1600&h=900&fit=crop"
         title="Do You Need a Commercial Real Estate Broker?"
-        subtitle="Yes, I am biased. But here is the honest case for when a broker adds value — and when you might not need one."
+        subtitle="Yes, I am biased. But here is the honest case for when a broker adds value, and when you might not need one."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -191,8 +191,8 @@ export default function NeedABrokerPage() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Source properties.</strong> Many commercial opportunities are not publicly listed. Brokers have networks and databases that give you access to off-market deals and properties that have not hit the open market yet.</li>
-          <li><strong>Analyze deals.</strong> We evaluate the financial performance of properties — NOI, <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">cap rates</Link>, rent comparables, and total occupancy costs. We know what a good deal looks like in the current market.</li>
-          <li><strong>Negotiate terms.</strong> Commercial lease negotiation involves dozens of provisions beyond just rent — personal guarantees, <Link href="/insights/cam-charges-explained" className="text-accent underline">CAM caps</Link>, tenant improvement allowances, renewal options, exclusivity clauses, and more. We know what to ask for and what to fight for.</li>
+          <li><strong>Analyze deals.</strong> We evaluate the financial performance of properties, NOI, <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">cap rates</Link>, rent comparables, and total occupancy costs. We know what a good deal looks like in the current market.</li>
+          <li><strong>Negotiate terms.</strong> Commercial lease negotiation involves dozens of provisions beyond just rent, personal guarantees, <Link href="/insights/cam-charges-explained" className="text-accent underline">CAM caps</Link>, tenant improvement allowances, renewal options, exclusivity clauses, and more. We know what to ask for and what to fight for.</li>
           <li><strong>Manage the process.</strong> From letter of intent through closing, there are inspections, environmental assessments, financing, legal review, and deadlines to coordinate. We keep the process on track.</li>
           <li><strong>Provide market knowledge.</strong> We know what comparable properties are renting for, what has sold recently, and what the market trajectory looks like. This intelligence informs every decision.</li>
         </ul>
@@ -209,7 +209,7 @@ export default function NeedABrokerPage() {
 
         <h3 className="mt-6 text-xl font-bold text-black">You Are a First-Time Commercial Tenant</h3>
         <p className="mt-3 text-[#666666] leading-relaxed">
-          If you have never signed a <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">commercial lease</Link> before, going without representation is risky. Commercial leases are not standardized consumer documents — they are negotiated agreements where every clause matters. A broker protects you from signing terms that cost you money or lock you into obligations you do not understand.
+          If you have never signed a <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">commercial lease</Link> before, going without representation is risky. Commercial leases are not standardized consumer documents, they are negotiated agreements where every clause matters. A broker protects you from signing terms that cost you money or lock you into obligations you do not understand.
         </p>
 
         <h3 className="mt-6 text-xl font-bold text-black">You Are Buying Investment Property</h3>
@@ -241,8 +241,8 @@ export default function NeedABrokerPage() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Tenant representation</strong>, the landlord typically pays the commission for both the listing broker and the tenant&apos;s broker. <Link href="/services/tenant-representation" className="text-accent underline">Tenant representation</Link> is usually free to the tenant.</li>
-          <li><strong>Buyer representation</strong> — the seller typically pays the commission. Buyer representation is usually free to the buyer.</li>
-          <li><strong>Seller/landlord representation</strong> — the seller or landlord pays their broker directly from proceeds.</li>
+          <li><strong>Buyer representation</strong>, the seller typically pays the commission. Buyer representation is usually free to the buyer.</li>
+          <li><strong>Seller/landlord representation</strong>, the seller or landlord pays their broker directly from proceeds.</li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
           In other words, if you are a tenant or buyer, you can usually get professional representation at no direct cost. The landlord or seller has already budgeted for broker compensation.
@@ -255,7 +255,7 @@ export default function NeedABrokerPage() {
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>You are an experienced investor or operator</strong> who has done multiple commercial deals and has your own network, attorney, and due diligence process.</li>
           <li><strong>You are renewing an existing lease</strong> where you know the space, know the landlord, and just need to negotiate updated terms. Even here, a broker can often negotiate better terms than you would get on your own.</li>
-          <li><strong>The transaction is very small</strong> — a short-term sublease or a month-to-month arrangement with minimal financial exposure.</li>
+          <li><strong>The transaction is very small</strong>, a short-term sublease or a month-to-month arrangement with minimal financial exposure.</li>
         </ul>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Even in these cases, a quick phone call with a broker for advice costs you nothing and might surface something you had not considered.
@@ -282,7 +282,7 @@ export default function NeedABrokerPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          A good commercial broker does more than find you a space or list your property. We protect your financial interests, uncover risks you would not see on your own, and negotiate terms that save you money. For most commercial real estate transactions, having a broker is not just helpful — it is one of the smartest moves you can make. And for tenants and buyers, it usually costs you nothing.
+          A good commercial broker does more than find you a space or list your property. We protect your financial interests, uncover risks you would not see on your own, and negotiate terms that save you money. For most commercial real estate transactions, having a broker is not just helpful, it is one of the smartest moves you can make. And for tenants and buyers, it usually costs you nothing.
         </p>
       </article>
 
@@ -290,7 +290,7 @@ export default function NeedABrokerPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Commercial Real Estate Broker — Frequently Asked Questions
+            Commercial Real Estate Broker, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqData} />
         </div>
@@ -330,7 +330,7 @@ export default function NeedABrokerPage() {
 
       <CTASection
         heading="Ready to Talk About Your CRE Needs?"
-        body="Whether you are leasing, buying, selling, or investing — I am here to help. No pressure, just honest guidance."
+        body="Whether you are leasing, buying, selling, or investing, I am here to help. No pressure, just honest guidance."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog: Tampa Bay Defense & Aerospace CRE — MacDill AFB 2026
+ * Blog: Tampa Bay Defense & Aerospace CRE, MacDill AFB 2026
  * MacDill hosts SOCOM and CENTCOM and anchors a $34B+ Florida defense
  * economy. This post explains how that defense spending drives
  * demand for office, industrial, and specialized CRE across Tampa Bay.
@@ -90,7 +90,7 @@ const schema = {
       description:
         "MacDill Air Force Base hosts SOCOM and CENTCOM and anchors Florida's $34.8B defense economy. Learn how defense spending shapes Tampa Bay office, flex, and industrial commercial real estate demand.",
       datePublished: "2026-11-20",
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-11",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -185,12 +185,12 @@ export default function TampaBayDefenseAerospaceCREPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1569025743873-ea3a9ade89f9?w=1600&h=900&fit=crop"
         title="Tampa Bay Defense & Aerospace CRE 2026"
-        subtitle="MacDill Air Force Base is home to SOCOM and CENTCOM — two of the most powerful military commands on Earth. Here is how their presence shapes commercial real estate demand across South Tampa, Westshore, and beyond."
+        subtitle="MacDill Air Force Base is home to SOCOM and CENTCOM, two of the most powerful military commands on Earth. Here is how their presence shapes commercial real estate demand across South Tampa, Westshore, and beyond."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          Every commercial real estate market has anchors — large, stable demand drivers that fill space and generate economic activity regardless of what the broader economy is doing. For Tampa Bay, MacDill Air Force Base is one of the most consequential anchors in the entire market, and it is one that most commercial investors either underestimate or overlook entirely. Florida ranked fourth nationally in Department of Defense contract awards in fiscal year 2024, capturing approximately $34.8 billion in obligated DoD spending. A substantial share of that spending flows through the commands headquartered at MacDill, and the contractors, technology firms, and professional services companies supporting those missions occupy a significant footprint of South Tampa and Westshore commercial real estate. Understanding this dynamic is not optional for any serious investor or landlord in those submarkets.
+          Every commercial real estate market has anchors, large, stable demand drivers that fill space and generate economic activity regardless of what the broader economy is doing. For Tampa Bay, MacDill Air Force Base is one of the most consequential anchors in the entire market, and it is one that most commercial investors either underestimate or overlook entirely. Florida ranked fourth nationally in Department of Defense contract awards in fiscal year 2024, capturing approximately $34.8 billion in obligated DoD spending. A substantial share of that spending flows through the commands headquartered at MacDill, and the contractors, technology firms, and professional services companies supporting those missions occupy a significant footprint of South Tampa and Westshore commercial real estate. Understanding this dynamic is not optional for any serious investor or landlord in those submarkets.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">
@@ -217,7 +217,7 @@ export default function TampaBayDefenseAerospaceCREPage() {
           The defense contractor ecosystem around MacDill creates demand across multiple commercial property types, each with different characteristics that investors should understand.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Class A and Class B Office — South Tampa and Westshore:</strong> Large defense prime contractors and their major subcontractors require professional office environments that can accommodate program management offices, proposal teams, and senior cleared personnel. South Tampa and the Westshore business district are the dominant locations for this demand. The proximity to MacDill, the availability of Class A office inventory, and the established cleared-workforce talent pool in these submarkets make them the natural home base for large defense contractor offices. For current market conditions in these submarkets, our{" "}
+          <strong>Class A and Class B Office, South Tampa and Westshore:</strong> Large defense prime contractors and their major subcontractors require professional office environments that can accommodate program management offices, proposal teams, and senior cleared personnel. South Tampa and the Westshore business district are the dominant locations for this demand. The proximity to MacDill, the availability of Class A office inventory, and the established cleared-workforce talent pool in these submarkets make them the natural home base for large defense contractor offices. For current market conditions in these submarkets, our{" "}
           <Link href="/blog/westshore-tampa-office-market-2026" className="text-accent underline">
             Westshore Tampa office market 2026 analysis
           </Link>{" "}
@@ -231,10 +231,10 @@ export default function TampaBayDefenseAerospaceCREPage() {
           in South Tampa and Pinellas County is particularly well-positioned to absorb this demand.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Logistics and Industrial — Defense Supply Chain:</strong> SOCOM&apos;s global operations require an extensive logistics and supply chain infrastructure that includes maintenance, repair, and overhaul facilities, parts warehousing, and equipment staging. This generates industrial demand along the Port Tampa Bay corridor and in Pinellas County near the St. Pete-Clearwater Airport, one of the region&apos;s primary general aviation and military charter gateways.
+          <strong>Logistics and Industrial, Defense Supply Chain:</strong> SOCOM&apos;s global operations require an extensive logistics and supply chain infrastructure that includes maintenance, repair, and overhaul facilities, parts warehousing, and equipment staging. This generates industrial demand along the Port Tampa Bay corridor and in Pinellas County near the St. Pete-Clearwater Airport, one of the region&apos;s primary general aviation and military charter gateways.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Defense Tech and Cybersecurity — USF Corridor and East Pasco:</strong> A newer segment of the defense ecosystem, technology and cybersecurity firms that support classified digital infrastructure and AI-driven surveillance systems, is expanding beyond traditional defense submarkets. The{" "}
+          <strong>Defense Tech and Cybersecurity, USF Corridor and East Pasco:</strong> A newer segment of the defense ecosystem, technology and cybersecurity firms that support classified digital infrastructure and AI-driven surveillance systems, is expanding beyond traditional defense submarkets. The{" "}
           <Link href="/blog/north-tampa-usf-corridor-commercial-real-estate-2026" className="text-accent underline">
             USF Research Park corridor
           </Link>{" "}
@@ -307,13 +307,13 @@ export default function TampaBayDefenseAerospaceCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line for Tampa Bay CRE Investors in 2026</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          MacDill Air Force Base and the defense economy it anchors represent one of Tampa Bay&apos;s most durable and underappreciated commercial real estate demand drivers. Florida&apos;s $34.8 billion annual DoD contract economy, the expanding missions of SOCOM and CENTCOM, and the growing defense technology and cybersecurity sector create steady, credit-quality tenancy for South Tampa and Westshore office, Pinellas flex industrial, and USF corridor R&D space — tenancy that does not contract when private-sector demand softens.
+          MacDill Air Force Base and the defense economy it anchors represent one of Tampa Bay&apos;s most durable and underappreciated commercial real estate demand drivers. Florida&apos;s $34.8 billion annual DoD contract economy, the expanding missions of SOCOM and CENTCOM, and the growing defense technology and cybersecurity sector create steady, credit-quality tenancy for South Tampa and Westshore office, Pinellas flex industrial, and USF corridor R&D space, tenancy that does not contract when private-sector demand softens.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Investors who incorporate the defense-economy lens into their market analysis will find that certain assets that appear to be conventional office or industrial plays are actually premium, mission-critical facilities with tenant profiles that compare favorably to triple-net retail in terms of credit quality and lease stability. For landlords, understanding how to market to, lease to, and retain defense contractor tenants is a competitive advantage in markets where that knowledge is still rare.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of experience in Tampa Bay commercial real estate and deep familiarity with South Tampa, Westshore, and the emerging defense-tech corridors along the USF and Pasco corridors, I help investors and landlords identify where defense-driven demand creates opportunity — and structure transactions that capture that value. Whether you are evaluating an acquisition, marketing a property with a cleared-facility history, or simply want to understand how MacDill&apos;s presence affects your existing portfolio, let&apos;s talk.
+          With 23+ years of experience in Tampa Bay commercial real estate and deep familiarity with South Tampa, Westshore, and the emerging defense-tech corridors along the USF and Pasco corridors, I help investors and landlords identify where defense-driven demand creates opportunity, and structure transactions that capture that value. Whether you are evaluating an acquisition, marketing a property with a cleared-facility history, or simply want to understand how MacDill&apos;s presence affects your existing portfolio, let&apos;s talk.
         </p>
 
         <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
