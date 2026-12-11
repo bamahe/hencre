@@ -7900,3 +7900,52 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/port-tampa-bay-expansion-industrial-cre-investors`
 - Fixed 35 em dashes (replaced with commas)
 - Updated dateModified to "2026-12-10"
+
+---
+
+## Batch 90 -- 2026-12-11
+
+**Commit:** `31bce6d` | **Build:** clean (0 errors, 403 pages) | **Pages improved:** 10
+
+### 1. `/blog/tampa-bay-defense-aerospace-cre-macdill-2026`
+- Fixed 8 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-11"
+
+### 2. `/blog/pasco-county-commercial-development-2026`
+- Fixed 12 em dashes (replaced with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-11"
+
+### 3. `/blog/trinity-pasco-county-commercial-real-estate-2026`
+- Fixed 3 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-11"
+
+### 4. `/blog/new-port-richey-nnn-landlord-investment-strategy-pasco`
+- Fixed 25 em dashes (replaced with commas)
+- Added dateModified "2026-12-11" (page previously only had datePublished)
+
+### 5. `/blog/tampa-bay-urgent-care-medical-clinic-nnn-investment-2026`
+- Fixed 30 em dashes (replaced with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-11"
+
+### 6. `/blog/florida-1031-exchange-what-investors-need-to-know`
+- Fixed 17 em dashes (replaced with commas)
+- Fixed jobTitle from "Broker Associate" to full credentials format
+- Updated dateModified to "2026-12-11"
+
+### 7. `/blog/crystal-river-citrus-county-commercial-real-estate-investor-2026`
+- Fixed 2 em dashes and 1 en dash (replaced with commas/hyphens)
+- Updated dateModified to "2026-12-11"
+
+### 8. `/blog/do-you-need-a-commercial-real-estate-broker`
+- Fixed 14 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-11"
+
+### 9. `/blog/brooksville-hernando-county-commercial-real-estate-investor-guide`
+- Fixed 3 em dashes (replaced with commas)
+- Updated dateModified to "2026-12-11"
+
+### 10. `/blog/tampa-bay-grocery-anchored-retail-investment-2026`
+- Fixed 1 en dash (replaced with hyphen)
+- Updated dateModified to "2026-12-11"
