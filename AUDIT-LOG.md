@@ -4,6 +4,57 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 96 -- 2026-12-12
+
+**Commit:** `a5b35dc` | **Build:** clean (0 errors, 404 pages) | **Pages improved:** 10
+
+### 1. `/blog/brandon-florida-cre-submarket-deep-dive-2026`
+- First audit of this page (previously unaudited)
+- Fixed 12 em dashes (replaced with commas/semicolons)
+- Shortened metadata title from 92 chars to 54 chars
+- Added dateModified "2026-12-12" to articleSchema
+- Fixed jobTitle to full credentials format
+- Fixed 5 relatedLinks missing /blog/ prefix
+- Added "Last updated: December 2026" text
+
+### 2. `/blog/ybor-city-commercial-real-estate-tampa-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 3. `/blog/tampa-bay-auto-parts-service-nnn-investment-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 4. `/blog/east-tampa-us-301-industrial-corridor-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 5. `/blog/dale-mabry-corridor-commercial-real-estate-tampa-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 6. `/blog/tampa-bay-boat-rv-storage-cre-investment-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 7. `/blog/tampa-bay-childcare-nnn-investment-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 8. `/blog/do-you-need-a-commercial-real-estate-broker`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 9. `/blog/winter-haven-polk-county-cre-market-guide-2026`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+### 10. `/blog/land-o-lakes-fitness-gym-wellness-commercial-space`
+- Updated dateModified to "2026-12-12"
+- Updated last updated text to December 2026
+
+---
+
 ## Batch 95 -- 2026-12-09
 
 **Commit:** `098f4a4` | **Build:** clean (0 errors) | **Pages improved:** 10
