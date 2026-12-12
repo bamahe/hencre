@@ -42,7 +42,7 @@ const schema = {
       headline: "Winter Haven CRE: Polk County Market Guide 2026",
       description: "Winter Haven commercial real estate is booming. Discover what investors and tenants need to know about Polk County's fastest-growing submarket. Call Barrett today.",
       datePublished: "2026-09-09",
-      dateModified: "2026-10-29",
+      dateModified: "2026-12-12",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -228,7 +228,7 @@ export default function BlogPost() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="text-xs text-[#666666] mt-2">Last updated: October 2026</p>
+        <p className="text-xs text-[#666666] mt-2">Last updated: December 2026</p>
       </section>
 
       <CTASection
