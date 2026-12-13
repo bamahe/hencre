@@ -42,7 +42,7 @@ const schema = {
       headline: "Sarasota NNN Investment: Cap Rates & Landlord Strategy",
       description: "Sarasota NNN investment opportunities, cap rate trends, and landlord strategies for 2026.",
       datePublished: "2026-11-25",
-      dateModified: "2026-11-26",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",

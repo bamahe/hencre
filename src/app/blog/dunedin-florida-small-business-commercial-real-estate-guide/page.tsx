@@ -33,7 +33,7 @@ const schema = {
       headline: "Dunedin, FL Commercial Real Estate Guide 2026 | HenCRE",
       description: "Discover commercial real estate opportunities in Dunedin, FL. From Main Street retail to light industrial and mixed-use, explore what makes Dunedin a smart investment in Pinellas County.",
       datePublished: "2026-11-09",
-      dateModified: "2026-11-10",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -197,7 +197,7 @@ export default function BlogPost() {
         <p>Inventory constraints, combined with the city&apos;s intentional approach to growth, mean that commercial assets in Dunedin are unlikely to be oversupplied anytime soon. For investors with a <Link href="/blog/what-is-triple-net-nnn-lease-and-why-investors-love-it">buy-and-hold NNN strategy</Link>, that dynamic is a meaningful advantage.</p>
         <p>Whether you are a first-time commercial buyer exploring <Link href="/services/investment-sales">investment sales</Link> in Pinellas County or an experienced investor looking to diversify into a stable coastal submarket, Dunedin deserves serious consideration.</p>
 
-        <p className="text-sm text-[#999999]">Last updated: November 2026</p>
+        <p className="text-sm text-[#999999]">Last updated: December 2026</p>
 
         {/* ---- Mid-article CTA ---- */}
         <div className="my-10 rounded-lg bg-[#1a1a1a] p-8 text-center text-white">

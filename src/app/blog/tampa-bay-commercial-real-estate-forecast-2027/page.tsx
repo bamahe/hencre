@@ -86,7 +86,7 @@ const schema = {
       description:
         "A sector-by-sector forecast for Tampa Bay commercial real estate in 2027: industrial supply absorbing, office stabilizing in Class A, retail near historic vacancy lows, and multifamily deliveries falling sharply. What investors, tenants, and landlords need to know.",
       datePublished: "2026-11-04",
-      dateModified: "2026-11-06",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -156,7 +156,7 @@ const relatedLinks = [
     description: "Cap rate benchmarks and underwriting considerations for Tampa Bay apartment investments.",
   },
   {
-    title: "Tampa Bay Spec Industrial Pipeline 2026–2027",
+    title: "Tampa Bay Spec Industrial Pipeline 2026-2027",
     href: "/blog/tampa-bay-spec-industrial-pipeline-2026-2027",
     description: "What is delivering, where, and how the absorption math pencils out.",
   },
@@ -333,7 +333,7 @@ export default function TampaBayCREForecast2027Page() {
           With 23+ years of experience across Tampa Bay&apos;s commercial markets, I help investors identify, evaluate, and close on commercial acquisitions in Hillsborough, Pinellas, Pasco, Manatee, and Sarasota Counties. Whether you are evaluating your first commercial purchase, expanding an existing portfolio, or timing the disposition of a current asset into a strong seller&apos;s market, the 2027 planning season is the right time to run the numbers.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

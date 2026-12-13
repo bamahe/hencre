@@ -86,7 +86,7 @@ const schema = {
       description:
         "Temple Terrace is a small Hillsborough County city adjacent to USF Tampa with an active downtown redevelopment on 56th Street and commercial real estate opportunities that remain under the radar for most Tampa Bay investors and tenants. A complete guide for 2026.",
       datePublished: "2026-11-01",
-      dateModified: "2026-11-03",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -113,12 +113,12 @@ const relatedLinks = [
   {
     title: "North Tampa & USF Corridor Commercial Real Estate 2026",
     href: "/blog/north-tampa-usf-corridor-commercial-real-estate-2026",
-    description: "The broader USF corridor market that surrounds Temple Terrace — what's happening north of I-275 in 2026.",
+    description: "The broader USF corridor market that surrounds Temple Terrace, what's happening north of I-275 in 2026.",
   },
   {
     title: "Brandon Commercial Real Estate Guide 2026",
     href: "/blog/brandon-commercial-real-estate-guide-2026",
-    description: "Brandon is Temple Terrace's closest major commercial neighbor — how the two markets compare.",
+    description: "Brandon is Temple Terrace's closest major commercial neighbor, how the two markets compare.",
   },
   {
     title: "Tampa Bay Medical Office Real Estate 2026",
@@ -128,7 +128,7 @@ const relatedLinks = [
   {
     title: "Tampa Hillsborough Commercial Real Estate Guide 2026",
     href: "/blog/tampa-hillsborough-commercial-real-estate-guide-2026",
-    description: "The full Hillsborough County commercial market — how Temple Terrace fits into the larger picture.",
+    description: "The full Hillsborough County commercial market, how Temple Terrace fits into the larger picture.",
   },
   {
     title: "Tampa Bay Retail Market Q4 2026",
@@ -153,7 +153,7 @@ const relatedLinks = [
   {
     title: "SBA 504 Loan for Commercial Real Estate Tampa Bay",
     href: "/blog/sba-504-loan-commercial-real-estate-tampa-bay",
-    description: "Owner-user buyers in Temple Terrace often use SBA 504 financing — here is how it works.",
+    description: "Owner-user buyers in Temple Terrace often use SBA 504 financing, here is how it works.",
   },
   {
     title: "Tampa Bay Owner-User CRE: Buy vs. Lease",
@@ -178,7 +178,7 @@ export default function TempleTerrraceCREPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1600&h=900&fit=crop"
         title="Temple Terrace Commercial Real Estate 2026"
-        subtitle="The small Hillsborough County city adjacent to USF is quietly redeveloping its downtown corridor — and commercial real estate here is still priced like most investors haven't noticed yet."
+        subtitle="The small Hillsborough County city adjacent to USF is quietly redeveloping its downtown corridor, and commercial real estate here is still priced like most investors haven't noticed yet."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -191,7 +191,7 @@ export default function TempleTerrraceCREPage() {
           Temple Terrace is a city of approximately 27,000 residents incorporated in 1925, covering about 8.5 square miles entirely within Hillsborough County. Its geographic position is its primary commercial asset: the city shares its western boundary with the University of South Florida&apos;s main Tampa campus and is bisected by 56th Street, a north-south arterial that connects USF to Busch Boulevard and the broader eastern Tampa commercial network.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          That USF adjacency matters enormously for commercial real estate demand. The university is a major economic anchor — one of the largest research universities in the country — and its growth as a medical and research institution through the USF Health system and the proximity of Moffitt Cancer Center&apos;s regional expansion creates a steady pipeline of demand for medical office space, research-adjacent commercial uses, student-serving retail, and professional services that a corridor like 56th Street is naturally positioned to capture. The challenge has been that the corridor has historically underinvested relative to that demand, leaving the city&apos;s commercial real estate base less developed than its demographics warrant.
+          That USF adjacency matters enormously for commercial real estate demand. The university is a major economic anchor, one of the largest research universities in the country, and its growth as a medical and research institution through the USF Health system and the proximity of Moffitt Cancer Center&apos;s regional expansion creates a steady pipeline of demand for medical office space, research-adjacent commercial uses, student-serving retail, and professional services that a corridor like 56th Street is naturally positioned to capture. The challenge has been that the corridor has historically underinvested relative to that demand, leaving the city&apos;s commercial real estate base less developed than its demographics warrant.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           In 2026, the gap between the market&apos;s fundamentals and its current commercial development is shrinking, driven by a combination of city-led redevelopment initiatives and increased investor attention to underserved suburban corridors adjacent to institutional demand drivers.
@@ -199,13 +199,13 @@ export default function TempleTerrraceCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Is Happening With the Temple Terrace Downtown Redevelopment?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The most significant commercial real estate story in Temple Terrace in 2026 is the city&apos;s active pursuit of downtown redevelopment along 56th Street. City leaders are currently in negotiations with two separate private developers to redevelop two vacant lots in the commercial core into a mixed-use destination with retail storefronts, restaurants, and public gathering space. If executed, this would represent the most meaningful transformation of the Temple Terrace downtown in decades, addressing the corridor&apos;s primary weakness — a lack of destination retail and dining that would generate the foot traffic needed to create a genuine commercial center.
+          The most significant commercial real estate story in Temple Terrace in 2026 is the city&apos;s active pursuit of downtown redevelopment along 56th Street. City leaders are currently in negotiations with two separate private developers to redevelop two vacant lots in the commercial core into a mixed-use destination with retail storefronts, restaurants, and public gathering space. If executed, this would represent the most meaningful transformation of the Temple Terrace downtown in decades, addressing the corridor&apos;s primary weakness, a lack of destination retail and dining that would generate the foot traffic needed to create a genuine commercial center.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The city is supporting the initiative with parallel public investments. A sign ordinance revision for the 56th Street commercial corridor is moving forward with the intent of improving the visual character of the streetscape; corridors that look better attract better tenants and support higher rents, a dynamic that has played out in virtually every urban commercial district that has successfully repositioned in Tampa Bay. The city also pursued a $50 million general obligation bond for a new Public Safety Complex on the August 2026 primary ballot, a public infrastructure commitment that signals long-term city confidence in the corridor&apos;s trajectory.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          These developments follow a pattern that Tampa Bay real estate professionals have seen play out in other submarkets: committed public investment in corridors that have good fundamentals but have lacked the catalytic development needed to attract private capital. Seminole Heights in the 2010s, the Channel District and Ybor before that. Temple Terrace in 2026 is at an earlier stage of that arc — the public commitment is clear, the private development is in negotiation rather than construction — but the positioning creates opportunity for investors and tenants who can identify inflection points before they are fully reflected in pricing.
+          These developments follow a pattern that Tampa Bay real estate professionals have seen play out in other submarkets: committed public investment in corridors that have good fundamentals but have lacked the catalytic development needed to attract private capital. Seminole Heights in the 2010s, the Channel District and Ybor before that. Temple Terrace in 2026 is at an earlier stage of that arc, the public commitment is clear, the private development is in negotiation rather than construction, but the positioning creates opportunity for investors and tenants who can identify inflection points before they are fully reflected in pricing.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Does Commercial Space Cost to Lease in Temple Terrace?</h2>
@@ -310,7 +310,7 @@ export default function TempleTerrraceCREPage() {
           With 23+ years of real estate experience across Tampa Bay, I have worked with tenants and investors in markets at exactly this kind of inflection. I work both sides of the desk: tenant representation for businesses finding space and investment sales for buyers and sellers evaluating commercial acquisitions. If you are looking at Temple Terrace, call me before you sign anything.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}
@@ -348,7 +348,7 @@ export default function TempleTerrraceCREPage() {
 
       <CTASection
         heading="Looking for Commercial Space or an Investment in Temple Terrace?"
-        body="I help tenants find the right space in Hillsborough County submarkets and help investors evaluate commercial acquisitions before the market reprices. Call (813) 733-7907 or reach out below — let&apos;s talk about what Temple Terrace has available right now."
+        body="I help tenants find the right space in Hillsborough County submarkets and help investors evaluate commercial acquisitions before the market reprices. Call (813) 733-7907 or reach out below, let&apos;s talk about what Temple Terrace has available right now."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

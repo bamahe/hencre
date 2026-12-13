@@ -85,7 +85,7 @@ const schema = {
       description:
         "Bromley Companies is partnering with Stetson University to redevelop a 6.5-acre Tampa riverfront site into 440,000 sq ft of office, 670 apartments, 300 hotel keys, and 37,500 sq ft of retail. A CRE investor and tenant guide.",
       datePublished: "2026-11-09",
-      dateModified: "2026-11-11",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -331,7 +331,7 @@ export default function StetsonLawTampaRiverfrontMixedUseCRE2026Page() {
           <Link href="/contact" className="text-accent underline">Contact Barrett</Link>{" "}
           at (813) 733-7907.
         </p>
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Keep Reading" links={relatedLinks} />

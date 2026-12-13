@@ -86,7 +86,7 @@ const schema = {
       description:
         "A complete guide to dental office commercial real estate in Tampa Bay in 2026: DSO expansion, NNN cap rates, lease structures, buy vs. lease for practitioners, top submarkets, and how investors can find the best dental NNN opportunities.",
       datePublished: "2026-11-29",
-      dateModified: "2026-12-02",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -334,7 +334,7 @@ export default function TampaBayDentalOfficeDSOCREPage() {
           With 23+ years of commercial real estate experience across Tampa Bay at REMAX Collective, I work with both investors evaluating dental NNN acquisitions and dental practitioners navigating lease, purchase, and sale-leaseback decisions. Whether you are completing a 1031 exchange and targeting a Heartland Dental or Sage Dental NNN, or you are a dentist deciding whether to buy your building at the end of your current lease, I bring the transaction experience and market knowledge to get you to the right outcome. Call (813) 733-7907 or reach out below.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

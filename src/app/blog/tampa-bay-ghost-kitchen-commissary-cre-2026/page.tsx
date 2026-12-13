@@ -80,7 +80,7 @@ const schema = {
       description:
         "Ghost kitchens and commissary kitchens are reshaping Tampa Bay's food-and-beverage commercial real estate market. What delivery-only operators, food truck owners, and CRE investors need to know about leasing, zoning, and build-out costs.",
       datePublished: "2026-11-19",
-      dateModified: "2026-11-21",
+      dateModified: "2026-12-13",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -308,7 +308,7 @@ export default function TampaBayGhostKitchenCommissaryCREPage() {
           With 23+ years of real estate experience across Tampa Bay, I work with food service operators finding commercial kitchen space and investors evaluating food-and-beverage real estate throughout Hillsborough, Pinellas, Pasco, and Manatee Counties. If you are looking for ghost kitchen or commissary space, or evaluating a licensed kitchen property as an investment, let&apos;s talk about what the current market offers for your situation.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}
