@@ -8000,3 +8000,51 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/tampa-bay-grocery-anchored-retail-investment-2026`
 - Fixed 1 en dash (replaced with hyphen)
 - Updated dateModified to "2026-12-11"
+
+## Batch 97 — 2026-12-13
+
+### 1. `/blog/bradenton-manatee-county-cre-hidden-gem-2026`
+- Fixed metadata title to 63 chars (was 94)
+- Updated dateModified to "2026-12-13"
+- Fixed 4 relatedLinks hrefs (added /blog/ prefix)
+- Added 6 body Links: Manatee, Pinellas, Hillsborough, 1031 exchange, due diligence, broker guide
+- Added "Last updated: December 2026"
+
+### 2. `/blog/riverview-hillsborough-county-commercial-real-estate-2026`
+- Fixed 1 em dash in body (replaced with comma)
+- Fixed 1 en dash in relatedLinks title (replaced with hyphen)
+- Updated dateModified to "2026-12-13"
+
+### 3. `/blog/new-port-richey-warehouse-distribution-space-guide`
+- Replaced 23 em dashes with commas
+- Updated dateModified to "2026-12-13"
+- Added "Last updated: December 2026"
+
+### 4. `/blog/temple-terrace-commercial-real-estate-2026`
+- Replaced 11 em/en dashes with commas
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
+
+### 5. `/blog/dunedin-florida-small-business-commercial-real-estate-guide`
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
+
+### 6. `/blog/sarasota-nnn-landlord-investment-strategy-sarasota-county`
+- Updated dateModified to "2026-12-13"
+
+### 7. `/blog/stetson-law-tampa-riverfront-mixed-use-cre-2026`
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
+
+### 8. `/blog/tampa-bay-commercial-real-estate-forecast-2027`
+- Fixed 1 en dash in relatedLinks title (replaced with hyphen)
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
+
+### 9. `/blog/tampa-bay-dental-office-dso-cre-2026`
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
+
+### 10. `/blog/tampa-bay-ghost-kitchen-commissary-cre-2026`
+- Updated dateModified to "2026-12-13"
+- Updated "Last updated" to December 2026
