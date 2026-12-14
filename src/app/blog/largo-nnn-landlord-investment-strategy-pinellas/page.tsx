@@ -68,11 +68,11 @@ const schema = {
       headline: "Largo NNN Investing: What Landlords Need to Know",
       description: "Largo, FL NNN investment strategies for landlords & investors. Cap rates, tenant mix, and why Pinellas County delivers. Call Barrett Henry: (813) 733-7907.",
       datePublished: "2026-10-02",
-      dateModified: "2026-10-27",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -170,11 +170,11 @@ export default function BlogPost() {
         <h2>What Types of NNN Tenants Are Active in Largo?</h2>
         <p>Largo&apos;s commercial corridors attract a predictable mix of credit and non-credit NNN tenants. The dominant categories include:</p>
         <ul>
-          <li><strong>Quick-service restaurants and drive-throughs</strong> — The US-19 and Ulmerton Road corridors carry high daily traffic counts, making them attractive to QSR operators. National brands actively seek pad sites and inline positions here.</li>
-          <li><strong>Auto service and parts retailers</strong> — The working-class and middle-income demographics throughout central Pinellas support strong demand for auto-related tenants, many of whom sign 10-15 year leases.</li>
-          <li><strong>Dollar and value retail</strong> — Discount-format retailers have continued expanding in Largo, drawn by the density and the consumer profile. These tenants often come with corporate-guaranteed leases.</li>
-          <li><strong>Medical and dental offices</strong> — A large and growing senior population in Largo creates sustained demand for healthcare-adjacent tenants. These users often sign longer terms and make significant tenant improvements, increasing their stickiness.</li>
-          <li><strong>Personal services and convenience</strong> — Hair salons, nail salons, insurance offices, and tax preparation tenants fill strip centers throughout Largo. While not always credit-rated, these tenants often renew repeatedly due to the cost of relocating an established client base.</li>
+          <li><strong>Quick-service restaurants and drive-throughs:</strong> The US-19 and Ulmerton Road corridors carry high daily traffic counts, making them attractive to QSR operators. National brands actively seek pad sites and inline positions here.</li>
+          <li><strong>Auto service and parts retailers:</strong> The working-class and middle-income demographics throughout central Pinellas support strong demand for auto-related tenants, many of whom sign 10-15 year leases.</li>
+          <li><strong>Dollar and value retail:</strong> Discount-format retailers have continued expanding in Largo, drawn by the density and the consumer profile. These tenants often come with corporate-guaranteed leases.</li>
+          <li><strong>Medical and dental offices:</strong> A large and growing senior population in Largo creates sustained demand for healthcare-adjacent tenants. These users often sign longer terms and make significant tenant improvements, increasing their stickiness.</li>
+          <li><strong>Personal services and convenience:</strong> Hair salons, nail salons, insurance offices, and tax preparation tenants fill strip centers throughout Largo. While not always credit-rated, these tenants often renew repeatedly due to the cost of relocating an established client base.</li>
         </ul>
         <p>If you want context on specific NNN property types that perform well across the region, the <Link href="/blog/what-is-triple-net-nnn-lease-and-why-investors-love-it" className="text-accent underline">guide to NNN leases and why investors choose them</Link> is a strong starting point, and the <Link href="/commercial/nnn-net-lease" className="text-accent underline">NNN net lease property page</Link> covers what Barrett&apos;s team can source for qualified buyers.</p>
 
@@ -186,11 +186,11 @@ export default function BlogPost() {
         <h2>What Should Landlords Prioritize When Evaluating a Largo NNN Asset?</h2>
         <p>Not every NNN deal in Largo is created equal. These are the variables that matter most:</p>
         <ul>
-          <li><strong>Lease term remaining</strong> — A property with two years left on a lease trades very differently than one with eight. In Largo&apos;s competitive rental environment, re-leasing risk is manageable, but investors still need to underwrite the cost and timeline of a transition period accurately.</li>
-          <li><strong>Tenant credit quality</strong> — Corporate-guaranteed leases from investment-grade tenants compress cap rates but also protect cash flow. Franchisee and local tenant leases may offer higher yields in exchange for more risk. Know which you&apos;re buying.</li>
-          <li><strong>Rent escalations</strong> — Flat leases erode returns over time. Look for built-in bumps, typically annual fixed increases or CPI adjustments, that protect purchasing power over the hold period.</li>
-          <li><strong>Zoning and use restrictions</strong> — Florida&apos;s commercial zoning framework gives counties significant control over what uses are permitted by right versus by conditional use approval. A thorough review of the property&apos;s zoning designation and any recorded restrictions is essential before closing. The <Link href="/blog/commercial-property-zoning-florida-basics" className="text-accent underline">Florida commercial zoning basics post</Link> covers what investors need to know.</li>
-          <li><strong>Insurance costs</strong> — Pinellas County&apos;s coastal location affects property insurance pricing. In a triple-net lease structure, insurance is typically the tenant&apos;s responsibility, but landlords still need to understand total occupancy costs to evaluate lease sustainability. The <Link href="/blog/florida-property-insurance-tampa-bay-cre-2026" className="text-accent underline">Florida property insurance overview for CRE investors</Link> is essential reading before closing on any Pinellas asset.</li>
+          <li><strong>Lease term remaining:</strong> A property with two years left on a lease trades very differently than one with eight. In Largo&apos;s competitive rental environment, re-leasing risk is manageable, but investors still need to underwrite the cost and timeline of a transition period accurately.</li>
+          <li><strong>Tenant credit quality:</strong> Corporate-guaranteed leases from investment-grade tenants compress cap rates but also protect cash flow. Franchisee and local tenant leases may offer higher yields in exchange for more risk. Know which you&apos;re buying.</li>
+          <li><strong>Rent escalations:</strong> Flat leases erode returns over time. Look for built-in bumps, typically annual fixed increases or CPI adjustments, that protect purchasing power over the hold period.</li>
+          <li><strong>Zoning and use restrictions:</strong> Florida&apos;s commercial zoning framework gives counties significant control over what uses are permitted by right versus by conditional use approval. A thorough review of the property&apos;s zoning designation and any recorded restrictions is essential before closing. The <Link href="/blog/commercial-property-zoning-florida-basics" className="text-accent underline">Florida commercial zoning basics post</Link> covers what investors need to know.</li>
+          <li><strong>Insurance costs:</strong> Pinellas County&apos;s coastal location affects property insurance pricing. In a triple-net lease structure, insurance is typically the tenant&apos;s responsibility, but landlords still need to understand total occupancy costs to evaluate lease sustainability. The <Link href="/blog/florida-property-insurance-tampa-bay-cre-2026" className="text-accent underline">Florida property insurance overview for CRE investors</Link> is essential reading before closing on any Pinellas asset.</li>
         </ul>
         <p>Call Barrett directly at <strong>(813) 733-7907</strong> to discuss specific NNN opportunities available in Largo and how to evaluate them against your return targets.</p>
 
@@ -215,7 +215,7 @@ export default function BlogPost() {
           </p>
         </div>
 
-        <p className="text-xs text-[#999999]">Last updated: October 2026</p>
+        <p className="text-xs text-[#999999]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ Section ---- */}

@@ -118,7 +118,7 @@ const schema = {
       headline: "Riverview Restaurant Space: Find the Right Spot | HenCRE",
       description: "Looking for restaurant or food service space in Riverview, FL? Barrett Henry, Broker Associate at REMAX Collective, covers what to know before you sign. Call (813) 733-7907.",
       datePublished: "2026-09-16",
-      dateModified: "2026-10-30",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -210,7 +210,7 @@ export default function BlogPost() {
 
       {/* ---- Last Updated ---- */}
       <section className="mx-auto max-w-3xl px-4 pb-12 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#999999]">Last updated: October 2026</p>
+        <p className="text-xs text-[#999999]">Last updated: December 2026</p>
       </section>
 
       <CTASection

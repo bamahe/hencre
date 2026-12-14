@@ -42,7 +42,7 @@ const schema = {
       headline: "Brandon FL NNN Investment: What Landlords Need to Know",
       description: "Brandon FL is one of Hillsborough County's strongest NNN markets. Learn what landlords and investors need to know. Call Barrett at (813) 733-7907.",
       datePublished: "2026-09-11",
-      dateModified: "2026-11-20",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -228,7 +228,7 @@ export default function BlogPost() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="text-xs text-[#666666] mt-2">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666] mt-2">Last updated: December 2026</p>
       </section>
 
       <CTASection

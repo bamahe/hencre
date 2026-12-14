@@ -65,11 +65,11 @@ const schema = {
       headline: "Largo FL Commercial Real Estate 2026 | Pinellas County",
       description: "Discover why Largo, FL is one of Pinellas County's top commercial real estate markets in 2026. Explore retail, office, industrial, and mixed-use opportunities in this thriving mid-county hub.",
       datePublished: "2026-08-19",
-      dateModified: "2026-10-27",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: [
           "https://hencre.com/about",
@@ -245,7 +245,7 @@ export default function BlogPost() {
       {/* ---- Legal Disclaimer ---- */}
       <section className="mx-auto max-w-3xl px-4 pb-4 sm:px-6 lg:px-8">
         <p className="text-xs text-[#999999]">
-          Last updated: October 2026 | Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
+          Last updated: December 2026 | Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
       </section>
 

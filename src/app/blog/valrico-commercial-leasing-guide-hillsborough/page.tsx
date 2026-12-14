@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Valrico Commercial Leasing Guide | Hillsborough County CRE",
     description:
-      "Commercial leasing in Valrico, FL — location strategy, zoning, CAM charges, and lease negotiation. Barrett Henry, REMAX Collective.",
+      "Commercial leasing in Valrico, FL, covering location strategy, zoning, CAM charges, and lease negotiation. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/blog/valrico-commercial-leasing-guide-hillsborough",
     type: "article",
     images: [
@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: "Do I need a special use permit to open a business in Valrico, FL?",
     answer:
-      "It depends on your business type and the property&apos;s zoning classification under Hillsborough County&apos;s Unified Development Code. Some uses are permitted by right under Commercial General (CG) zoning, while others require a special use approval or variance — which can add weeks or months to your timeline. Always verify permitted uses with Hillsborough County Development Services before signing a lease.",
+      "It depends on your business type and the property&apos;s zoning classification under Hillsborough County&apos;s Unified Development Code. Some uses are permitted by right under Commercial General (CG) zoning, while others require a special use approval or variance, which can add weeks or months to your timeline. Always verify permitted uses with Hillsborough County Development Services before signing a lease.",
   },
   {
     question: "Who pays the commercial real estate broker fee in a Valrico lease transaction?",
@@ -53,17 +53,17 @@ const faqItems = [
   {
     question: "How long does it typically take to open a business in a leased Valrico commercial space?",
     answer:
-      "From letter of intent to opening day, most Valrico commercial tenants should budget three to six months minimum — longer if significant tenant improvements or permitting are involved. The timeline includes lease negotiation, permit application, construction or buildout, and certificate of occupancy inspection by Hillsborough County. Starting the site search earlier than you think you need to is consistently the most effective way to hit your target opening date.",
+      "From letter of intent to opening day, most Valrico commercial tenants should budget three to six months minimum, longer if significant tenant improvements or permitting are involved. The timeline includes lease negotiation, permit application, construction or buildout, and certificate of occupancy inspection by Hillsborough County. Starting the site search earlier than you think you need to is consistently the most effective way to hit your target opening date.",
   },
   {
     question: "Is Valrico considered unincorporated Hillsborough County for business licensing purposes?",
     answer:
-      "Yes, Valrico is an unincorporated community within Hillsborough County, which means business licensing, zoning approvals, and building permits are handled through Hillsborough County rather than a city government. There is no separate municipal business tax receipt required for Valrico — only the Hillsborough County local business tax receipt applies, in addition to any applicable state licensing.",
+      "Yes, Valrico is an unincorporated community within Hillsborough County, which means business licensing, zoning approvals, and building permits are handled through Hillsborough County rather than a city government. There is no separate municipal business tax receipt required for Valrico, only the Hillsborough County local business tax receipt applies, in addition to any applicable state licensing.",
   },
   {
     question: "What types of commercial space are most available in Valrico in 2026?",
     answer:
-      "The Valrico submarket primarily offers strip center retail bays (roughly 800 to 3,000 square feet along SR-60 and Lithia Pinecrest Road), small professional office suites suited to medical, dental, legal, and financial service tenants, flex and light industrial units east of the core commercial corridor, and pad-ready outparcel sites near grocery-anchored centers. Large Class A office or industrial parks are not common here — the market serves neighborhood retail and personal services demand.",
+      "The Valrico submarket primarily offers strip center retail bays (roughly 800 to 3,000 square feet along SR-60 and Lithia Pinecrest Road), small professional office suites suited to medical, dental, legal, and financial service tenants, flex and light industrial units east of the core commercial corridor, and pad-ready outparcel sites near grocery-anchored centers. Large Class A office or industrial parks are not common here, as the market serves neighborhood retail and personal services demand.",
   },
 ];
 
@@ -82,13 +82,13 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Valrico Commercial Leasing Guide | Hillsborough County CRE",
       description:
-        "Commercial leasing in Valrico, FL — location strategy, zoning, CAM charges, and lease negotiation for east Hillsborough County.",
+        "Commercial leasing in Valrico, FL, covering location strategy, zoning, CAM charges, and lease negotiation for east Hillsborough County.",
       datePublished: "2026-08-05",
-      dateModified: "2026-10-27",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
-        jobTitle: "Broker Associate",
+        jobTitle: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame",
         image: "https://hencre.com/images/barrett-henry-headshot.jpg",
         sameAs: ["https://hencre.com/about", "https://barretthenry.remax.com"],
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
@@ -176,7 +176,7 @@ export default function BlogPost() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1604594849809-dfedbc827105?w=1600&h=900&fit=crop"
         title="Valrico Commercial Leasing Guide"
-        subtitle="SR-60 corridor, zoning, CAM charges, and lease negotiation tips for east Hillsborough County. Barrett Henry, REMAX Collective — (813) 733-7907."
+        subtitle="SR-60 corridor, zoning, CAM charges, and lease negotiation tips for east Hillsborough County. Barrett Henry, REMAX Collective, (813) 733-7907."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -236,7 +236,7 @@ export default function BlogPost() {
           <li><strong>Co-tenancy.</strong> Proximity to grocery anchors, national pharmacies, or established quick-service restaurants creates built-in foot traffic for smaller tenants. Ask who anchors the center before committing.</li>
           <li><strong>Ingress and egress.</strong> Hillsborough County arterials have medians that can block left turns. A site that looks convenient on a map may be operationally difficult if customers cannot enter from both directions.</li>
           <li><strong>Parking ratio.</strong> Hillsborough County&apos;s Land Development Code sets minimum parking standards by use type. Medical offices typically require more spaces per square foot than general retail. Confirm the ratio before signing.</li>
-          <li><strong>Visibility and signage rights.</strong> Pylon and monument sign rights vary by center and by county sign ordinance. Not every tenant in a multi-tenant building gets pylon exposure — get that in writing.</li>
+          <li><strong>Visibility and signage rights.</strong> Pylon and monument sign rights vary by center and by county sign ordinance. Not every tenant in a multi-tenant building gets pylon exposure, so get that in writing.</li>
           <li><strong>Daytime versus evening population.</strong> Valrico skews toward evening and weekend traffic. If your business depends on lunch-hour volume, analyze the daytime employment density in the immediate trade area.</li>
         </ul>
 
@@ -275,7 +275,7 @@ export default function BlogPost() {
           <li><strong>CAM charges.</strong> Common area maintenance fees can add meaningfully to your effective rent. Make sure the lease defines what is and is not included in{" "}
             <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">CAM</Link>, and whether those charges are capped.</li>
           <li><strong>Tenant improvement allowance (TIA).</strong> In a market like Valrico where some second-generation space has been sitting, landlords may offer TIA to attract strong tenants. Do not leave this on the table.</li>
-          <li><strong>Personal guarantee.</strong> Landlords will typically require a personal guarantee from business owners. Negotiate the guarantee term — it does not have to match the full lease term.</li>
+          <li><strong>Personal guarantee.</strong> Landlords will typically require a personal guarantee from business owners. Negotiate the guarantee term, as it does not have to match the full lease term.</li>
           <li><strong>Exclusivity clause.</strong> If your business has direct competitors, request an exclusivity provision preventing the landlord from leasing to a competing use within the same center.</li>
           <li><strong>Early termination rights.</strong> Build in an exit mechanism tied to specific triggers (sales performance, co-tenancy failure) so you are not locked in if business conditions change.</li>
         </ul>
@@ -289,7 +289,7 @@ export default function BlogPost() {
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <Link href="/services/tenant-representation" className="text-accent underline">Tenant representation</Link> through REMAX
-          Collective costs you nothing as a tenant — broker fees are typically paid by the landlord. That means you get professional
+          Collective costs you nothing as a tenant, as broker fees are typically paid by the landlord. That means you get professional
           negotiation, zoning research, and lease review at no direct cost. Learn more about{" "}
           <Link href="/blog/do-you-need-a-commercial-real-estate-broker" className="text-accent underline">working with a commercial real estate broker</Link>.
         </p>
@@ -310,13 +310,13 @@ export default function BlogPost() {
           <Link href="/blog/why-tampa-bay-cre-is-booming" className="text-accent underline">why the Tampa Bay commercial market continues to expand</Link>.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Valrico Commercial Leasing — Frequently Asked Questions
+            Valrico Commercial Leasing: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqItems} />
         </div>
@@ -347,7 +347,7 @@ export default function BlogPost() {
 
       <CTASection
         heading="Valrico Lease Opportunities Move Fast"
-        body="Barrett Henry at REMAX Collective knows this submarket and has the access to find space before it is publicly listed. Call (813) 733-7907 — the longer you wait, the fewer options you will have to negotiate from strength."
+        body="Barrett Henry at REMAX Collective knows this submarket and has the access to find space before it is publicly listed. Call (813) 733-7907. The longer you wait, the fewer options you will have to negotiate from strength."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

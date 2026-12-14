@@ -118,7 +118,7 @@ const schema = {
       headline: "Winter Haven Polk County Commercial Real Estate 2026",
       description: "Discover why Winter Haven, Polk County FL is attracting commercial real estate investors and tenants in 2026. Explore retail, office, industrial, and mixed-use opportunities in this fast-growing Central Florida market.",
       datePublished: "2026-08-10",
-      dateModified: "2026-10-27",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -208,7 +208,7 @@ export default function BlogPost() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="mt-4 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-4 text-xs text-[#666666]">Last updated: December 2026</p>
       </section>
 
       <CTASection

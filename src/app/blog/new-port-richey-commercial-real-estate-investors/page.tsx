@@ -45,7 +45,7 @@ const faqItems = [
   },
   {
     question: "What is the biggest mistake landlords make when leasing commercial space in New Port Richey?",
-    answer: "The most common landlord mistake in New Port Richey is accepting flat-rent leases without annual escalation clauses just to fill vacancy quickly. In a market where operating expenses — especially insurance — are rising, leases that don't include rent bumps erode net income over time and reduce the property's resale value.",
+    answer: "The most common landlord mistake in New Port Richey is accepting flat-rent leases without annual escalation clauses just to fill vacancy quickly. In a market where operating expenses, especially insurance, are rising, leases that don't include rent bumps erode net income over time and reduce the property's resale value.",
   }
 ];
 
@@ -65,7 +65,7 @@ const schema = {
       headline: "New Port Richey CRE: Investor Opportunities 2026",
       description: "Discover why investors are targeting New Port Richey commercial real estate. Cap rates, NNN deals, and landlord strategy. Call Barrett at (813) 733-7907.",
       datePublished: "2026-07-22",
-      dateModified: "2026-11-04",
+      dateModified: "2026-12-14",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -193,7 +193,7 @@ export default function BlogPost() {
       <section className="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex items-start gap-6 rounded-2xl border border-[#E5E5E5] bg-white p-6">
           <Image
-            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&h=80&fit=crop"
+            src="/images/barrett-henry-headshot.jpg"
             alt="Barrett Henry, Broker Associate at REMAX Collective"
             width={80}
             height={80}
@@ -214,7 +214,7 @@ export default function BlogPost() {
 
       {/* ---- Disclaimer ---- */}
       <section className="mx-auto max-w-3xl px-4 pb-4 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#999999]">Last updated: November 2026</p>
+        <p className="text-xs text-[#999999]">Last updated: December 2026</p>
         <p className="mt-1 text-xs text-[#999999]">
           This article is for informational purposes only and does not constitute legal, tax, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
