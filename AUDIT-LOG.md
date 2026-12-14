@@ -4,6 +4,61 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 98 -- 2026-12-14
+
+**Commit:** `80bed17` | **Build:** clean | **Pages improved:** 10
+
+### 1. `/blog/largo-nnn-landlord-investment-strategy-pinellas`
+- Updated dateModified to "2026-12-14"
+- Updated jobTitle to full credentials format
+- Updated last updated text to December 2026
+- Removed all em dashes from two bullet lists (10 instances, replaced with colons)
+
+### 2. `/blog/valrico-commercial-leasing-guide-hillsborough`
+- Updated dateModified to "2026-12-14"
+- Updated jobTitle to full credentials format
+- Updated last updated text to December 2026
+- Removed em dashes from OG description, schema description, faqItems (3 answers), Hero subtitle, body text (3 instances), section heading, CTA body
+
+### 3. `/blog/largo-pinellas-county-commercial-real-estate-2026`
+- Updated dateModified to "2026-12-14"
+- Updated jobTitle to full credentials format
+- Updated last updated text to December 2026
+
+### 4. `/blog/lakeland-retail-storefront-space-guide`
+- Updated dateModified to "2026-12-14"
+- Added "Last updated: December 2026" text
+- Removed em dashes from faqSchema (3 answers), faqItems (3 answers), CTA heading and body
+
+### 5. `/blog/riverview-restaurant-food-service-commercial-space-guide`
+- Updated dateModified to "2026-12-14"
+- Updated last updated text to December 2026
+
+### 6. `/blog/winter-haven-polk-county-commercial-real-estate`
+- Updated dateModified to "2026-12-14"
+- Updated last updated text to December 2026
+
+### 7. `/blog/sarasota-fitness-gym-wellness-commercial-space`
+- Updated dateModified to "2026-12-14"
+- Updated last updated text to December 2026
+
+### 8. `/blog/brandon-nnn-landlord-investment-strategy-hillsborough`
+- Updated dateModified to "2026-12-14"
+- Updated last updated text to December 2026
+
+### 9. `/blog/new-port-richey-commercial-real-estate-investors`
+- Updated dateModified to "2026-12-14"
+- Fixed author photo from Unsplash URL to local headshot
+- Updated last updated text to December 2026
+- Removed em dash from faqItems[4] answer
+
+### 10. `/blog/land-o-lakes-land-development-commercial-space-guide`
+- Updated dateModified to "2026-12-14"
+- Fixed CTA heading spacing typo
+- Added "Last updated: December 2026" text
+
+---
+
 ## Batch 96 -- 2026-12-12
 
 **Commit:** `a5b35dc` | **Build:** clean (0 errors, 404 pages) | **Pages improved:** 10
