@@ -4,6 +4,57 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 99 -- 2026-12-15
+
+**Commit:** `935135b` | **Build:** clean | **Pages improved:** 10
+
+### 1. `/blog/riverview-commercial-property-management-office-space-guide`
+- New page (auto-generated): full SEO audit
+- Added dateModified "2026-12-15"
+- Fixed jobTitle to full credentials format: "Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame"
+- Fixed author bio subtitle to match credentials
+- Added "Last updated: December 2026" text
+- Removed 19+ em dashes from article body, faqSchema, faqItems, relatedLinks, and CTASection
+
+### 2. `/blog/pinellas-county-industrial-cre-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+- Removed 23 em dashes from article body and schema
+
+### 3. `/blog/inverness-citrus-county-commercial-real-estate-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 4. `/blog/tampa-bay-manufacturing-space-cre-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 5. `/blog/westshore-plaza-redevelopment-cre-impact-tampa-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 6. `/blog/tampa-hillsborough-commercial-real-estate-guide-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 7. `/blog/winter-haven-polk-county-commercial-real-estate-2026`
+- Updated dateModified to "2026-12-15"
+- Added "Last updated: December 2026" (was missing)
+
+### 8. `/blog/st-petersburg-office-market-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 9. `/blog/tampa-bay-experience-entertainment-cre-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+### 10. `/blog/gasworx-tampa-ybor-office-commercial-2026`
+- Updated dateModified to "2026-12-15"
+- Updated "Last updated" to December 2026
+
+---
+
 ## Batch 98 -- 2026-12-14
 
 **Commit:** `80bed17` | **Build:** clean | **Pages improved:** 10
