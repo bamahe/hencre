@@ -85,7 +85,7 @@ const schema = {
       description:
         "Manufacturing vacancy in Tampa Bay hit 4.2% in Q3 2026 while rents climbed 15.6% year-over-year. Here is what that means for manufacturing tenants searching for space, owner-users evaluating a purchase, and investors underwriting this undersupplied CRE segment.",
       datePublished: "2026-11-25",
-      dateModified: "2026-12-03",
+      dateModified: "2026-12-15",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -336,7 +336,7 @@ export default function TampaBayManufacturingSpaceCRE2026Page() {
           <FAQAccordion items={faqItems} />
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Keep Reading" links={relatedLinks} />

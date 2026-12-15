@@ -80,7 +80,7 @@ const schema = {
       description:
         "Third Lake Partners acquired WestShore Plaza for $135M and filed a 14-block mixed-use plan. A second Westshore hotel site is converting to 398 apartments. This guide covers what both projects mean for investors and tenants in Tampa's Westshore corridor.",
       datePublished: "2026-10-11",
-      dateModified: "2026-11-22",
+      dateModified: "2026-12-15",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -263,7 +263,7 @@ export default function WestShorePlazaRedevelopmentPage() {
           With 23+ years of commercial real estate experience across Tampa Bay&apos;s Westshore corridor and surrounding submarkets at REMAX Collective, I help investors identify acquisition targets and tenants negotiate leases in exactly this kind of transitional market. Whether you are a business owner assessing your options in WestShore or an investor evaluating adjacent opportunities, reach out to discuss the specifics.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}
