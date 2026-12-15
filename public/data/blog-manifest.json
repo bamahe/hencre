@@ -2736,5 +2736,21 @@
     "county": "Hillsborough",
     "businessType": "office space or coworking",
     "image": null
+  },
+  {
+    "slug": "riverview-commercial-property-management-office-space-guide",
+    "title": "Commercial Property Management Space in Riverview FL",
+    "excerpt": "Opening a commercial property management office in Riverview, FL? This guide covers location strategy, lease structure, zoning requirements, and why Riverview's growth makes it one of Hillsborough County's strongest markets for this business type.",
+    "date": "2026-12-15",
+    "category": "business-guide",
+    "city": "Riverview",
+    "county": "Hillsborough",
+    "businessType": "commercial property management",
+    "image": {
+      "url": "/images/blog/riverview-commercial-property-management-office-space-guide.jpg",
+      "alt": "a large blue building next to a body of water",
+      "photographer": "Modar Kajo",
+      "link": "https://unsplash.com/@modarkajo"
+    }
   }
 ]
