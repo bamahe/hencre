@@ -4,6 +4,53 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 100 -- 2026-12-16
+
+**Commit:** `8e4bb78` | **Build:** clean | **Pages improved:** 10
+
+### 1. `/markets/lee`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 2. `/markets/manatee`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 3. `/services/dispositions`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 4. `/services/landlord-leasing`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 5. `/services/tenant-representation`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 6. `/services/investment-sales`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 7. `/services/cre-valuation`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 8. `/services/commercial-property-management/financial-reporting`
+- Removed 8 non-table em dashes (replaced with commas or colons)
+- Preserved 10 table placeholder dashes (legitimate "not applicable" values)
+- Updated "Last updated" to December 2026
+
+### 9. `/services/commercial-property-management/vacancy-marketing`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+### 10. `/services/commercial-property-management/maintenance-operations`
+- Removed all em/en dashes (replaced with commas or colons)
+- Updated "Last updated" to December 2026
+
+---
+
 ## Batch 99 -- 2026-12-15
 
 **Commit:** `935135b` | **Build:** clean | **Pages improved:** 10
