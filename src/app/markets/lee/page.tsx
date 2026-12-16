@@ -12,12 +12,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral | HenCRE",
   description:
-    "Commercial real estate in Lee County, FL — Fort Myers, Cape Coral, Bonita Springs, industrial, retail, office, and multifamily investment. Barrett Henry, REMAX Collective. (813) 733-7907.",
+    "Commercial real estate in Lee County, FL, Fort Myers, Cape Coral, Bonita Springs, industrial, retail, office, and multifamily investment. Barrett Henry, REMAX Collective. (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/lee" },
   openGraph: {
     title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral | HenCRE",
     description:
-      "Commercial real estate in Lee County, FL — Fort Myers, Cape Coral, Bonita Springs, and Southwest Florida International Airport corridor. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Lee County, FL, Fort Myers, Cape Coral, Bonita Springs, and the Southwest Florida International Airport corridor. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/lee",
     siteName: "HenCRE",
     type: "article",
@@ -33,22 +33,22 @@ const faqItems = [
   {
     question: "How has Hurricane Ian affected commercial real estate values in Lee County?",
     answer:
-      "Hurricane Ian made landfall in Lee County in September 2022 as one of the most destructive storms in Florida history. The immediate impact was significant commercial damage across Fort Myers Beach, Cape Coral, Sanibel/Captiva, and coastal areas of the county. By 2026, the commercial market has largely moved through the initial recovery phase. Insurance costs have risen sharply for coastal properties, which has affected cap rate expectations and underwriting assumptions. Fort Myers Beach has seen a mix of demolition, replacement, and mixed-use redevelopment. Inland commercial submarkets — particularly along US-41 and I-75 — were less affected and have continued growing.",
+      "Hurricane Ian made landfall in Lee County in September 2022 as one of the most destructive storms in Florida history. The immediate impact was significant commercial damage across Fort Myers Beach, Cape Coral, Sanibel/Captiva, and coastal areas of the county. By 2026, the commercial market has largely moved through the initial recovery phase. Insurance costs have risen sharply for coastal properties, which has affected cap rate expectations and underwriting assumptions. Fort Myers Beach has seen a mix of demolition, replacement, and mixed-use redevelopment. Inland commercial submarkets, particularly along US-41 and I-75, were less affected and have continued growing.",
   },
   {
     question: "What property types are most active in Lee County?",
     answer:
-      "Industrial and logistics properties near Southwest Florida International Airport (RSW) are among the most sought-after in the county. Retail — from grocery-anchored centers to strip retail serving rapidly growing Cape Coral — is consistently active. Multifamily development has been among the strongest in Southwest Florida, driven by population inflow. Office demand is modest but stable, concentrated in the Fort Myers central business district and suburban office corridors along US-41 and Daniels Parkway. Healthcare and medical office is a fast-growing category given the county&apos;s large retiree population.",
+      "Industrial and logistics properties near Southwest Florida International Airport (RSW) are among the most sought-after in the county. Retail, from grocery-anchored centers to strip retail serving rapidly growing Cape Coral, is consistently active. Multifamily development has been among the strongest in Southwest Florida, driven by population inflow. Office demand is modest but stable, concentrated in the Fort Myers central business district and suburban office corridors along US-41 and Daniels Parkway. Healthcare and medical office is a fast-growing category given the county&apos;s large retiree population.",
   },
   {
     question: "Is Cape Coral a good market for commercial investment?",
     answer:
-      "Cape Coral has been one of the fastest-growing cities in the United States by population over the past decade, and that growth is creating genuine commercial real estate demand — particularly for neighborhood retail, healthcare, and professional services that follow residential density. The challenge is that Cape Coral&apos;s commercial development has historically lagged its residential growth, which creates opportunity for early retail investors but also means tenant depth can be thinner than the population numbers alone would suggest. The I-75 and Cape Coral Parkway corridors are the most active commercial zones.",
+      "Cape Coral has been one of the fastest-growing cities in the United States by population over the past decade, and that growth is creating genuine commercial real estate demand, particularly for neighborhood retail, healthcare, and professional services that follow residential density. The challenge is that Cape Coral&apos;s commercial development has historically lagged its residential growth, which creates opportunity for early retail investors but also means tenant depth can be thinner than the population numbers alone would suggest. The I-75 and Cape Coral Parkway corridors are the most active commercial zones.",
   },
   {
     question: "How does Barrett Henry serve Lee County commercial clients?",
     answer:
-      "Barrett approaches Lee County as a significant Southwest Florida market within his statewide Florida commercial practice. As a Broker Associate at REMAX Collective with 23+ years of experience, he helps investors evaluate industrial, retail, office, and multifamily properties across Lee County — including Fort Myers, Cape Coral, Bonita Springs, and Estero. He also represents tenants in commercial lease searches and assists commercial property owners with dispositions and valuation. Contact Barrett at (813) 733-7907 or through hencre.com.",
+      "Barrett approaches Lee County as a significant Southwest Florida market within his statewide Florida commercial practice. As a Broker Associate at REMAX Collective with 23+ years of experience, he helps investors evaluate industrial, retail, office, and multifamily properties across Lee County, including Fort Myers, Cape Coral, Bonita Springs, and Estero. He also represents tenants in commercial lease searches and assists commercial property owners with dispositions and valuation. Contact Barrett at (813) 733-7907 or through hencre.com.",
   },
   {
     question: "What makes Southwest Florida International Airport important for Lee County commercial real estate?",
@@ -70,7 +70,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services — Lee County, FL",
+      name: "Commercial Real Estate Services, Lee County, FL",
       description:
         "Commercial real estate brokerage in Lee County, Florida. Industrial, retail, office, and multifamily investment in Fort Myers, Cape Coral, Bonita Springs, and Estero. Barrett Henry, REMAX Collective.",
       provider: {
@@ -123,7 +123,7 @@ export default function Page() {
       />
       <Hero
         title="Lee County Commercial Real Estate"
-        subtitle="Fort Myers, Cape Coral, Bonita Springs, and Southwest Florida — one of the state&apos;s most active commercial markets, driven by population growth, airport logistics, and sustained investment demand. Barrett Henry, REMAX Collective."
+        subtitle="Fort Myers, Cape Coral, Bonita Springs, and Southwest Florida, one of the state&apos;s most active commercial markets, driven by population growth, airport logistics, and sustained investment demand. Barrett Henry, REMAX Collective."
         ctaText="Discuss Your Lee County CRE Needs"
         ctaHref="#lead-form"
       />
@@ -132,7 +132,7 @@ export default function Page() {
         <section className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-10 not-prose">
           <h2 className="text-lg font-semibold text-blue-900 mb-2">Quick Answer: What is the Lee County commercial real estate market about?</h2>
           <p className="text-blue-800 text-sm leading-relaxed">
-            Lee County is one of Southwest Florida&apos;s largest and most active commercial markets — anchored by Fort Myers,
+            Lee County is one of Southwest Florida&apos;s largest and most active commercial markets, anchored by Fort Myers,
             Cape Coral (one of the fastest-growing US cities), Bonita Springs, and Estero. Industrial demand is concentrated
             near Southwest Florida International Airport. Retail is driven by rapid population growth. Multifamily has been
             among the strongest in Southwest Florida. Hurricane Ian (2022) accelerated redevelopment in coastal areas. This
@@ -144,7 +144,7 @@ export default function Page() {
           <h2>Lee County Commercial Real Estate Market Overview</h2>
           <p>
             Lee County is the commercial heart of Southwest Florida. Fort Myers serves as the county seat and primary business
-            center; Cape Coral — connected to Fort Myers by bridges across the Caloosahatchee River — has grown into one of
+            center. Cape Coral, connected to Fort Myers by bridges across the Caloosahatchee River, has grown into one of
             the most rapidly expanding cities in the United States, adding tens of thousands of new residents annually.
             To the south, Bonita Springs and Estero form a corridor that connects Lee County to <Link href="/markets/collier">Collier
             County</Link> and the Naples market. The county is served by Southwest Florida International Airport (RSW), a
@@ -165,10 +165,10 @@ export default function Page() {
             healthcare growth tied to the large retiree population, and a multifamily development cycle fueled by the continuing
             housing shortage across Southwest Florida. Compare this to the broader Southwest Florida commercial picture in
             neighboring <Link href="/markets/collier">Collier County</Link> and <Link href="/markets/charlotte">Charlotte County</Link>
-            — Lee County is the geographic center and largest market in this corridor.
+            Lee County is the geographic center and largest market in this corridor.
           </p>
           <p>
-            Hurricane Ian&apos;s 2022 landfall in Lee County was devastating for coastal commercial properties — particularly
+            Hurricane Ian&apos;s 2022 landfall in Lee County was devastating for coastal commercial properties, particularly
             Fort Myers Beach, Sanibel, and Cape Coral waterfront areas. Recovery and redevelopment have been ongoing, with
             the coastal hospitality and retail market still working through a multi-year rebuilding cycle. Inland commercial
             markets have continued growing through this period. Insurance costs across Lee County have risen substantially
@@ -181,7 +181,7 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Key Commercial Corridors</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Fort Myers — US-41 (Tamiami Trail) and Downtown</h3>
+              <h3 className="font-semibold text-gray-800">Fort Myers: US-41 (Tamiami Trail) and Downtown</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The county&apos;s primary commercial spine and business district. Downtown Fort Myers has an established
                 office, dining, and entertainment presence. The US-41 corridor extends commercial activity northward
@@ -189,7 +189,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-gray-800">RSW Airport Corridor — Daniels Parkway / Colonial Blvd</h3>
+              <h3 className="font-semibold text-gray-800">RSW Airport Corridor: Daniels Parkway / Colonial Blvd</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The highest-demand submarket for industrial and logistics properties in Lee County. Proximity to Southwest
                 Florida International Airport drives warehouse, distribution, and logistics demand. This corridor also
@@ -197,7 +197,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-gray-800">Cape Coral — Del Prado Blvd and Cape Coral Pkwy</h3>
+              <h3 className="font-semibold text-gray-800">Cape Coral: Del Prado Blvd and Cape Coral Pkwy</h3>
               <p className="text-gray-700 text-sm mt-1">
                 Cape Coral&apos;s commercial growth is accelerating to match its residential density. Del Prado Boulevard
                 and the Cape Coral Parkway area anchor retail and service commercial serving the city&apos;s growing
@@ -205,7 +205,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-gray-800">Bonita Springs / Estero — US-41 South Corridor</h3>
+              <h3 className="font-semibold text-gray-800">Bonita Springs / Estero: US-41 South Corridor</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The southern Lee County corridor connecting to Collier County has strong retail and mixed-use commercial
                 activity. Higher household incomes here support quality retail, restaurant, and professional service tenants.
@@ -262,14 +262,14 @@ export default function Page() {
         <section>
           <h2>Demand Drivers</h2>
 
-          <h3>Population Growth — Cape Coral and Lee County Suburbs</h3>
+          <h3>Population Growth: Cape Coral and Lee County Suburbs</h3>
           <p>
             Cape Coral consistently ranks among the fastest-growing cities in the United States by population, and Lee County
             as a whole has seen sustained in-migration from higher-cost Florida metros, the Northeast, and Midwest. This
             population growth is the primary driver of retail, healthcare, multifamily, and service commercial demand across
             the county. Every new household represents demand for groceries, healthcare, banking, dining, and the full range
             of commercial services. For context on the broader Southwest Florida growth story, see the{" "}
-            <Link href="/blog/why-tampa-bay-cre-is-booming">Tampa Bay CRE boom</Link> guide — similar dynamics are at work
+            <Link href="/blog/why-tampa-bay-cre-is-booming">Tampa Bay CRE boom</Link> guide. Similar dynamics are at work
             across the Southwest Florida corridor.
           </p>
 
@@ -306,7 +306,7 @@ export default function Page() {
             Lee County is a significant market within Barrett&apos;s statewide Florida commercial practice. As a Broker
             Associate at REMAX Collective with 23+ years of experience, Barrett helps investors evaluate industrial,
             retail, multifamily, and healthcare assets across Fort Myers, Cape Coral, Bonita Springs, and Estero. He
-            provides honest market assessment grounded in statewide pricing context — not just the most optimistic
+            provides honest market assessment grounded in statewide pricing context, not just the most optimistic
             underwriting narrative.
           </p>
           <ul>
@@ -355,11 +355,11 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Lee County?"
-        body="Fort Myers, Cape Coral, Bonita Springs — Barrett Henry brings 23+ years of Florida commercial real estate experience to Southwest Florida&apos;s most active market. Contact him at (813) 733-7907."
+        body="Fort Myers, Cape Coral, Bonita Springs. Barrett Henry brings 23+ years of Florida commercial real estate experience to Southwest Florida&apos;s most active market. Contact him at (813) 733-7907."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

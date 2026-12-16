@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Financial Reporting & Accounting — sub-page under Commercial PM.
+ * Financial Reporting & Accounting: sub-page under Commercial PM.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     question: "What is a rent roll and why does it matter?",
-    answer: "A rent roll is a snapshot of every lease in a property — tenant name, suite, square footage, rent amount, lease start and end dates, escalation schedule, and current payment status. Rent rolls are essential for property valuation, financing, and sales. Barrett maintains real-time rent rolls as part of lease administration for every managed property.",
+    answer: "A rent roll is a snapshot of every lease in a property: tenant name, suite, square footage, rent amount, lease start and end dates, escalation schedule, and current payment status. Rent rolls are essential for property valuation, financing, and sales. Barrett maintains real-time rent rolls as part of lease administration for every managed property.",
   },
   {
     question: "Can Barrett manage financial reporting for a multi-property portfolio?",
@@ -114,7 +114,7 @@ export default function FinancialReportingPage() {
             Financial reporting is the backbone of effective <Link href="/services/commercial-property-management" className="font-semibold text-black underline">commercial property management</Link>. Without clear, accurate, and timely financial data, owners cannot make informed decisions about operations, capital improvements, or investment strategy. According to IREM, financial transparency is the number one factor property owners cite when evaluating management performance.
           </p>
           <p>
-            Barrett delivers comprehensive financial reporting on a monthly, quarterly, and annual cadence. Every report is delivered within 10 business days of the reporting period close. Owners receive detailed variance explanations — not just numbers, but the story behind the numbers. If HVAC expenses are 15% over budget, the report explains why (emergency compressor replacement, for example) and what steps are being taken to prevent recurrence.
+            Barrett delivers comprehensive financial reporting on a monthly, quarterly, and annual cadence. Every report is delivered within 10 business days of the reporting period close. Owners receive detailed variance explanations, not just numbers, but the story behind the numbers. If HVAC expenses are 15% over budget, the report explains why (emergency compressor replacement, for example) and what steps are being taken to prevent recurrence.
           </p>
           <p>
             This level of reporting matters especially for owners who hold multiple properties or who plan to pursue <Link href="/services/dispositions" className="font-semibold text-black underline">dispositions</Link> or <Link href="/services/investment-sales" className="font-semibold text-black underline">investment sales</Link>. Clean financial records directly impact property valuation and buyer confidence during due diligence. Owners in <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>, and <Link href="/markets/pasco" className="font-semibold text-black underline">Pasco</Link> County will find that lenders and buyers increasingly expect institutional-quality reporting on any transaction over $1 million.
@@ -234,7 +234,7 @@ export default function FinancialReportingPage() {
             CAM reconciliation is one of the most complex and error-prone areas of commercial property accounting. Throughout the year, tenants pay estimated CAM charges based on the previous year&apos;s actual expenses plus anticipated increases. At year-end, Barrett compiles actual CAM expenses, calculates each tenant&apos;s pro rata share, and reconciles the difference.
           </p>
           <p>
-            If a tenant overpaid, they receive a credit. If they underpaid, they receive a bill. According to most NNN lease agreements, reconciliation statements must be delivered within 90 to 120 days after calendar year-end. Missing this deadline can forfeit the landlord&apos;s right to collect underpayments — a common and expensive mistake among self-managed properties.
+            If a tenant overpaid, they receive a credit. If they underpaid, they receive a bill. According to most NNN lease agreements, reconciliation statements must be delivered within 90 to 120 days after calendar year-end. Missing this deadline can forfeit the landlord&apos;s right to collect underpayments, a common and expensive mistake among self-managed properties.
           </p>
           <p>
             Barrett&apos;s <Link href="/services/commercial-property-management/lease-administration" className="font-semibold text-black underline">lease administration</Link> tracking ensures every CAM deadline is met and every reconciliation is accurate. For a deeper understanding of CAM charges, see the <Link href="/insights/cam-charges-explained" className="font-semibold text-black underline">CAM Charges Explained</Link> guide.
@@ -267,10 +267,10 @@ export default function FinancialReportingPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Institute of Real Estate Management (IREM) — <em>Financial Management for Property Managers</em></li>
-          <li>Building Owners and Managers Association (BOMA) — <em>CAM Reconciliation Best Practices</em></li>
-          <li>Florida Statute 475 — Trust Accounting Requirements for Licensed Brokers</li>
-          <li>FASB ASC 842 — Lease Accounting Standards</li>
+          <li>Institute of Real Estate Management (IREM): <em>Financial Management for Property Managers</em></li>
+          <li>Building Owners and Managers Association (BOMA): <em>CAM Reconciliation Best Practices</em></li>
+          <li>Florida Statute 475: Trust Accounting Requirements for Licensed Brokers</li>
+          <li>FASB ASC 842: Lease Accounting Standards</li>
         </ul>
       </section>
 
@@ -303,7 +303,7 @@ export default function FinancialReportingPage() {
       </section>
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

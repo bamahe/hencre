@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Maintenance & Operations — sub-page under Commercial PM.
+ * Maintenance & Operations: sub-page under Commercial PM.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -48,7 +48,7 @@ const FAQS = [
   },
   {
     question: "What is capital improvement planning and why does it matter?",
-    answer: "Capital improvement planning forecasts major expenditures — roof replacement, HVAC system upgrades, parking lot resurfacing, elevator modernization — over a 5 to 10 year horizon. This prevents surprise expenses, allows owners to budget reserves, and maintains property value. Barrett prepares capital plans as part of every management engagement.",
+    answer: "Capital improvement planning forecasts major expenditures, including roof replacement, HVAC system upgrades, parking lot resurfacing, and elevator modernization, over a 5 to 10 year horizon. This prevents surprise expenses, allows owners to budget reserves, and maintains property value. Barrett prepares capital plans as part of every management engagement.",
   },
 ];
 
@@ -111,13 +111,13 @@ export default function MaintenanceOperationsPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Why Is Preventive Maintenance Critical for Commercial Properties?</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Reactive maintenance — fixing things after they break — is the most expensive way to operate a commercial building. According to BOMA, preventive maintenance programs reduce emergency repair costs by 30% to 40% and extend the useful life of major building systems by 20% to 30%. For a 50,000 SF office building, that translates to tens of thousands of dollars saved annually.
+            Reactive maintenance, fixing things after they break, is the most expensive way to operate a commercial building. According to BOMA, preventive maintenance programs reduce emergency repair costs by 30% to 40% and extend the useful life of major building systems by 20% to 30%. For a 50,000 SF office building, that translates to tens of thousands of dollars saved annually.
           </p>
           <p>
             Barrett builds preventive maintenance into every <Link href="/services/commercial-property-management" className="font-semibold text-black underline">commercial property management</Link> engagement. Each property receives a customized maintenance calendar based on system age, manufacturer recommendations, Florida climate factors, and the specific needs of the building&apos;s tenants.
           </p>
           <p>
-            Beyond cost savings, preventive maintenance directly impacts <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant satisfaction and retention</Link>. Tenants expect working HVAC, clean common areas, and functioning elevators. When these systems fail repeatedly, tenants start looking for better-managed space — and that vacancy costs far more than any maintenance program. This applies to office, retail, and industrial properties across <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/manatee" className="font-semibold text-black underline">Manatee</Link>, and <Link href="/markets/sarasota" className="font-semibold text-black underline">Sarasota</Link> County alike.
+            Beyond cost savings, preventive maintenance directly impacts <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant satisfaction and retention</Link>. Tenants expect working HVAC, clean common areas, and functioning elevators. When these systems fail repeatedly, tenants start looking for better-managed space, and that vacancy costs far more than any maintenance program. This applies to office, retail, and industrial properties across <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/manatee" className="font-semibold text-black underline">Manatee</Link>, and <Link href="/markets/sarasota" className="font-semibold text-black underline">Sarasota</Link> County alike.
           </p>
         </div>
       </section>
@@ -213,7 +213,7 @@ export default function MaintenanceOperationsPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">What Florida-Specific Maintenance Challenges Should Owners Know?</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Florida&apos;s climate creates maintenance challenges that property managers in northern states never face. According to the Florida Building Code, commercial properties must meet specific wind load and impact resistance standards. Hurricane preparedness is not optional — it is a building code requirement.
+            Florida&apos;s climate creates maintenance challenges that property managers in northern states never face. According to the Florida Building Code, commercial properties must meet specific wind load and impact resistance standards. Hurricane preparedness is not optional: it is a building code requirement.
           </p>
           <p>
             Barrett&apos;s Florida-specific maintenance programs address: hurricane preparedness (shutter installation, drainage clearing, generator testing before each season), mold prevention through humidity monitoring and HVAC dehumidification, termite protection with annual WDO inspections, flat roof maintenance under heavy tropical rain loads, and salt air corrosion monitoring for coastal properties.
@@ -230,7 +230,7 @@ export default function MaintenanceOperationsPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">How Does Barrett Manage Vendors and Contractors?</h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
-              Vendor management is one of the highest-value functions of commercial property management. Barrett maintains a vetted network of licensed, insured contractors across every trade — HVAC, plumbing, electrical, roofing, janitorial, landscaping, and specialty services. Every vendor carries minimum insurance requirements and is evaluated annually on quality, response time, and pricing.
+              Vendor management is one of the highest-value functions of commercial property management. Barrett maintains a vetted network of licensed, insured contractors across every trade, including HVAC, plumbing, electrical, roofing, janitorial, landscaping, and specialty services. Every vendor carries minimum insurance requirements and is evaluated annually on quality, response time, and pricing.
             </p>
             <p>
               For projects exceeding $2,500, Barrett solicits a minimum of three competitive bids, reviews scope and pricing with the owner, and manages the project through completion with documented inspections. This process protects owners from overpaying and ensures work meets commercial building standards.
@@ -252,10 +252,10 @@ export default function MaintenanceOperationsPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Building Owners and Managers Association (BOMA) — <em>Preventive Maintenance Guidelines for Commercial Buildings</em></li>
-          <li>ASHRAE — <em>HVAC Maintenance and Operations Standards</em></li>
-          <li>Florida Building Code — Wind Load and Impact Resistance Requirements</li>
-          <li>Florida Division of Emergency Management — Hurricane Preparedness for Commercial Properties</li>
+          <li>Building Owners and Managers Association (BOMA): <em>Preventive Maintenance Guidelines for Commercial Buildings</em></li>
+          <li>ASHRAE: <em>HVAC Maintenance and Operations Standards</em></li>
+          <li>Florida Building Code: Wind Load and Impact Resistance Requirements</li>
+          <li>Florida Division of Emergency Management: Hurricane Preparedness for Commercial Properties</li>
         </ul>
       </section>
 
@@ -288,7 +288,7 @@ export default function MaintenanceOperationsPage() {
       </section>
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

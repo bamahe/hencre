@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Vacancy Marketing & Tenant Placement — sub-page under Commercial PM.
+ * Vacancy Marketing & Tenant Placement: sub-page under Commercial PM.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -40,11 +40,11 @@ const FAQS = [
   },
   {
     question: "What is an LOI and how does it work in commercial leasing?",
-    answer: "A Letter of Intent (LOI) is a non-binding document outlining the key business terms of a proposed lease — rent, term, tenant improvements, concessions, and special conditions. The LOI is negotiated before the formal lease is drafted, saving both parties legal costs on deal points that may not survive negotiation. Barrett drafts and negotiates LOIs as part of the vacancy marketing process.",
+    answer: "A Letter of Intent (LOI) is a non-binding document outlining the key business terms of a proposed lease: rent, term, tenant improvements, concessions, and special conditions. The LOI is negotiated before the formal lease is drafted, saving both parties legal costs on deal points that may not survive negotiation. Barrett drafts and negotiates LOIs as part of the vacancy marketing process.",
   },
   {
     question: "How does vacancy marketing tie into property management?",
-    answer: "When property management and leasing are handled by the same broker, vacancy response time drops dramatically. Barrett identifies upcoming vacancies through lease administration tracking and begins pre-marketing before the space is even vacant. This integrated approach — combining management data with REMAX Commercial's leasing network — minimizes vacancy loss.",
+    answer: "When property management and leasing are handled by the same broker, vacancy response time drops dramatically. Barrett identifies upcoming vacancies through lease administration tracking and begins pre-marketing before the space is even vacant. This integrated approach, combining management data with REMAX Commercial's leasing network, minimizes vacancy loss.",
   },
   {
     question: "Does Barrett charge a separate leasing commission for vacancies in managed properties?",
@@ -101,7 +101,7 @@ export default function VacancyMarketingPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Commercial vacancy marketing combines multi-platform listing exposure (LoopNet, CoStar, Crexi), direct broker outreach, tenant screening, LOI negotiation, and lease execution. Integrated with property management, vacancy marketing begins before a space is even vacant — reducing downtime and protecting owner revenue.
+            Commercial vacancy marketing combines multi-platform listing exposure (LoopNet, CoStar, Crexi), direct broker outreach, tenant screening, LOI negotiation, and lease execution. Integrated with property management, vacancy marketing begins before a space is even vacant, reducing downtime and protecting owner revenue.
           </p>
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function VacancyMarketingPage() {
             Commercial tenants do not find space the way residential renters do. Business owners and their tenant rep brokers search across multiple platforms, rely on broker-to-broker referrals, and evaluate properties based on financial analysis rather than photos. A vacancy listed on only one platform misses entire segments of the market.
           </p>
           <p>
-            Barrett markets every commercial vacancy across all major platforms simultaneously while activating the REMAX Commercial broker network — one of the largest commercial real estate networks in the world. This multi-channel approach reaches local, regional, and national tenants, dramatically increasing the pool of qualified prospects.
+            Barrett markets every commercial vacancy across all major platforms simultaneously while activating the REMAX Commercial broker network, one of the largest commercial real estate networks in the world. This multi-channel approach reaches local, regional, and national tenants, dramatically increasing the pool of qualified prospects.
           </p>
           <p>
             Because Barrett also handles <Link href="/services/commercial-property-management" className="font-semibold text-black underline">property management</Link>, vacancy marketing begins proactively. When <Link href="/services/commercial-property-management/lease-administration" className="font-semibold text-black underline">lease administration</Link> tracking identifies an upcoming lease expiration or non-renewal, pre-marketing starts months before the space becomes vacant. This overlap between management and <Link href="/services/landlord-leasing" className="font-semibold text-black underline">landlord leasing</Link> services is a key advantage of working with Barrett. Whether you have <Link href="/commercial/office-space" className="font-semibold text-black underline">office space</Link>, <Link href="/commercial/retail-space" className="font-semibold text-black underline">retail space</Link>, or <Link href="/commercial/industrial-warehouse" className="font-semibold text-black underline">industrial warehouse</Link> vacancies in <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link> or <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas County</Link>, the approach is the same.
@@ -213,7 +213,7 @@ export default function VacancyMarketingPage() {
             Screening a commercial tenant is fundamentally different from screening a residential renter. Barrett evaluates business financial statements (typically 2 to 3 years of tax returns and balance sheets), business credit reports, personal guarantor credit, trade and landlord references, business plan viability for startups, and use compatibility with existing tenants and local zoning requirements.
           </p>
           <p>
-            The goal is not just finding a tenant who can pay rent today — it is finding a tenant whose business will thrive in the space for the full lease term. A tenant who fails after 18 months costs the owner far more than a few extra weeks of vacancy spent finding the right fit.
+            The goal is not just finding a tenant who can pay rent today: it is finding a tenant whose business will thrive in the space for the full lease term. A tenant who fails after 18 months costs the owner far more than a few extra weeks of vacancy spent finding the right fit.
           </p>
           <p>
             Barrett prepares a detailed tenant qualification summary for owner review before any LOI is executed. This summary includes financial analysis, reference checks, use compatibility assessment, and Barrett&apos;s recommendation. Owners make the final decision with full transparency.
@@ -230,7 +230,7 @@ export default function VacancyMarketingPage() {
               Once a qualified tenant is identified and screened, Barrett drafts the Letter of Intent (LOI) outlining key business terms: rent, lease term, tenant improvement allowance, free rent or concessions, permitted use, and any special conditions. The LOI is negotiated until both parties agree on terms.
             </p>
             <p>
-              After LOI execution, Barrett coordinates with the owner&apos;s attorney for formal lease drafting, manages the review process, and ensures all lease terms match the agreed LOI. For properties under management, Barrett also coordinates tenant improvement construction, move-in logistics, and the transition into the <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant relations</Link> program — creating a seamless experience from first showing to occupancy.
+              After LOI execution, Barrett coordinates with the owner&apos;s attorney for formal lease drafting, manages the review process, and ensures all lease terms match the agreed LOI. For properties under management, Barrett also coordinates tenant improvement construction, move-in logistics, and the transition into the <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant relations</Link> program, creating a seamless experience from first showing to occupancy.
             </p>
           </div>
         </div>
@@ -246,10 +246,10 @@ export default function VacancyMarketingPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>CoStar Group — <em>U.S. Commercial Real Estate Market Analytics</em></li>
-          <li>REMAX Commercial — <em>Global Commercial Network Standards</em></li>
-          <li>Institute of Real Estate Management (IREM) — <em>Commercial Leasing Best Practices</em></li>
-          <li>Florida Statute 475 — Commercial Real Estate Brokerage Requirements</li>
+          <li>CoStar Group: <em>U.S. Commercial Real Estate Market Analytics</em></li>
+          <li>REMAX Commercial: <em>Global Commercial Network Standards</em></li>
+          <li>Institute of Real Estate Management (IREM): <em>Commercial Leasing Best Practices</em></li>
+          <li>Florida Statute 475: Commercial Real Estate Brokerage Requirements</li>
         </ul>
       </section>
 
@@ -282,7 +282,7 @@ export default function VacancyMarketingPage() {
       </section>
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

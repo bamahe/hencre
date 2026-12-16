@@ -7,7 +7,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * CRE Valuation — service detail page.
+ * CRE Valuation: service detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -35,11 +35,11 @@ const FAQS = [
   },
   {
     question: "Which valuation approach is most important for CRE?",
-    answer: "For income-producing properties, the income capitalization approach is most important — it values the property based on NOI and cap rate. The comparable sales approach validates the number. The cost approach is used primarily for special-purpose or newer properties.",
+    answer: "For income-producing properties, the income capitalization approach is most important: it values the property based on NOI and cap rate. The comparable sales approach validates the number. The cost approach is used primarily for special-purpose or newer properties.",
   },
   {
     question: "How often should I get my commercial property valued?",
-    answer: "At minimum, before any major financial decision — sale, refinance, partnership change, or estate planning. Barrett recommends annual valuations for active investors and whenever market conditions shift significantly.",
+    answer: "At minimum, before any major financial decision: sale, refinance, partnership change, or estate planning. Barrett recommends annual valuations for active investors and whenever market conditions shift significantly.",
   },
   {
     question: "Can a BOV be used for financing?",
@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     question: "How does Barrett calculate cap rates in his valuations?",
-    answer: "Barrett pulls recent comparable sales from CoStar and his own transaction database, extracts the implied cap rate from each comp, and weights those rates based on similarity to your property — location, lease term, tenant credit, and building condition. He then applies market-derived cap rates to your actual or market NOI to produce a defensible value range. For a deeper explanation, see the cap rate guide on this site.",
+    answer: "Barrett pulls recent comparable sales from CoStar and his own transaction database, extracts the implied cap rate from each comp, and weights those rates based on similarity to your property, including location, lease term, tenant credit, and building condition. He then applies market-derived cap rates to your actual or market NOI to produce a defensible value range. For a deeper explanation, see the cap rate guide on this site.",
   },
 ];
 
@@ -104,7 +104,7 @@ export default function CREValuationPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            A CRE valuation determines what a commercial property is worth using three approaches: income capitalization, comparable sales, and replacement cost. According to the Appraisal Institute, the income approach is most relevant for investment properties because it values the building based on its ability to generate income — directly tied to the <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">capitalization rate</Link> and net operating income.
+            A CRE valuation determines what a commercial property is worth using three approaches: income capitalization, comparable sales, and replacement cost. According to the Appraisal Institute, the income approach is most relevant for investment properties because it values the building based on its ability to generate income, directly tied to the <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">capitalization rate</Link> and net operating income.
           </p>
         </div>
       </section>
@@ -119,7 +119,7 @@ export default function CREValuationPage() {
             Barrett provides broker opinions of value (BOVs) that give you a defensible market value range. His analysis considers three approaches: comparable sales, income capitalization, and replacement cost. He weights each approach based on what matters most for your specific property type and situation. For <Link href="/commercial/nnn-net-lease" className="text-accent underline">NNN-leased investment properties</Link>, the income approach almost always drives value. For <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial and warehouse properties</Link>, recent comparable sales carry significant weight.
           </p>
           <p>
-            A BOV is not a formal appraisal — it is a broker-level assessment based on real market data and professional judgment. It is faster, more affordable, and often more practically useful than a full appraisal. Banks, attorneys, and estate planners regularly request BOVs for decision-making.
+            A BOV is not a formal appraisal: it is a broker-level assessment based on real market data and professional judgment. It is faster, more affordable, and often more practically useful than a full appraisal. Banks, attorneys, and estate planners regularly request BOVs for decision-making.
           </p>
           <p>
             Whether you own a single retail pad or a multi-property portfolio, Barrett delivers clear, well-supported valuations that help you make confident decisions.
@@ -267,7 +267,7 @@ export default function CREValuationPage() {
       {/* ---- FAQ section ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">CRE Valuation — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">CRE Valuation: Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -276,10 +276,10 @@ export default function CREValuationPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Appraisal Institute — <em>The Appraisal of Real Estate</em>, 15th Edition</li>
+          <li>Appraisal Institute: <em>The Appraisal of Real Estate</em>, 15th Edition</li>
           <li>Uniform Standards of Professional Appraisal Practice (USPAP)</li>
-          <li>National Association of REALTORS — CRE Valuation Guidelines</li>
-          <li>CoStar Group — Florida Commercial Property Data and Analytics</li>
+          <li>National Association of REALTORS: CRE Valuation Guidelines</li>
+          <li>CoStar Group: Florida Commercial Property Data and Analytics</li>
         </ul>
       </section>
 
@@ -302,7 +302,7 @@ export default function CREValuationPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

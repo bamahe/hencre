@@ -7,7 +7,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Landlord Leasing — service detail page.
+ * Landlord Leasing: service detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     question: "What types of commercial properties do you lease?",
-    answer: "Barrett leases all commercial property types — office, retail, industrial, warehouse, flex, medical office, and mixed-use — across all 67 Florida counties. He is anchored in Tampa Bay with offices in Tampa, Largo, and Brandon.",
+    answer: "Barrett leases all commercial property types: office, retail, industrial, warehouse, flex, medical office, and mixed-use, across all 67 Florida counties. He is anchored in Tampa Bay with offices in Tampa, Largo, and Brandon.",
   },
   {
     question: "What lease terms should landlords focus on protecting?",
@@ -71,7 +71,7 @@ const schema = {
         jobTitle: "Broker Associate",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
       },
-      description: "Commercial landlord leasing — property marketing, tenant screening, lease negotiation, and vacancy reduction across Florida.",
+      description: "Commercial landlord leasing: property marketing, tenant screening, lease negotiation, and vacancy reduction across Florida.",
       areaServed: { "@type": "State", name: "Florida" },
     },
     {
@@ -104,7 +104,7 @@ export default function LandlordLeasingPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Landlord leasing is the process of marketing vacant commercial space, qualifying tenants, and negotiating lease terms on behalf of the property owner. Vacant commercial space costs landlords real money every month in taxes, insurance, and debt service with zero income to offset it — making fast, professional leasing critical to protecting net operating income.
+            Landlord leasing is the process of marketing vacant commercial space, qualifying tenants, and negotiating lease terms on behalf of the property owner. Vacant commercial space costs landlords real money every month in taxes, insurance, and debt service with zero income to offset it, making fast, professional leasing critical to protecting net operating income.
           </p>
         </div>
       </section>
@@ -116,10 +116,10 @@ export default function LandlordLeasingPage() {
             With 23+ years of real estate experience, Barrett Henry knows exactly how much every vacant day costs a commercial landlord. As a Broker Associate at REMAX Collective, he leverages a strong commercial network to fill your vacancies faster. Every month your commercial space sits empty, you are paying carrying costs with zero income. Taxes, insurance, maintenance, and debt service do not pause because the space is vacant. You need a broker who treats your vacancy with the same urgency you feel.
           </p>
           <p>
-            Barrett creates a leasing strategy tailored to your property — competitive pricing based on real market data, professional marketing materials, and targeted outreach to active tenants and tenant reps in the market. He does not just post your listing and wait. He works the phones, taps his network, and drives qualified prospects to your door.
+            Barrett creates a leasing strategy tailored to your property, with competitive pricing based on real market data, professional marketing materials, and targeted outreach to active tenants and tenant reps in the market. He does not just post your listing and wait. He works the phones, taps his network, and drives qualified prospects to your door.
           </p>
           <p>
-            When prospects show interest, Barrett handles showings, qualifies tenants, negotiates LOIs, and works through lease execution. He structures terms that protect your interests — favorable escalations, appropriate TI exposure, personal guarantees when warranted, and clear default provisions.
+            When prospects show interest, Barrett handles showings, qualifies tenants, negotiates LOIs, and works through lease execution. He structures terms that protect your interests, with favorable escalations, appropriate TI exposure, personal guarantees when warranted, and clear default provisions.
           </p>
         </div>
       </section>
@@ -194,7 +194,7 @@ export default function LandlordLeasingPage() {
           className="w-full rounded-lg"
           unoptimized
         />
-        <p className="mt-2 text-xs text-center text-[#666666]">Barrett negotiates leases for all property types — <Link href="/commercial/retail-space" className="underline">retail</Link>, <Link href="/commercial/office-space" className="underline">office</Link>, and <Link href="/commercial/industrial-warehouse" className="underline">industrial</Link> — across Florida.</p>
+        <p className="mt-2 text-xs text-center text-[#666666]">Barrett negotiates leases for all property types: <Link href="/commercial/retail-space" className="underline">retail</Link>, <Link href="/commercial/office-space" className="underline">office</Link>, and <Link href="/commercial/industrial-warehouse" className="underline">industrial</Link> across Florida.</p>
       </section>
 
       <section className="bg-[#1a1a1a] px-4 py-16 text-center text-white sm:px-6 lg:px-8 mt-16">
@@ -220,7 +220,7 @@ export default function LandlordLeasingPage() {
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-bold sm:text-3xl">What Does Vacancy Really Cost?</h2>
-          <p className="mt-4 text-[#666666]">These are the typical carrying costs landlords face during vacancy periods — costs that continue regardless of whether a tenant is paying rent.</p>
+          <p className="mt-4 text-[#666666]">These are the typical carrying costs landlords face during vacancy periods, costs that continue regardless of whether a tenant is paying rent.</p>
           <div className="mt-8 overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
@@ -254,7 +254,7 @@ export default function LandlordLeasingPage() {
               </tbody>
             </table>
           </div>
-          <p className="mt-6 text-[#666666]">Understanding your true vacancy cost — and understanding <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">how CAM charges and lease structures work</Link> — helps Barrett price your space competitively while protecting your net income. For <Link href="/commercial/nnn-net-lease" className="text-accent underline">NNN-leased properties</Link>, the calculation is even more direct: every vacant month is pure carrying cost with no offset.</p>
+          <p className="mt-6 text-[#666666]">Understanding your true vacancy cost, and understanding <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">how CAM charges and lease structures work</Link> helps Barrett price your space competitively while protecting your net income. For <Link href="/commercial/nnn-net-lease" className="text-accent underline">NNN-leased properties</Link>, the calculation is even more direct: every vacant month is pure carrying cost with no offset.</p>
         </div>
       </section>
 
@@ -274,7 +274,7 @@ export default function LandlordLeasingPage() {
       {/* ---- FAQ section ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Landlord Leasing — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Landlord Leasing: Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -283,10 +283,10 @@ export default function LandlordLeasingPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>CBRE Research — U.S. Commercial Real Estate Vacancy and Leasing Trends</li>
-          <li>National Association of REALTORS — Commercial Real Estate Market Report</li>
-          <li>CoStar Group — Florida Market Analytics</li>
-          <li>REMAX Commercial — Leasing Services Standards</li>
+          <li>CBRE Research: U.S. Commercial Real Estate Vacancy and Leasing Trends</li>
+          <li>National Association of REALTORS: Commercial Real Estate Market Report</li>
+          <li>CoStar Group: Florida Market Analytics</li>
+          <li>REMAX Commercial: Leasing Services Standards</li>
         </ul>
       </section>
 
@@ -310,7 +310,7 @@ export default function LandlordLeasingPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

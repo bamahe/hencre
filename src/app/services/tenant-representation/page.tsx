@@ -7,7 +7,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Tenant Representation — service detail page.
+ * Tenant Representation: service detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     question: "What is the difference between tenant rep and a listing agent?",
-    answer: "A tenant rep works exclusively for you, the tenant. A listing agent works for the landlord. Using a tenant rep ensures someone is negotiating on your behalf, analyzing lease economics, and protecting your interests — not the landlord's.",
+    answer: "A tenant rep works exclusively for you, the tenant. A listing agent works for the landlord. Using a tenant rep ensures someone is negotiating on your behalf, analyzing lease economics, and protecting your interests, not the landlord's.",
   },
   {
     question: "Can a tenant rep help with lease renewals?",
@@ -62,7 +62,7 @@ const schema = {
       "@type": "Service",
       name: "Tenant Representation",
       provider: { "@id": "https://hencre.com/#agent" },
-      description: "Commercial tenant representation — market surveys, site selection, lease negotiation, and move-in coordination across Florida.",
+      description: "Commercial tenant representation: market surveys, site selection, lease negotiation, and move-in coordination across Florida.",
       areaServed: { "@type": "State", name: "Florida" },
     },
     {
@@ -95,7 +95,7 @@ export default function TenantRepPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Tenant representation is a commercial real estate service where a broker works exclusively for the tenant — finding space, analyzing lease economics, and negotiating terms. According to the Society of Industrial and Office Realtors (SIOR), tenants with professional representation save an average of 10-15% on total occupancy costs compared to those who negotiate directly with landlords.
+            Tenant representation is a commercial real estate service where a broker works exclusively for the tenant, finding space, analyzing lease economics, and negotiating terms. According to the Society of Industrial and Office Realtors (SIOR), tenants with professional representation save an average of 10-15% on total occupancy costs compared to those who negotiate directly with landlords.
           </p>
         </div>
       </section>
@@ -168,7 +168,7 @@ export default function TenantRepPage() {
           <ol className="mt-8 space-y-6">
             {[
               { step: "Discovery", desc: "We discuss your space requirements, budget, timeline, and must-haves." },
-              { step: "Market Survey", desc: "I compile available options — on-market and off-market — with detailed analysis." },
+              { step: "Market Survey", desc: "I compile available options, on-market and off-market, with detailed analysis." },
               { step: "Site Tours", desc: "We tour the top candidates. I point out things you would not notice on your own." },
               { step: "Financial Analysis", desc: "Side-by-side lease comparison with total occupancy cost projections." },
               { step: "LOI & Negotiation", desc: "I draft the LOI and negotiate rent, TI, concessions, and lease terms." },
@@ -196,7 +196,7 @@ export default function TenantRepPage() {
             />
             <p className="mt-2 text-sm text-[#666666] italic">Understanding{" "}
               <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">how commercial leases differ from residential</Link>{" "}
-              is essential — Barrett guides tenants through the economics before they sign.
+              is essential: Barrett guides tenants through the economics before they sign.
             </p>
           </div>
         </div>
@@ -213,7 +213,7 @@ export default function TenantRepPage() {
               to understand what's at stake in a lease negotiation.
             </p>
             <p>
-              When you call Barrett, you get Barrett — not a team of juniors. One broker, full attention, from first call to move-in day.
+              When you call Barrett, you get Barrett, not a team of juniors. One broker, full attention, from first call to move-in day.
             </p>
           </div>
 
@@ -225,7 +225,7 @@ export default function TenantRepPage() {
               height={600}
               className="rounded-lg w-full"
             />
-            <p className="mt-2 text-sm text-[#666666] italic">Site tours are more than a walkthrough — Barrett evaluates each space against your business requirements, lease economics, and long-term growth plans.</p>
+            <p className="mt-2 text-sm text-[#666666] italic">Site tours are more than a walkthrough: Barrett evaluates each space against your business requirements, lease economics, and long-term growth plans.</p>
           </div>
         </div>
       </section>
@@ -302,7 +302,7 @@ export default function TenantRepPage() {
       {/* ---- FAQ section ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Tenant Representation — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Tenant Representation: Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -311,10 +311,10 @@ export default function TenantRepPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Society of Industrial and Office Realtors (SIOR) — Tenant Representation Best Practices</li>
-          <li>Building Owners and Managers Association (BOMA) — Standard Methods of Measurement</li>
-          <li>National Association of REALTORS — Commercial Real Estate Outlook Report</li>
-          <li>REMAX Commercial — Commercial Services Standards</li>
+          <li>Society of Industrial and Office Realtors (SIOR): Tenant Representation Best Practices</li>
+          <li>Building Owners and Managers Association (BOMA): Standard Methods of Measurement</li>
+          <li>National Association of REALTORS: Commercial Real Estate Outlook Report</li>
+          <li>REMAX Commercial: Commercial Services Standards</li>
         </ul>
       </section>
 
@@ -337,7 +337,7 @@ export default function TenantRepPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

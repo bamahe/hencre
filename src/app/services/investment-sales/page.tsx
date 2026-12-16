@@ -7,7 +7,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Investment Sales — service detail page.
+ * Investment Sales: service detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -62,7 +62,7 @@ const schema = {
       "@type": "Service",
       name: "Investment Sales",
       provider: { "@id": "https://hencre.com/#agent" },
-      description: "Commercial investment property acquisition and disposition — deal sourcing, financial analysis, and negotiation.",
+      description: "Commercial investment property acquisition and disposition: deal sourcing, financial analysis, and negotiation.",
       areaServed: { "@type": "State", name: "Florida" },
     },
     {
@@ -104,7 +104,7 @@ export default function InvestmentSalesPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Smart Acquisitions. Strategic Exits.</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            As a Broker Associate at REMAX Collective with 23+ years of real estate experience, Barrett brings market reach and deep analytical expertise to every investment transaction. Commercial real estate investing is about numbers — but the right numbers require the right market intelligence. A 7%{" "}
+            As a Broker Associate at REMAX Collective with 23+ years of real estate experience, Barrett brings market reach and deep analytical expertise to every investment transaction. Commercial real estate investing is about numbers, but the right numbers require the right market intelligence. A 7%{" "}
             <Link href="/calculators/cap-rate" className="text-accent underline">cap rate</Link>{" "}
             in one submarket is a steal; in another, it is overpriced. Barrett brings the local context that spreadsheets cannot provide.
           </p>
@@ -133,7 +133,7 @@ export default function InvestmentSalesPage() {
             height={600}
             className="rounded-lg w-full"
           />
-          <p className="mt-2 text-sm text-[#666666] italic">Florida commercial real estate spans NNN retail, multifamily, office, and industrial — each with distinct return profiles and investment considerations.</p>
+          <p className="mt-2 text-sm text-[#666666] italic">Florida commercial real estate spans NNN retail, multifamily, office, and industrial, each with distinct return profiles and investment considerations.</p>
         </div>
       </section>
 
@@ -190,7 +190,7 @@ export default function InvestmentSalesPage() {
               height={600}
               className="rounded-lg w-full"
             />
-            <p className="mt-2 text-sm text-[#666666] italic">Detailed financial analysis — cap rate, cash-on-cash return, and IRR projections — drives every acquisition recommendation Barrett makes.</p>
+            <p className="mt-2 text-sm text-[#666666] italic">Detailed financial analysis, including cap rate, cash-on-cash return, and IRR projections, drives every acquisition recommendation Barrett makes.</p>
           </div>
         </div>
       </section>
@@ -198,7 +198,7 @@ export default function InvestmentSalesPage() {
       <section className="bg-[#1a1a1a] px-4 py-16 text-center text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl">
           <h2 className="text-2xl font-bold text-white sm:text-3xl">
-            Ready to Invest — or Exit?
+            Ready to Invest or Exit?
           </h2>
           <p className="mt-4 text-lg text-white/80">
             Tell me your investment goals and I will identify the right opportunities.
@@ -218,7 +218,7 @@ export default function InvestmentSalesPage() {
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-bold sm:text-3xl">How Do Key CRE Investment Metrics Compare?</h2>
-          <p className="mt-4 text-[#666666]">According to the Appraisal Institute, investors should evaluate multiple return metrics — not just cap rate. Use the{" "}
+          <p className="mt-4 text-[#666666]">According to the Appraisal Institute, investors should evaluate multiple return metrics, not just cap rate. Use the{" "}
             <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>{" "}
             and{" "}
             <Link href="/calculators/roi" className="text-accent underline">ROI calculator</Link>{" "}
@@ -274,7 +274,7 @@ export default function InvestmentSalesPage() {
       {/* ---- FAQ section ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Investment Sales — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Investment Sales: Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -283,10 +283,10 @@ export default function InvestmentSalesPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>National Association of REALTORS — Commercial Real Estate Transactions Report 2024</li>
+          <li>National Association of REALTORS: Commercial Real Estate Transactions Report 2024</li>
           <li>Appraisal Institute — <em>The Appraisal of Real Estate</em>, 15th Edition</li>
-          <li>IRS Publication 544 — Sales and Other Dispositions of Assets (1031 Exchange Rules)</li>
-          <li>CoStar Group — Florida Investment Sales Market Analytics</li>
+          <li>IRS Publication 544: Sales and Other Dispositions of Assets (1031 Exchange Rules)</li>
+          <li>CoStar Group: Florida Investment Sales Market Analytics</li>
         </ul>
       </section>
 
@@ -308,7 +308,7 @@ export default function InvestmentSalesPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

@@ -11,19 +11,19 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Manatee County Market Page
- * Bradenton — growing market between Tampa and Sarasota, Port
+ * Bradenton: growing market between Tampa and Sarasota, Port
  * Manatee industrial, I-75 retail nodes, downtown revitalization.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
   title: "Manatee County Commercial Real Estate | Barrett Henry, REMAX Collective",
   description:
-    "Manatee County CRE market — Bradenton commercial corridors, Port Manatee industrial, I-75 retail, downtown revitalization. Call Barrett Henry at (813) 733-7907.",
+    "Manatee County CRE market: Bradenton commercial corridors, Port Manatee industrial, I-75 retail, downtown revitalization. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/manatee" },
   openGraph: {
     title: "Manatee County Commercial Real Estate | Barrett Henry, REMAX Collective",
     description:
-      "Explore Bradenton and Manatee County commercial real estate — a growing market between Tampa and Sarasota.",
+      "Explore Bradenton and Manatee County commercial real estate, a growing market between Tampa and Sarasota.",
     url: "https://hencre.com/markets/manatee",
   },
 };
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What makes Manatee County an attractive CRE market?",
     answer:
-      "Manatee County benefits from its position between Tampa and Sarasota — two strong CRE metros — while offering lower land and lease costs than either. The county has experienced significant population growth, driving demand for retail, medical office, and industrial space. Port Manatee provides a unique industrial anchor, and the I-75 corridor creates high-visibility commercial nodes at every interchange.",
+      "Manatee County benefits from its position between Tampa and Sarasota, two strong CRE metros, while offering lower land and lease costs than either. The county has experienced significant population growth, driving demand for retail, medical office, and industrial space. Port Manatee provides a unique industrial anchor, and the I-75 corridor creates high-visibility commercial nodes at every interchange.",
   },
   {
     question: "What is happening with Port Manatee and industrial real estate?",
@@ -53,7 +53,7 @@ const faqs = [
   {
     question: "Is Manatee County good for commercial real estate investment?",
     answer:
-      "Manatee County offers solid investment fundamentals — population growth, diversified demand drivers, a deep-water port for industrial users, and pricing below the Tampa and Sarasota cores. The Lakewood Ranch corridor has demonstrated that high-income residential growth creates durable retail and medical office demand. Investors who entered this market early have seen both income and appreciation.",
+      "Manatee County offers solid investment fundamentals: population growth, diversified demand drivers, a deep-water port for industrial users, and pricing below the Tampa and Sarasota cores. The Lakewood Ranch corridor has demonstrated that high-income residential growth creates durable retail and medical office demand. Investors who entered this market early have seen both income and appreciation.",
   },
 ];
 
@@ -127,7 +127,7 @@ export default function ManateeMarketPage() {
               Manatee County has emerged from Tampa&apos;s shadow as a commercial real estate
               market in its own right. The county seat of Bradenton anchors a growing metro
               that stretches from the beaches of Anna Maria Island east through Palmetto,
-              Ellenton, and into the master-planned community of Lakewood Ranch — one of
+              Ellenton, and into the master-planned community of Lakewood Ranch, one of
               the top-selling master-planned communities in the country. That residential
               growth engine has pulled commercial development along with it, creating new
               retail nodes, medical campuses, and <a href="/commercial/industrial-warehouse" className="text-accent underline">industrial facilities</a> throughout the county.
@@ -167,21 +167,21 @@ export default function ManateeMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Key CRE Corridors and Districts</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">I-75 Interchange Nodes</strong> — Each I-75
-              interchange through Manatee County — at SR 64, US-301, SR 70, and University
-              Parkway — creates a commercial hub. These nodes attract grocery-anchored
+              <strong className="text-black">I-75 Interchange Nodes:</strong> Each I-75
+              interchange through Manatee County, at SR 64, US-301, SR 70, and University
+              Parkway, creates a commercial hub. These nodes attract grocery-anchored
               <a href="/commercial/retail-space" className="text-accent underline"> retail</a>, quick-service restaurants, gas stations, hotels, and pad-site users
               that benefit from high traffic counts and interstate visibility.
             </p>
             <p>
-              <strong className="text-black">Port Manatee / US-41 South</strong> — The
+              <strong className="text-black">Port Manatee / US-41 South:</strong> The
               industrial zone surrounding Port Manatee extends along US-41 and into the
               Palmetto area. Warehouses, distribution centers, and manufacturing facilities
               serve both port-related and domestic logistics operations. <a href="/services/investment-sales" className="text-accent underline">Investment sales</a> of
               industrial assets near the port have attracted regional and national buyers.
             </p>
             <p>
-              <strong className="text-black">Lakewood Ranch</strong> — This large-scale
+              <strong className="text-black">Lakewood Ranch:</strong> This large-scale
               master-planned community on the Manatee-Sarasota county line has created
               its own commercial ecosystem. Office space, medical campuses, retail centers,
               and hospitality properties serve a growing population of residents and
@@ -189,7 +189,7 @@ export default function ManateeMarketPage() {
               as national retailers and healthcare operators seek space.
             </p>
             <p>
-              <strong className="text-black">Downtown Bradenton</strong> — A walkable
+              <strong className="text-black">Downtown Bradenton:</strong> A walkable
               downtown experiencing renewed investment. Small office, retail, and restaurant
               spaces in historic buildings attract local entrepreneurs and professional
               service firms. <a href="/services/landlord-leasing" className="text-accent underline">Landlord leasing</a> activity here has picked up as owners
@@ -215,30 +215,30 @@ export default function ManateeMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Active Property Types</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">Retail</strong> — Population-driven <a href="/commercial/retail-space" className="text-accent underline">retail
+              <strong className="text-black">Retail:</strong> Population-driven <a href="/commercial/retail-space" className="text-accent underline">retail
               demand</a> remains strong, particularly near I-75 interchanges and in the
               Lakewood Ranch corridor. National retailers continue to enter the market.
             </p>
             <p>
-              <strong className="text-black">Industrial</strong> — Port Manatee and
+              <strong className="text-black">Industrial:</strong> Port Manatee and
               surrounding industrial parks support distribution, manufacturing, and
               cold storage. Trades-oriented flex space is also in demand along US-301
               and in Palmetto. Understanding <a href="/insights/nnn-lease-explained" className="text-accent underline">NNN lease structures</a> is important for
               investors evaluating industrial assets here.
             </p>
             <p>
-              <strong className="text-black">Medical Office</strong> — Healthcare
+              <strong className="text-black">Medical Office:</strong> Healthcare
               expansion follows residential growth. New outpatient campuses and
               specialty clinics are opening in Lakewood Ranch and along SR 64.
             </p>
             <p>
-              <strong className="text-black">Office</strong> — Lakewood Ranch leads
+              <strong className="text-black">Office:</strong> Lakewood Ranch leads
               office demand with professional and corporate tenants. Downtown Bradenton
               offers more affordable boutique office options. Use our <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> to
               evaluate office investment opportunities here.
             </p>
             <p>
-              <strong className="text-black">Land</strong> — <a href="/commercial/land-development" className="text-accent underline">Commercial land</a> in
+              <strong className="text-black">Land:</strong> <a href="/commercial/land-development" className="text-accent underline">Commercial land</a> in
               growth corridors along I-75, SR 64, and SR 70 is actively sought by
               developers building retail centers, medical campuses, and mixed-use projects.
             </p>
@@ -292,7 +292,7 @@ export default function ManateeMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Manatee County CRE — Frequently Asked Questions
+            Manatee County CRE: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>

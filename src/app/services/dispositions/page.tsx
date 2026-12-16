@@ -7,7 +7,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Dispositions — service detail page.
+ * Dispositions: service detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -35,11 +35,11 @@ const FAQS = [
   },
   {
     question: "Should I sell or hold my commercial property?",
-    answer: "That depends on your financial goals, market timing, and property performance. Barrett analyzes your current NOI, cap rate, market trends, and capital expenditure needs to give you an honest recommendation — sometimes the best advice is to hold.",
+    answer: "That depends on your financial goals, market timing, and property performance. Barrett analyzes your current NOI, cap rate, market trends, and capital expenditure needs to give you an honest recommendation. Sometimes the best advice is to hold.",
   },
   {
     question: "Can you help with a 1031 exchange sale?",
-    answer: "Yes. Barrett coordinates with your qualified intermediary to ensure the sale and identification of replacement properties meet IRS deadlines. He handles both sides — selling your current asset and sourcing replacement properties.",
+    answer: "Yes. Barrett coordinates with your qualified intermediary to ensure the sale and identification of replacement properties meet IRS deadlines. He handles both sides: selling your current asset and sourcing replacement properties.",
   },
   {
     question: "What marketing do you use to sell commercial property?",
@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     question: "How do I know if my commercial property is priced correctly?",
-    answer: "Correct pricing is the foundation of a successful disposition. Barrett performs a comprehensive broker opinion of value using comparable sales, income capitalization, and replacement cost approaches. He then recommends a pricing strategy that generates competitive buyer interest without leaving money on the table — and provides regular market feedback during the marketing period.",
+    answer: "Correct pricing is the foundation of a successful disposition. Barrett performs a comprehensive broker opinion of value using comparable sales, income capitalization, and replacement cost approaches. He then recommends a pricing strategy that generates competitive buyer interest without leaving money on the table, and provides regular market feedback during the marketing period.",
   },
 ];
 
@@ -71,7 +71,7 @@ const schema = {
         jobTitle: "Broker Associate",
         worksFor: { "@type": "Organization", name: "REMAX Collective" },
       },
-      description: "Commercial property dispositions — strategic pricing, marketing, buyer qualification, and deal structuring across Florida.",
+      description: "Commercial property dispositions: strategic pricing, marketing, buyer qualification, and deal structuring across Florida.",
       areaServed: { "@type": "State", name: "Florida" },
     },
     {
@@ -104,7 +104,7 @@ export default function DispositionsPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            A disposition is the strategic sale of a commercial property to maximize proceeds. Sellers who work with experienced brokers consistently achieve stronger pricing through competitive marketing, institutional-quality materials, and targeted buyer outreach — because the commercial buyer pool is smaller and more sophisticated than residential, and reaching the right buyers directly matters.
+            A disposition is the strategic sale of a commercial property to maximize proceeds. Sellers who work with experienced brokers consistently achieve stronger pricing through competitive marketing, institutional-quality materials, and targeted buyer outreach, because the commercial buyer pool is smaller and more sophisticated than residential, and reaching the right buyers directly matters.
           </p>
         </div>
       </section>
@@ -113,13 +113,13 @@ export default function DispositionsPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Exit at the Right Time, at the Right Price</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            With 23+ years of real estate experience, Barrett Henry brings institutional-quality discipline to every commercial sale. As a Broker Associate at REMAX Collective, he taps the largest real estate referral network on the planet to reach qualified buyers for your asset. Selling a commercial property is not like listing a house. The buyer pool is smaller, more sophisticated, and more analytical. You need a broker who speaks their language — who can present your property with institutional-quality materials, price it based on real income data, and negotiate with buyers who know exactly what they are doing.
+            With 23+ years of real estate experience, Barrett Henry brings institutional-quality discipline to every commercial sale. As a Broker Associate at REMAX Collective, he taps the largest real estate referral network on the planet to reach qualified buyers for your asset. Selling a commercial property is not like listing a house. The buyer pool is smaller, more sophisticated, and more analytical. You need a broker who speaks their language, who can present your property with institutional-quality materials, price it based on real income data, and negotiate with buyers who know exactly what they are doing.
           </p>
           <p>
             Barrett starts with a comprehensive <Link href="/services/cre-valuation" className="text-accent underline">broker opinion of value (BOV)</Link> based on comparable sales, income analysis, and market trends. From there, he develops a pricing strategy designed to generate competitive interest without leaving money on the table.
           </p>
           <p>
-            His marketing approach is targeted, not generic. Barrett identifies the most likely buyer profiles for your asset — 1031 exchangers, private equity, local operators, or owner-users — and reaches them through direct outreach, broker networks, and curated marketing campaigns. The goal is competitive tension that drives best-and-final offers.
+            His marketing approach is targeted, not generic. Barrett identifies the most likely buyer profiles for your asset, including 1031 exchangers, private equity, local operators, and owner-users, and reaches them through direct outreach, broker networks, and curated marketing campaigns. The goal is competitive tension that drives best-and-final offers.
           </p>
           <p>
             Through due diligence, negotiation, and closing, Barrett manages every detail. You focus on your next move while he maximizes your proceeds on this one.
@@ -137,7 +137,7 @@ export default function DispositionsPage() {
           className="w-full rounded-lg"
           unoptimized
         />
-        <p className="mt-2 text-xs text-center text-[#666666]">Barrett represents sellers across all Florida markets — from <Link href="/markets/hillsborough" className="underline">Hillsborough</Link> to <Link href="/markets/sarasota" className="underline">Sarasota</Link> to <Link href="/markets/brevard" className="underline">Brevard County</Link>.</p>
+        <p className="mt-2 text-xs text-center text-[#666666]">Barrett represents sellers across all Florida markets, from <Link href="/markets/hillsborough" className="underline">Hillsborough</Link> to <Link href="/markets/sarasota" className="underline">Sarasota</Link> to <Link href="/markets/brevard" className="underline">Brevard County</Link>.</p>
       </section>
 
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 mt-8">
@@ -271,13 +271,13 @@ export default function DispositionsPage() {
           className="w-full rounded-lg"
           unoptimized
         />
-        <p className="mt-2 text-xs text-center text-[#666666]">Barrett advises on disposition of all property types — <Link href="/commercial/retail-space" className="underline">retail</Link>, <Link href="/commercial/office-space" className="underline">office</Link>, <Link href="/commercial/industrial-warehouse" className="underline">industrial</Link>, and <Link href="/commercial/multifamily" className="underline">multifamily</Link> — statewide.</p>
+        <p className="mt-2 text-xs text-center text-[#666666]">Barrett advises on disposition of all property types: <Link href="/commercial/retail-space" className="underline">retail</Link>, <Link href="/commercial/office-space" className="underline">office</Link>, <Link href="/commercial/industrial-warehouse" className="underline">industrial</Link>, and <Link href="/commercial/multifamily" className="underline">multifamily</Link> statewide.</p>
       </section>
 
       {/* ---- FAQ section ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Dispositions — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Dispositions: Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -286,10 +286,10 @@ export default function DispositionsPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>CBRE Research — Seller Representation and Pricing Impact Studies</li>
-          <li>IRS Publication 544 — Sales and Other Dispositions of Assets</li>
-          <li>National Association of REALTORS — Commercial Real Estate Market Report</li>
-          <li>REMAX Commercial — Disposition Services Standards</li>
+          <li>CBRE Research: Seller Representation and Pricing Impact Studies</li>
+          <li>IRS Publication 544: Sales and Other Dispositions of Assets</li>
+          <li>National Association of REALTORS: Commercial Real Estate Market Report</li>
+          <li>REMAX Commercial: Disposition Services Standards</li>
         </ul>
       </section>
 
@@ -312,7 +312,7 @@ export default function DispositionsPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );
