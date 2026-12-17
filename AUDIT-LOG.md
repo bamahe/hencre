@@ -4,6 +4,64 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 
 ---
 
+## Batch 101 -- 2026-12-17
+
+**Commit:** `f3ae116` | **Build:** clean | **Pages improved:** 10
+
+### 1. `/blog/sarasota-county-commercial-real-estate-2026`
+- Fixed metadata title to 58 chars: "Sarasota County Commercial Real Estate 2026 | Market Guide"
+- Fixed jobTitle to full credentials
+- Added dateModified: 2026-12-17
+- Fixed 5 relatedLinks hrefs (added /blog/ prefix)
+- Removed 4 em dashes from article body
+- Added 4 inline links to article body
+- Fixed Hero title and Breadcrumbs label
+- Added "Last updated: December 2026"
+- Fixed author bio subtitle
+
+### 2. `/blog/5-mistakes-first-time-commercial-tenants-make`
+- Removed 11 em dashes (metadata descriptions, FAQ answer, article body, FAQ heading)
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 3. `/blog/how-commercial-leases-differ-from-residential`
+- Removed 9 em dashes across FAQ answers and article body
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 4. `/blog/historic-gas-plant-district-st-pete-cre-2026`
+- Replaced 6 en dashes in date ranges (2028-2029, 2027-2028, 2029-2032) with hyphens
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 5. `/blog/clearwater-office-space-professional-services-firms`
+- Removed 3 em dashes in "CRE guidance--call Barrett Henry today" phrase
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 6. `/blog/crystal-river-citrus-county-commercial-real-estate`
+- Removed 4 em dashes from article body
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 7. `/blog/dunedin-commercial-real-estate-landlord-investment-guide`
+- Removed 1 en dash (1,500-6,000 sq ft range)
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+### 8. `/blog/international-plaza-tampa-simon-westshore-retail-cre-2026`
+- Updated dateModified to 2026-12-17 (14 internal links confirmed)
+- Updated "Last updated" to December 2026
+
+### 9. `/blog/clearwater-landings-sports-complex-cre-pinellas-2026`
+- Updated dateModified to 2026-12-17
+
+### 10. `/blog/how-to-calculate-commercial-property-roi`
+- Updated dateModified to 2026-12-17
+- Updated "Last updated" to December 2026
+
+---
+
 ## Batch 100 -- 2026-12-16
 
 **Commit:** `8e4bb78` | **Build:** clean | **Pages improved:** 10
