@@ -41,7 +41,7 @@ const faqItems = [
   {
     question: "What is the Historic Gas Plant District redevelopment?",
     answer:
-      "The Historic Gas Plant District redevelopment is an 86-acre, mixed-use megaproject on the former Tropicana Field site in downtown St. Petersburg. The Rays and Houston-based developer Hines serve as 50/50 general partners and plan to invest more than $6.5 billion over 20 years to create nearly 8 million square feet of residential, office, retail, hotel, entertainment, and civic space, along with a new ballpark for the Tampa Bay Rays targeting a 2028–2029 opening.",
+      "The Historic Gas Plant District redevelopment is an 86-acre, mixed-use megaproject on the former Tropicana Field site in downtown St. Petersburg. The Rays and Houston-based developer Hines serve as 50/50 general partners and plan to invest more than $6.5 billion over 20 years to create nearly 8 million square feet of residential, office, retail, hotel, entertainment, and civic space, along with a new ballpark for the Tampa Bay Rays targeting a 2028-2029 opening.",
   },
   {
     question: "What commercial space will be built in the Gas Plant District?",
@@ -88,7 +88,7 @@ const schema = {
       description:
         "The Rays and Hines are transforming 86 acres at Tropicana Field into 8 million sq ft of office, retail, hotel, and apartments. What St. Petersburg CRE investors and tenants need to know.",
       datePublished: "2026-08-17",
-      dateModified: "2026-11-28",
+      dateModified: "2026-12-17",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -186,7 +186,7 @@ export default function HistoricGasPlantDistrictCREPage() {
           The Historic Gas Plant District is an 86-acre site in downtown St. Petersburg, the former home of Tropicana Field, that the Tampa Bay Rays and global development firm Hines are transforming into a mixed-use urban district. The two organizations serve as 50/50 general partners across each asset class venture within the masterplan, with more than $1.8 billion in committed equity between them (including more than $180 million directly from Hines and the Rays themselves) and a total project cost expected to exceed $6.5 billion over a 20-year buildout.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The master plan, designed by Gensler, envisions nearly 8 million square feet of development, including a new Rays ballpark targeting a 2028–2029 opening, 5,400 residential units, 1.4 million square feet of Class A office and medical space, 750,000 square feet of retail, 750 hotel rooms, a 4,000-to-6,000-seat live entertainment venue, the new Woodson African American Museum of Florida, and 14 acres of public green space woven through the site. The economic impact projection from AECOM runs to $34 billion over 30 years with nearly 11,900 jobs created across construction, operations, and induced activity.
+          The master plan, designed by Gensler, envisions nearly 8 million square feet of development, including a new Rays ballpark targeting a 2028-2029 opening, 5,400 residential units, 1.4 million square feet of Class A office and medical space, 750,000 square feet of retail, 750 hotel rooms, a 4,000-to-6,000-seat live entertainment venue, the new Woodson African American Museum of Florida, and 14 acres of public green space woven through the site. The economic impact projection from AECOM runs to $34 billion over 30 years with nearly 11,900 jobs created across construction, operations, and induced activity.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The comparison most analysts reach for is Water Street Tampa, the Strategic Property Partners development adjacent to Amalie Arena that has systematically transformed downtown Tampa&apos;s CRE market since 2019. The Gas Plant District mirrors that model: an institutional developer with a long-term hold thesis, a sports anchor, a phased delivery schedule, and an explicit goal of activating an underutilized urban land block. The key difference in scale: the Gas Plant District&apos;s 86 acres are larger than Water Street, and the office component, 1.4 million square feet, would represent a meaningful share of St. Petersburg&apos;s entire existing office inventory. For a broader look at how St. Pete&apos;s existing commercial market is positioned entering this cycle, see the <Link href="/blog/st-petersburg-commercial-real-estate-2026" className="text-accent underline">St. Petersburg commercial real estate guide for 2026</Link>.
@@ -218,11 +218,11 @@ export default function HistoricGasPlantDistrictCREPage() {
         <p className="mt-4 text-[#666666] leading-relaxed">
           Projects of this scale, institutional capital, sports anchor, 20-year buildout, create a defined investment thesis for surrounding properties that plays out in three phases:
         </p>
-        <p className="mt-4 font-semibold text-black">Phase 1: Announcement and early construction (now through 2027–2028).</p>
+        <p className="mt-4 font-semibold text-black">Phase 1: Announcement and early construction (now through 2027-2028).</p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           This is typically the best window for investors who want to acquire properties within a half-mile to one-mile radius before the project&apos;s impact is fully priced into the market. Land pricing and asking rents for adjacent commercial space already reflect some premium, but the full lift does not arrive until the ballpark opens and foot traffic materializes. Investors who move during construction, accepting the uncertainty that the traffic has not yet been proven, have historically captured the most appreciation in comparable projects.
         </p>
-        <p className="mt-4 font-semibold text-black">Phase 2: Ballpark opens and anchor retail activates (2029–2032).</p>
+        <p className="mt-4 font-semibold text-black">Phase 2: Ballpark opens and anchor retail activates (2029-2032).</p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Once the venue opens, demand for ground-floor retail, food-and-beverage, and entertainment space in the surrounding blocks will be immediately legible. Landlords within walking distance of the stadium will see stronger leasing velocity and shorter vacancy periods. This is the window where existing retail owners in the immediate vicinity, including properties on 1st Avenue South and the blocks south of Central Avenue, will see the most direct rent appreciation.
         </p>
@@ -283,7 +283,7 @@ export default function HistoricGasPlantDistrictCREPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line: Why the Gas Plant District Is the Most Important CRE Story in Tampa Bay</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The Historic Gas Plant District is not a hypothetical, it is a funded, permitted, builder-selected project with a credible 2028–2029 delivery timeline for its anchor phase. Hines is one of the most experienced mixed-use developers in the world. The Rays have a committed equity stake. AECOM Hunt was selected less than a week ago. The project is happening.
+          The Historic Gas Plant District is not a hypothetical, it is a funded, permitted, builder-selected project with a credible 2028-2029 delivery timeline for its anchor phase. Hines is one of the most experienced mixed-use developers in the world. The Rays have a committed equity stake. AECOM Hunt was selected less than a week ago. The project is happening.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           For CRE investors, the question is not whether the Gas Plant District will transform downtown St. Petersburg&apos;s commercial market, it will, but how to position in advance of that transformation in a way that generates returns during the transition, not just at the end of a 20-year development cycle. The most compelling opportunities are in adjacent properties available today at prices that do not yet reflect the full stadium and district premium.
@@ -295,7 +295,7 @@ export default function HistoricGasPlantDistrictCREPage() {
           With 23+ years of real estate experience across Tampa Bay&apos;s commercial market, I work with investors evaluating acquisitions and businesses finding commercial space across Hillsborough, Pinellas, and Pasco Counties. If you are thinking about a real estate decision in the Gas Plant District&apos;s orbit, let&apos;s talk while the best positions are still available.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

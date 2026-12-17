@@ -88,7 +88,7 @@ const schema = {
       description:
         "Simon Property Group is investing more than $250 million to redevelop International Plaza in Tampa's Westshore district. What the investment signals for retail tenants and investors across the Westshore corridor in 2026.",
       datePublished: "2026-10-22",
-      dateModified: "2026-11-06",
+      dateModified: "2026-12-17",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -250,7 +250,7 @@ export default function InternationalPlazaTampaWestshoreRetailCRE2026() {
           With 23+ years of experience in Tampa Bay commercial real estate at REMAX Collective, I help retail tenants evaluate and negotiate space across the metro&apos;s major corridors and help investors evaluate retail acquisitions from single-tenant net-lease to multi-tenant strip centers and anchored centers. Whether you are seeking space in Westshore or evaluating the investment case for Tampa Bay retail assets in any corridor, I bring the market knowledge and transactional experience to get you to the right decision.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

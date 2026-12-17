@@ -54,12 +54,12 @@ const faqData = [
   {
     question: "What does 'as-is' mean in a commercial lease?",
     answer:
-      "As-is means you are accepting the space in its current condition, with no obligation from the landlord to make improvements before your occupancy. Always inspect an as-is space thoroughly and budget for any work needed to make it functional for your use. The as-is starting point is still negotiable — you can often ask for credits or have specific conditions addressed even if the space is offered as-is.",
+      "As-is means you are accepting the space in its current condition, with no obligation from the landlord to make improvements before your occupancy. Always inspect an as-is space thoroughly and budget for any work needed to make it functional for your use. The as-is starting point is still negotiable; you can often ask for credits or have specific conditions addressed even if the space is offered as-is.",
   },
   {
     question: "What is an exclusivity clause in a commercial lease?",
     answer:
-      "An exclusivity clause prohibits the landlord from leasing space in the same property to a direct competitor. Retailers, restaurants, and service businesses should always negotiate for exclusivity. Define the exclusivity category clearly to prevent loopholes — a fitness studio's exclusivity clause should name specific types of competing fitness businesses, not just use a broad term that landlords can work around.",
+      "An exclusivity clause prohibits the landlord from leasing space in the same property to a direct competitor. Retailers, restaurants, and service businesses should always negotiate for exclusivity. Define the exclusivity category clearly to prevent loopholes; a fitness studio's exclusivity clause should name specific types of competing fitness businesses, not just use a broad term that landlords can work around.",
   },
   {
     question: "How are rent escalations typically structured in commercial leases?",
@@ -85,7 +85,7 @@ const schema = {
       description:
         "Key differences between commercial and residential leases: lease terms, negotiation, expenses, and tenant protections.",
       datePublished: "2026-05-18",
-      dateModified: "2026-11-10",
+      dateModified: "2026-12-17",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -226,7 +226,7 @@ export default function CommercialVsResidentialLeasePage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are Tenant Improvement Allowances?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          In residential, you move into a finished unit. In commercial real estate, the space often needs to be built out to suit your business. A tenant improvement (TI) allowance is money the landlord provides toward that buildout. TI allowances are expressed as dollars per square foot — for example, $25 per square foot on a 2,000-square-foot space means $50,000 toward your buildout. The amount is negotiable and depends on lease length, credit strength, and market conditions.
+          In residential, you move into a finished unit. In commercial real estate, the space often needs to be built out to suit your business. A tenant improvement (TI) allowance is money the landlord provides toward that buildout. TI allowances are expressed as dollars per square foot; for example, $25 per square foot on a 2,000-square-foot space means $50,000 toward your buildout. The amount is negotiable and depends on lease length, credit strength, and market conditions.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">How Does Rent Escalation Work?</h2>
@@ -236,12 +236,12 @@ export default function CommercialVsResidentialLeasePage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Happens if You Need to Leave Early?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Breaking a residential lease usually means paying a penalty of one or two months rent. Breaking a commercial lease can mean being liable for the entire remaining lease balance. If you have 4 years left on a lease at $5,000 per month, you could owe $240,000. Some commercial leases include early termination clauses, assignment rights, or sublease provisions — but only if you negotiate them upfront. This is another area where a broker earns their fee.
+          Breaking a residential lease usually means paying a penalty of one or two months rent. Breaking a commercial lease can mean being liable for the entire remaining lease balance. If you have 4 years left on a lease at $5,000 per month, you could owe $240,000. Some commercial leases include early termination clauses, assignment rights, or sublease provisions, but only if you negotiate them upfront. This is another area where a broker earns their fee.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Do Commercial Tenants Have the Same Legal Protections?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          No. Residential tenants benefit from consumer protection laws — habitability requirements, security deposit limits, eviction procedures, and anti-discrimination statutes. Commercial tenants have far fewer statutory protections. The lease itself is the primary source of your rights. What is not in the lease is not protected. This makes it even more important to have an experienced broker and attorney review every provision before you sign.
+          No. Residential tenants benefit from consumer protection laws: habitability requirements, security deposit limits, eviction procedures, and anti-discrimination statutes. Commercial tenants have far fewer statutory protections. The lease itself is the primary source of your rights. What is not in the lease is not protected. This makes it even more important to have an experienced broker and attorney review every provision before you sign.
         </p>
 
         <Image
@@ -257,7 +257,7 @@ export default function CommercialVsResidentialLeasePage() {
           Before you commit to any commercial space in Florida:
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
-          <li>Understand the total occupancy cost — base rent plus all additional expenses.</li>
+          <li>Understand the total occupancy cost: base rent plus all additional expenses.</li>
           <li>Get a <Link href="/services/tenant-representation" className="text-accent underline">tenant representative</Link> who works for you, not the landlord.</li>
           <li>Negotiate TI allowances, renewal options, and exit provisions before signing.</li>
           <li>Have a real estate attorney review the lease - not your business attorney, a real estate specialist.</li>
@@ -266,7 +266,7 @@ export default function CommercialVsResidentialLeasePage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Commercial leases are complex financial agreements with long-term consequences. They are more flexible than residential leases, which is an advantage if you know how to negotiate. But that flexibility also means there are more ways to get it wrong. Florida business owners also benefited from the{" "}<Link href="/blog/florida-business-rent-tax-repeal-tampa-bay" className="text-accent underline">repeal of Florida&apos;s commercial lease sales tax</Link>, which reduced occupancy costs across the board — another reason to understand your full lease economics from day one. With 23+ years of real estate experience, I have seen businesses thrive because they negotiated smart lease terms — and I have seen businesses struggle because they signed a lease without understanding what they agreed to. Do not be the second one.
+          Commercial leases are complex financial agreements with long-term consequences. They are more flexible than residential leases, which is an advantage if you know how to negotiate. But that flexibility also means there are more ways to get it wrong. Florida business owners also benefited from the{" "}<Link href="/blog/florida-business-rent-tax-repeal-tampa-bay" className="text-accent underline">repeal of Florida&apos;s commercial lease sales tax</Link>, which reduced occupancy costs across the board; another reason to understand your full lease economics from day one. With 23+ years of real estate experience, I have seen businesses thrive because they negotiated smart lease terms, and I have seen businesses struggle because they signed a lease without understanding what they agreed to. Do not be the second one.
         </p>
       </article>
 
@@ -274,7 +274,7 @@ export default function CommercialVsResidentialLeasePage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Commercial vs. Residential Leases — Frequently Asked Questions
+            Commercial vs. Residential Leases: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqData} />
         </div>
@@ -311,7 +311,7 @@ export default function CommercialVsResidentialLeasePage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

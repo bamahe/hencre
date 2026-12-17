@@ -15,11 +15,11 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
   title: "Clearwater Office Space for Professional Services Firms | HenCRE",
-  description: "Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance—call Barrett Henry today.",
+  description: "Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance. Call Barrett Henry today.",
   alternates: { canonical: "https://hencre.com/blog/clearwater-office-space-professional-services-firms" },
   openGraph: {
     title: "Clearwater Office Space for Professional Services Firms | HenCRE",
-    description: "Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance—call Barrett Henry today.",
+    description: "Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance. Call Barrett Henry today.",
     url: "https://hencre.com/blog/clearwater-office-space-professional-services-firms",
     type: "article",
     images: [{ url: "https://images.unsplash.com/photo-1708698495301-8b267115c4da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDM5MzB8MHwxfHNlYXJjaHwxfHxDbGVhcndhdGVyJTIwRmxvcmlkYSUyMHByb2Zlc3Npb25hbCUyMG9mZmljZSUyMEZsb3JpZGElMjBjb21tZXJjaWFsJTIwcmVhbCUyMGVzdGF0ZXxlbnwwfDB8fHwxNzg0MzMzMjY3fDA&ixlib=rb-4.1.0&q=80&w=1080", width: 1200, height: 630, alt: "Clearwater Office Space for Professional Services Firms" }],
@@ -55,7 +55,7 @@ const schema = {
       headline: "Clearwater Office Space for Professional Services Firms",
       description: "Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance from Barrett Henry, Broker Associate at REMAX Collective.",
       datePublished: "2026-07-18",
-      dateModified: "2026-11-28",
+      dateModified: "2026-12-17",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -105,7 +105,7 @@ export default function BlogPost() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1708698495301-8b267115c4da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDM5MzB8MHwxfHNlYXJjaHwxfHxDbGVhcndhdGVyJTIwRmxvcmlkYSUyMHByb2Zlc3Npb25hbCUyMG9mZmljZSUyMEZsb3JpZGElMjBjb21tZXJjaWFsJTIwcmVhbCUyMGVzdGF0ZXxlbnwwfDB8fHwxNzg0MzMzMjY3fDA&ixlib=rb-4.1.0&q=80&w=1080"
         title="Clearwater Office Space for Professional Services Firms"
-        subtitle="Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance—call Barrett Henry today."
+        subtitle="Find the right office space in Clearwater, FL for your law, accounting, or insurance firm. Get expert CRE guidance. Call Barrett Henry today."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -193,7 +193,7 @@ export default function BlogPost() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This article is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="mt-2 text-xs text-[#999999]">Last updated: November 2026</p>
+        <p className="mt-2 text-xs text-[#999999]">Last updated: December 2026</p>
       </section>
 
       <CTASection

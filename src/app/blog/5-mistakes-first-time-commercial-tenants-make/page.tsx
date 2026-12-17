@@ -16,12 +16,12 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "5 Mistakes First-Time Commercial Tenants Make | HenCRE",
   description:
-    "Avoid the most common mistakes first-time commercial tenants make — from skipping lease review to underestimating total occupancy costs. Expert broker advice.",
+    "Avoid the most common mistakes first-time commercial tenants make: from skipping lease review to underestimating total occupancy costs. Expert broker advice.",
   alternates: { canonical: "https://hencre.com/blog/5-mistakes-first-time-commercial-tenants-make" },
   openGraph: {
     title: "5 Mistakes First-Time Commercial Tenants Make",
     description:
-      "Avoid the most common mistakes first-time commercial tenants make — from skipping lease review to underestimating total occupancy costs.",
+      "Avoid the most common mistakes first-time commercial tenants make: from skipping lease review to underestimating total occupancy costs.",
     url: "https://hencre.com/blog/5-mistakes-first-time-commercial-tenants-make",
     type: "article",
     images: [
@@ -49,7 +49,7 @@ const faqData = [
   {
     question: "How long does it take to build out a commercial space?",
     answer:
-      "Build-out timelines depend on the complexity of the work. Simple cosmetic refreshes may take 2 to 4 weeks. A full medical or restaurant build-out can take 3 to 6 months or longer. Factor in time for permits, contractor scheduling, inspections, and inevitable delays. Negotiate a rent abatement period that covers your realistic build-out timeline before signing the lease — do not assume the landlord will voluntarily offer it.",
+      "Build-out timelines depend on the complexity of the work. Simple cosmetic refreshes may take 2 to 4 weeks. A full medical or restaurant build-out can take 3 to 6 months or longer. Factor in time for permits, contractor scheduling, inspections, and inevitable delays. Negotiate a rent abatement period that covers your realistic build-out timeline before signing the lease, and do not assume the landlord will voluntarily offer it.",
   },
   {
     question: "Can I negotiate a reduced personal guarantee as a first-time tenant?",
@@ -83,9 +83,9 @@ const schema = {
       "@type": "BlogPosting",
       headline: "5 Mistakes First-Time Commercial Tenants Make (and How to Avoid Them)",
       description:
-        "Avoid the most common mistakes first-time commercial tenants make — from skipping lease review to underestimating total occupancy costs.",
+        "Avoid the most common mistakes first-time commercial tenants make: from skipping lease review to underestimating total occupancy costs.",
       datePublished: "2026-05-02",
-      dateModified: "2026-11-10",
+      dateModified: "2026-12-17",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -177,17 +177,17 @@ export default function TenantMistakesPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1600&h=900&fit=crop"
         title="5 Mistakes First-Time Commercial Tenants Make"
-        subtitle="Signing your first commercial lease is exciting — but these common mistakes can cost you real money. Here is how to avoid them."
+        subtitle="Signing your first commercial lease is exciting. These common mistakes can cost you real money. Here is how to avoid them."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          Your first commercial lease is a major milestone. Whether you are opening a restaurant, a medical practice, a retail shop, or an office, the space you choose and the terms you agree to will directly impact your business&apos;s bottom line for years. I have helped dozens of first-time commercial tenants navigate this process, and I see the same mistakes come up again and again. Here are the five biggest ones — and how to sidestep them.
+          Your first commercial lease is a major milestone. Whether you are opening a restaurant, a medical practice, a retail shop, or an office, the space you choose and the terms you agree to will directly impact your business&apos;s bottom line for years. I have helped dozens of first-time commercial tenants navigate this process, and I see the same mistakes come up again and again. Here are the five biggest ones, and how to sidestep them.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Mistake 1: Only Looking at Base Rent</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          This is the number one mistake, and it is the most expensive. When a landlord quotes $18 per square foot, most first-time tenants assume that is their cost. In a <Link href="/insights/nnn-lease-explained" className="text-accent underline">NNN lease</Link>, it is not — not even close. You need to add property taxes, insurance, and <Link href="/insights/cam-charges-explained" className="text-accent underline">common area maintenance (CAM) charges</Link> on top of that base rent.
+          This is the number one mistake, and it is the most expensive. When a landlord quotes $18 per square foot, most first-time tenants assume that is their cost. In a <Link href="/insights/nnn-lease-explained" className="text-accent underline">NNN lease</Link>, it is not, not even close. You need to add property taxes, insurance, and <Link href="/insights/cam-charges-explained" className="text-accent underline">common area maintenance (CAM) charges</Link> on top of that base rent.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           I have seen tenants sign leases thinking they were getting a great deal, only to discover that their actual monthly cost is 30% to 50% higher than the base rent they negotiated. Always ask for the total occupancy cost — base rent plus all additional charges — before comparing spaces.
@@ -198,10 +198,10 @@ export default function TenantMistakesPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">Mistake 2: Not Understanding the Lease Structure</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <Link href="/insights/gross-vs-net-lease" className="text-accent underline">Gross lease, modified gross, NNN</Link> — these are not interchangeable terms, and the structure you agree to fundamentally changes your financial obligation. A gross lease includes expenses in the rent. A NNN lease adds them on top. A modified gross splits them.
+          <Link href="/insights/gross-vs-net-lease" className="text-accent underline">Gross lease, modified gross, NNN</Link>: these are not interchangeable terms, and the structure you agree to fundamentally changes your financial obligation. A gross lease includes expenses in the rent. A NNN lease adds them on top. A modified gross splits them.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          First-time tenants often do not know what they are agreeing to because they have never seen a commercial lease before. <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">Commercial leases are very different from residential leases</Link> — they are complex legal documents that can be 30 to 50 pages long, and almost everything is negotiable.
+          First-time tenants often do not know what they are agreeing to because they have never seen a commercial lease before. <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">Commercial leases are very different from residential leases</Link>: they are complex legal documents that can be 30 to 50 pages long, and almost everything is negotiable.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>How to avoid it:</strong> Read every page of the lease. Better yet, have a commercial real estate broker and/or attorney review it before you sign. Understand what you are paying for and what your obligations are.
@@ -266,7 +266,7 @@ export default function TenantMistakesPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">The Bottom Line</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Your first commercial lease sets the foundation for your business operations. Getting it right means understanding your total cost, knowing what you are signing, protecting yourself financially, and having the right people advising you. These are not difficult things to do — they just require awareness and preparation. If you are looking for your first commercial space, I am here to help you navigate the process and avoid these costly mistakes.
+          Your first commercial lease sets the foundation for your business operations. Getting it right means understanding your total cost, knowing what you are signing, protecting yourself financially, and having the right people advising you. These are not difficult things to do; they just require awareness and preparation. If you are looking for your first commercial space, I am here to help you navigate the process and avoid these costly mistakes.
         </p>
       </article>
 
@@ -274,7 +274,7 @@ export default function TenantMistakesPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            First-Time Commercial Tenant — Frequently Asked Questions
+            First-Time Commercial Tenant: Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqData} />
         </div>
@@ -320,7 +320,7 @@ export default function TenantMistakesPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );
