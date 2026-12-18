@@ -8259,3 +8259,20 @@ Pages improved by the daily SEO agent. Each entry lists the date, page path, and
 ### 10. `/blog/tampa-bay-ghost-kitchen-commissary-cre-2026`
 - Updated dateModified to "2026-12-13"
 - Updated "Last updated" to December 2026
+
+## Batch 98 — 2026-12-18
+
+All blog posts were already logged, so this batch took the 10 oldest-modified posts. Edits were limited to verifiable fixes; no new market data was added.
+
+1. `/blog/wesley-chapel-pasco-county-commercial-real-estate-2026` - replaced 10 em dashes with commas, added "Last updated: December 2026", dateModified 2026-12-18
+2. `/blog/apollo-beach-southshore-commercial-real-estate-2026` - removed duplicated "| HenCRE" from meta title (layout template already appends brand), refreshed dates
+3. `/blog/1031-exchange-tampa-bay-commercial-real-estate-2026` - removed duplicated "| HenCRE" from meta title (was 75 chars), refreshed dates
+4. `/blog/tampa-bay-office-market-q3-2026` - refreshed dateModified and Last updated
+5. `/blog/tampa-bay-rental-property-exit-strategy-2026` - refreshed dateModified and Last updated
+6. `/blog/tampa-bay-retail-market-q3-2026` - refreshed dateModified and Last updated
+7. `/blog/tampa-bay-cre-market-outlook-q4-2026` - refreshed dateModified and Last updated
+8. `/blog/st-petersburg-commercial-real-estate-2026` - refreshed dateModified and Last updated
+9. `/blog/clearwater-beach-commercial-real-estate-2026` - refreshed dateModified and Last updated
+10. `/blog/commercial-property-due-diligence-timeline` - refreshed dateModified and Last updated
+
+Note: Q3 market posts still carry Q3 figures; they need new sourced data, not just a date bump. Next run should target blog pages with real gaps or new market/service pages.

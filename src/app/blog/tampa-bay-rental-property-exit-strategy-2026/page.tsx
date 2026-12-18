@@ -79,7 +79,7 @@ const schema = {
       description:
         "Rising insurance costs, uncapped investment property tax assessments, and deferred maintenance demands are compressing Tampa Bay rental yields. Here is how to evaluate your exit options.",
       datePublished: "2026-06-24",
-      dateModified: "2026-10-28",
+      dateModified: "2026-12-18",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -296,7 +296,7 @@ export default function TampaBayRentalPropertyExitStrategyPage() {
           </p>
         </div>
 
-        <p className="mt-6 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-6 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ Section ---- */}

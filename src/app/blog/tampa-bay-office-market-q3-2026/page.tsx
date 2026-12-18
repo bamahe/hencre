@@ -85,7 +85,7 @@ const schema = {
       description:
         "Trophy and Class A office availability in Westshore and Downtown Tampa fell to the lowest level since 2018 in 2026, pushing asking rents to all-time highs. Here is what tenants and investors need to know.",
       datePublished: "2026-09-24",
-      dateModified: "2026-10-12",
+      dateModified: "2026-12-18",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -282,7 +282,7 @@ export default function TampaBayOfficeMarketQ3Page() {
           With 23+ years of experience in Tampa Bay commercial real estate and a deep network across the market&apos;s office submarkets, I help office tenants find and negotiate space and investors evaluate office acquisitions across the metro. Whether you are looking for your first office lease or evaluating a value-add acquisition, I bring the market knowledge and transactional experience to get the right outcome.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

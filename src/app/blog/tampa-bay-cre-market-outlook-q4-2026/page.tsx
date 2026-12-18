@@ -86,7 +86,7 @@ const schema = {
       description:
         "A cross-sector read on Tampa Bay commercial real estate entering Q4 2026: industrial vacancy stabilized at 7.4%, retail holding below 4% nationally, office bifurcated between Class A and older assets. Full outlook for investors and tenants across all major property types.",
       datePublished: "2026-09-27",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-18",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -293,7 +293,7 @@ export default function TampaBayCREOutlookQ4Page() {
           The investors and tenants who perform best in this environment are those who understand the nuances - which corridors are tightening, which product types have leverage, which financing structures pencil - rather than relying on headline market narratives. That is what 23+ years of experience in Tampa Bay commercial real estate at REMAX Collective provides. Whether you are leasing space for your business, acquiring an investment property, or evaluating a portfolio repositioning, I bring the market depth to navigate Q4 2026 and beyond.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: November 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

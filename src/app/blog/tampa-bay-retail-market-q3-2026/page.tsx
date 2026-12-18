@@ -85,7 +85,7 @@ const schema = {
       description:
         "Tampa Bay retail vacancy held near 3.8% entering Q3 2026 - well below the national average - while asking rents passed $27/SF NNN and retail sales volume reached $324 million. A full market update for tenants, landlords, and investors.",
       datePublished: "2026-09-25",
-      dateModified: "2026-10-30",
+      dateModified: "2026-12-18",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -321,7 +321,7 @@ export default function TampaBayRetailMarketQ3Page() {
           With 23+ years of experience in Tampa Bay commercial real estate, I help retail tenants identify and negotiate space across the market&apos;s tightest corridors, and help retail investors evaluate acquisitions across Hillsborough, Pinellas, Pasco, and Manatee Counties. Whether you are a tenant looking for your first storefront or an investor evaluating a strip center acquisition, I bring the market knowledge and transactional experience to get the right outcome.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       {/* ---- FAQ ---- */}

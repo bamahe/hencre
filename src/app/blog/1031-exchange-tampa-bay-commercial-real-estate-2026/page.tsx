@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "1031 Exchange into Tampa Bay Commercial Real Estate 2026 | HenCRE",
+  title: "1031 Exchange into Tampa Bay Commercial Real Estate 2026",
   description:
     "How to use a 1031 exchange to defer capital gains taxes when selling investment property and acquire Tampa Bay commercial real estate as replacement property. Rules, timelines, best property types, and what changed in 2026.",
   alternates: { canonical: "https://hencre.com/blog/1031-exchange-tampa-bay-commercial-real-estate-2026" },
@@ -80,7 +80,7 @@ const schema = {
       description:
         "How to use a 1031 exchange to defer capital gains taxes and acquire Tampa Bay commercial real estate as replacement property, NNN retail, industrial, multifamily, and medical office. Rules, timelines, and why Tampa Bay is one of the most active exchange destinations in 2026.",
       datePublished: "2026-10-16",
-      dateModified: "2026-11-06",
+      dateModified: "2026-12-18",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -295,7 +295,7 @@ export default function Exchange1031TampaBayPage() {
           Executing a 1031 exchange cleanly requires more than tax advice, it requires boots-on-the-ground knowledge of where Tampa Bay&apos;s best replacement-property opportunities are, how to move fast enough to secure them within the identification window, and how to structure offers that close within the 180-day exchange period. That is exactly what 23+ years of Tampa Bay commercial real estate experience at REMAX Collective provides. Whether you are exchanging out of residential rentals into passive NNN cash flow, moving capital from a high-tax state into Florida&apos;s commercial market, or upgrading from older commercial assets into better-performing product, I can help you identify and secure the right replacement property before the clock runs out.
         </p>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026. This post is for informational purposes. Consult a qualified intermediary and tax advisor before executing a 1031 exchange.</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026. This post is for informational purposes. Consult a qualified intermediary and tax advisor before executing a 1031 exchange.</p>
       </article>
 
       {/* ---- FAQ ---- */}
