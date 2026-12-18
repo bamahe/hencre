@@ -2763,5 +2763,21 @@
     "county": "Sarasota",
     "businessType": null,
     "image": null
+  },
+  {
+    "slug": "land-o-lakes-restaurant-food-service-commercial-space-guide",
+    "title": "Land O' Lakes Restaurant Space Guide 2026",
+    "excerpt": "Opening a restaurant or food service business in Land O' Lakes? This practical guide covers location selection, food-use lease terms, zoning basics, and why Pasco County's fastest-growing community is worth serious consideration.",
+    "date": "2026-12-18",
+    "category": "business-guide",
+    "city": "Land O' Lakes",
+    "county": "Pasco",
+    "businessType": "restaurant or food service",
+    "image": {
+      "url": "/images/blog/land-o-lakes-restaurant-food-service-commercial-space-guide.jpg",
+      "alt": "a rainbow food market on a street corner",
+      "photographer": "Sean Foster",
+      "link": "https://unsplash.com/@fosterious"
+    }
   }
 ]
