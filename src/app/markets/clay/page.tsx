@@ -11,18 +11,18 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Clay County Market Page
- * Orange Park, Fleming Island, Middleburg — suburban Jacksonville CRE.
+ * Orange Park, Fleming Island, Middleburg, suburban Jacksonville CRE.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
   title: "Commercial Real Estate in Clay County, Florida | HenCRE",
   description:
-    "Clay County CRE market — Orange Park, Fleming Island, and Middleburg retail, medical office, and professional space. Barrett Henry, REMAX Collective.",
+    "Clay County CRE market, Orange Park, Fleming Island, and Middleburg retail, medical office, and professional space. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/clay" },
   openGraph: {
     title: "Commercial Real Estate in Clay County, Florida | HenCRE",
     description:
-      "Explore Clay County commercial real estate — suburban Jacksonville retail, medical office, and investment opportunities along US-17 and Blanding Boulevard.",
+      "Explore Clay County commercial real estate, suburban Jacksonville retail, medical office, and investment opportunities along US-17 and Blanding Boulevard.",
     url: "https://hencre.com/markets/clay",
   },
 };
@@ -41,12 +41,12 @@ const faqs = [
   {
     question: "How does Clay County compare to Jacksonville's urban core for commercial investors?",
     answer:
-      "Different risk-return profile. Jacksonville's core offers more density, institutional tenants, and higher visibility — but also higher entry costs and more competition. Clay County offers lower acquisition costs, less competition, and tenant demand supported by residential migration and military employment. For investors comfortable with suburban fundamentals and patient capital, Clay County can outperform on a risk-adjusted basis.",
+      "Different risk-return profile. Jacksonville's core offers more density, institutional tenants, and higher visibility, but also higher entry costs and more competition. Clay County offers lower acquisition costs, less competition, and tenant demand supported by residential migration and military employment. For investors comfortable with suburban fundamentals and patient capital, Clay County can outperform on a risk-adjusted basis.",
   },
   {
     question: "What should I know before buying commercial property in Clay County?",
     answer:
-      "Understand your tenant demand. Medical office and neighborhood retail work because they serve residential populations. Speculative office or commodity retail without strong co-tenancy or anchors struggle. Know your corridor — US-17 and Blanding Boulevard drive traffic and visibility. Evaluate infrastructure improvements, including First Coast Expressway connectivity. Work with a broker who understands local zoning, permitting, and tenant demand.",
+      "Understand your tenant demand. Medical office and neighborhood retail work because they serve residential populations. Speculative office or commodity retail without strong co-tenancy or anchors struggle. Know your corridor, US-17 and Blanding Boulevard drive traffic and visibility. Evaluate infrastructure improvements, including First Coast Expressway connectivity. Work with a broker who understands local zoning, permitting, and tenant demand.",
   },
   {
     question: "What cap rates can investors expect for Clay County commercial properties?",
@@ -158,7 +158,7 @@ export default function ClayMarketPage() {
             <p>
               NAS Jacksonville provides a structural employment and housing demand that buffers against
               broader economic volatility. Military households represent predictable users with steady
-              income profiles — a demand driver that is underappreciated in Clay County commercial
+              income profiles, a demand driver that is underappreciated in Clay County commercial
               market discussions.
             </p>
           </div>
@@ -225,8 +225,8 @@ export default function ClayMarketPage() {
               <strong className="text-black">Medical Office and Healthcare Services:</strong> The
               strongest tenant demand story in Clay County. Physicians and health systems are actively
               seeking suburban medical office space to serve expanding residential populations. Clay
-              County&apos;s demographic profile — stable household formation, aging population, military
-              families — supports recurring healthcare demand. Medical office space commands stronger
+              County&apos;s demographic profile, stable household formation, aging population, military
+              families, supports recurring healthcare demand. Medical office space commands stronger
               lease rates than commodity retail, and tenant credit quality tends to be institutional.
             </p>
             <p>
@@ -240,8 +240,8 @@ export default function ClayMarketPage() {
             </p>
             <p>
               <strong className="text-black">Professional Office:</strong> Suburban office demand has
-              shifted since 2020, but service-oriented professional offices — accounting, insurance,
-              real estate, legal — continue to lease suburban space. Tenants are right-sizing from
+              shifted since 2020, but service-oriented professional offices, accounting, insurance,
+              real estate, legal, continue to lease suburban space. Tenants are right-sizing from
               downtown Jacksonville footprints and moving closer to residential populations and lower
               occupancy costs. Class B office in Clay County is competitive against Jacksonville&apos;s
               CBD for this tenant profile.
@@ -304,7 +304,7 @@ export default function ClayMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Clay County CRE — Frequently Asked Questions
+            Clay County CRE, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>

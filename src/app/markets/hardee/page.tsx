@@ -12,12 +12,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Hardee County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Hardee County, FL — Wauchula, Bowling Green, citrus agriculture, cattle ranching, and agricultural land transactions. Barrett Henry, REMAX Collective.",
+    "Commercial real estate in Hardee County, FL, Wauchula, Bowling Green, citrus agriculture, cattle ranching, and agricultural land transactions. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/hardee" },
   openGraph: {
     title: "Hardee County Commercial Real Estate | HenCRE",
     description:
-      "Commercial real estate in Hardee County, FL — Wauchula, agricultural land, citrus, and cattle. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Hardee County, FL, Wauchula, agricultural land, citrus, and cattle. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/hardee",
     siteName: "HenCRE",
     type: "article",
@@ -28,7 +28,7 @@ const faqItems = [
   {
     question: "What is the commercial real estate market like in Hardee County?",
     answer:
-      "Hardee County is one of Florida&apos;s most agricultural counties — cattle ranching, citrus production, and to a lesser extent phosphate-related industries define the economy. The commercial market is small-scale, rural, and relationship-driven. Wauchula, the county seat, contains the primary retail and service commercial inventory. The strongest demand categories are agricultural land, farm equipment and supply facilities, and small local retail serving the resident population.",
+      "Hardee County is one of Florida&apos;s most agricultural counties, cattle ranching, citrus production, and to a lesser extent phosphate-related industries define the economy. The commercial market is small-scale, rural, and relationship-driven. Wauchula, the county seat, contains the primary retail and service commercial inventory. The strongest demand categories are agricultural land, farm equipment and supply facilities, and small local retail serving the resident population.",
   },
   {
     question: "What property types are active in Hardee County?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services — Hardee County, FL",
+      name: "Commercial Real Estate Services, Hardee County, FL",
       description:
         "Commercial real estate brokerage in Hardee County, Florida. Agricultural land, citrus, cattle, and rural commercial from Barrett Henry, REMAX Collective.",
       provider: {
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Hardee County Commercial Real Estate"
-        subtitle="Cattle, citrus, and agricultural land in Florida&apos;s rural interior. Wauchula and Bowling Green — a market built on agriculture, not population growth. Barrett Henry, REMAX Collective."
+        subtitle="Cattle, citrus, and agricultural land in Florida&apos;s rural interior. Wauchula and Bowling Green, a market built on agriculture, not population growth. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -136,7 +136,7 @@ export default function Page() {
           <p>
             Hardee County sits in the agricultural heart of central Florida, bordered by Manatee County to the west, Polk County to
             the north, Highlands County to the east, and DeSoto County to the south. Its economy is rooted in cattle ranching and
-            citrus agriculture — two industries that have defined this region for generations. Wauchula serves as the county seat
+            citrus agriculture, two industries that have defined this region for generations. Wauchula serves as the county seat
             and commercial hub; Bowling Green is the secondary commercial center.
           </p>
           <div className="my-6 rounded-lg overflow-hidden">
@@ -149,7 +149,7 @@ export default function Page() {
             />
           </div>
           <p>
-            The commercial real estate story here is about serving the agricultural economy and the local population — not chasing
+            The commercial real estate story here is about serving the agricultural economy and the local population, not chasing
             population inflow or retail growth. Hardee County has consistently ranked among Florida&apos;s lowest-income counties,
             which is an important underwriting context. Land values reflect agricultural productivity and long-term holding
             appeal rather than development optionality. Compare this to the more diversified commercial markets in neighboring
@@ -162,7 +162,7 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Active Commercial Areas</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Wauchula — US-17 Commercial Corridor</h3>
+              <h3 className="font-semibold text-gray-800">Wauchula, US-17 Commercial Corridor</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The county seat contains the primary concentration of retail, services, and professional office in Hardee County.
                 Small strip centers, standalone commercial buildings, and local service businesses along US-17 serve both the
@@ -200,7 +200,7 @@ export default function Page() {
               },
               {
                 title: "Small Retail & Service Commercial",
-                desc: "Single-tenant and small multi-tenant buildings in Wauchula and Bowling Green. Necessity retail — groceries, pharmacies, fuel, food service — with a customer base that is not growing rapidly.",
+                desc: "Single-tenant and small multi-tenant buildings in Wauchula and Bowling Green. Necessity retail, groceries, pharmacies, fuel, food service, with a customer base that is not growing rapidly.",
               },
               {
                 title: "Light Industrial & Cold Storage",
@@ -230,14 +230,14 @@ export default function Page() {
           <p>
             Citrus greening has reduced active grove acreage significantly across Florida, including Hardee County. Former
             grove land is transitioning to cattle, row crops, or long-term investment holding. This transition creates both
-            challenges and opportunities — land may be priced at former productive value or at discounts reflecting current
+            challenges and opportunities, land may be priced at former productive value or at discounts reflecting current
             reduced production. Thorough due diligence on any citrus property is essential.
           </p>
 
           <h3>Local Population Services</h3>
           <p>
             Hardee County&apos;s resident population needs retail, healthcare access, and basic services. This demand is
-            stable but modest — sufficient for a local operator, not sufficient to attract significant retail investment
+            stable but modest, sufficient for a local operator, not sufficient to attract significant retail investment
             from outside the county. Compare the more robust retail demand environment in <Link href="/markets/sarasota">Sarasota</Link>{" "}
             or <Link href="/markets/hillsborough">Hillsborough County</Link> for scale context.
           </p>
@@ -270,6 +270,20 @@ export default function Page() {
           <p>
             Barrett works across <Link href="/markets">all of Florida&apos;s commercial real estate markets</Link>. Contact
             him at (813) 733-7907 or through the <Link href="/contact">contact page</Link>.
+          </p>
+        </section>
+
+        <section>
+          <h2>Related Resources</h2>
+          <p>
+            Before you act on any Florida commercial deal, review the{" "}
+            <Link href="/blog/commercial-property-due-diligence-timeline">commercial property due diligence timeline</Link>,
+            compare options in the{" "}
+            <Link href="/blog/1031-exchange-tampa-bay-commercial-real-estate-2026">1031 exchange guide</Link>, and read{" "}
+            <Link href="/blog/do-you-need-a-commercial-real-estate-broker">why a commercial real estate broker matters</Link>.
+            You can also request a <Link href="/services/cre-valuation">commercial property valuation</Link>, run the{" "}
+            <Link href="/calculators/cap-rate">cap rate calculator</Link>, or explore nearby markets such as{" "}
+            <Link href="/markets/polk">Polk County</Link> and <Link href="/markets/hillsborough">Hillsborough County</Link>.
           </p>
         </section>
 

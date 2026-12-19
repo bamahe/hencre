@@ -13,7 +13,7 @@ import CapRateCalculator from "./CapRateCalculator";
 export const metadata: Metadata = {
   title: "Cap Rate Calculator | Free Commercial Real Estate Tool",
   description:
-    "Calculate cap rate from NOI and property price, or reverse-engineer property value from a target cap rate. Free CRE tool from Barrett Henry, REMAX Commercial. (813) 733-7907.",
+    "Calculate cap rate from NOI and property price, or reverse-engineer property value from a target cap rate. Free CRE tool from Barrett Henry, REMAX Collective. (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/calculators/cap-rate" },
   openGraph: {
     title: "Cap Rate Calculator | Free CRE Tool",
@@ -59,7 +59,7 @@ const schema = {
           name: "What is the difference between cap rate and ROI?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cap rate measures the unlevered return based on property price and NOI — it ignores financing. ROI (return on investment) accounts for your actual cash invested, including leverage from a mortgage. A property can have a 6% cap rate but deliver a 12%+ cash-on-cash ROI when financed.",
+            text: "Cap rate measures the unlevered return based on property price and NOI, it ignores financing. ROI (return on investment) accounts for your actual cash invested, including leverage from a mortgage. A property can have a 6% cap rate but deliver a 12%+ cash-on-cash ROI when financed.",
           },
         },
       ],
@@ -88,7 +88,7 @@ export default function CapRatePage() {
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-[#666666]">
           Cap rate is the single most important number in commercial real estate investing.
-          It tells you the expected return on an investment property based on its income —
+          It tells you the expected return on an investment property based on its income -
           no financing, no speculation, just the property&apos;s ability to generate cash flow.
           I use cap rate analysis on every deal I advise on, and now you can run the same
           numbers yourself. Enter the NOI and price below, or flip it around to estimate what
@@ -105,7 +105,7 @@ export default function CapRatePage() {
           <h2 className="text-2xl font-bold">How Is Cap Rate Calculated?</h2>
           <p className="mt-3 text-[#666666] leading-relaxed">
             The formula is straightforward: <strong>Cap Rate = Net Operating Income (NOI) / Property Price &times; 100</strong>.
-            NOI is your gross rental income minus operating expenses (property taxes, insurance, maintenance, management fees) —
+            NOI is your gross rental income minus operating expenses (property taxes, insurance, maintenance, management fees) -
             but <em>before</em> debt service. This gives you an apples-to-apples comparison between properties regardless of
             how they are financed.
           </p>
@@ -114,7 +114,7 @@ export default function CapRatePage() {
           <p className="mt-3 text-[#666666] leading-relaxed">
             According to recent market data, Tampa Bay commercial cap rates generally fall between <strong>5% and 8%</strong> depending
             on property type and class. NNN retail and Class A office trend lower (5-6%), while value-add multifamily
-            and industrial properties can trade at 6.5-8%+. Context matters — a 7-cap in Brandon is a very different
+            and industrial properties can trade at 6.5-8%+. Context matters, a 7-cap in Brandon is a very different
             risk profile than a 7-cap in a rural county. That is where broker expertise comes in.
           </p>
 
@@ -150,7 +150,7 @@ export default function CapRatePage() {
             <div className="border-b border-[#E5E5E5] pb-6">
               <dt className="text-lg font-semibold text-black">What is the difference between cap rate and ROI?</dt>
               <dd className="mt-2 text-[#666666]">
-                Cap rate measures the unlevered return based on property price and NOI — it ignores financing.
+                Cap rate measures the unlevered return based on property price and NOI, it ignores financing.
                 ROI (return on investment) accounts for your actual cash invested, including leverage from a mortgage.
                 A property can have a 6% cap rate but deliver a 12%+ cash-on-cash ROI when financed.
               </dd>

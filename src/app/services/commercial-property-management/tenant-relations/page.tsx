@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Tenant Relations & Retention — sub-page under Commercial PM.
+ * Tenant Relations & Retention, sub-page under Commercial PM.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -97,7 +97,7 @@ export default function TenantRelationsPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Commercial tenant relations encompass proactive communication, lease renewal negotiation, dispute resolution, and satisfaction monitoring. Retaining an existing tenant costs a fraction of replacing one — typically saving owners 12 to 18 months of rent equivalent costs per turnover avoided.
+            Commercial tenant relations encompass proactive communication, lease renewal negotiation, dispute resolution, and satisfaction monitoring. Retaining an existing tenant costs a fraction of replacing one, typically saving owners 12 to 18 months of rent equivalent costs per turnover avoided.
           </p>
         </div>
       </section>
@@ -107,7 +107,7 @@ export default function TenantRelationsPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Why Does Tenant Retention Matter More Than Tenant Acquisition?</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Every commercial property owner wants full occupancy, but the real money in property management is retention — not acquisition. According to the Building Owners and Managers Association (BOMA), the total cost of turning over a commercial tenant typically equals 12 to 18 months of gross rent. That includes vacancy loss during downtime, tenant improvement demolition and rebuild costs, leasing commissions, marketing expenses, and the administrative burden of lease negotiation.
+            Every commercial property owner wants full occupancy, but the real money in property management is retention, not acquisition. According to the Building Owners and Managers Association (BOMA), the total cost of turning over a commercial tenant typically equals 12 to 18 months of gross rent. That includes vacancy loss during downtime, tenant improvement demolition and rebuild costs, leasing commissions, marketing expenses, and the administrative burden of lease negotiation.
           </p>
           <p>
             A proactive tenant relations program eliminates most of those costs by identifying issues early, addressing concerns before they escalate, and negotiating renewals from a position of mutual value rather than desperation. Barrett builds these programs into every <Link href="/services/commercial-property-management" className="font-semibold text-black underline">commercial property management</Link> engagement.
@@ -176,10 +176,10 @@ export default function TenantRelationsPage() {
             Barrett takes a structured approach to tenant relations that prevents problems rather than reacting to them. Every managed property receives quarterly tenant check-ins, annual satisfaction surveys, and proactive lease renewal outreach beginning 12 months before expiration.
           </p>
           <p>
-            When disputes arise — noise complaints between tenants, parking conflicts, or shared utility disagreements — Barrett documents the issue, reviews the relevant lease clauses, and facilitates a resolution that protects the owner&apos;s interests while maintaining the tenant relationship. Most disputes resolve within 48 hours without legal involvement.
+            When disputes arise, noise complaints between tenants, parking conflicts, or shared utility disagreements, Barrett documents the issue, reviews the relevant lease clauses, and facilitates a resolution that protects the owner&apos;s interests while maintaining the tenant relationship. Most disputes resolve within 48 hours without legal involvement.
           </p>
           <p>
-            For lease renewals, Barrett combines <Link href="/services/commercial-property-management/financial-reporting" className="font-semibold text-black underline">financial performance data</Link> with current market analysis from his <Link href="/services/cre-valuation" className="font-semibold text-black underline">CRE valuation</Link> practice to negotiate renewal terms that reflect fair market value while retaining quality tenants. This integrated approach — available because Barrett handles both management and <Link href="/services/landlord-leasing" className="font-semibold text-black underline">leasing</Link> — is something most standalone management firms cannot offer. Property owners in <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>, and <Link href="/markets/pasco" className="font-semibold text-black underline">Pasco County</Link> benefit from this approach as those markets continue attracting quality commercial tenants.
+            For lease renewals, Barrett combines <Link href="/services/commercial-property-management/financial-reporting" className="font-semibold text-black underline">financial performance data</Link> with current market analysis from his <Link href="/services/cre-valuation" className="font-semibold text-black underline">CRE valuation</Link> practice to negotiate renewal terms that reflect fair market value while retaining quality tenants. This integrated approach, available because Barrett handles both management and <Link href="/services/landlord-leasing" className="font-semibold text-black underline">leasing</Link>, is something most standalone management firms cannot offer. Property owners in <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>, and <Link href="/markets/pasco" className="font-semibold text-black underline">Pasco County</Link> benefit from this approach as those markets continue attracting quality commercial tenants.
           </p>
         </div>
       </section>
@@ -220,7 +220,7 @@ export default function TenantRelationsPage() {
               "Tenant improvement coordination for growing businesses",
               "Flexible lease restructuring when tenant needs change",
               "Building amenity investments based on tenant feedback",
-              "Direct access to the property manager — not a call center",
+              "Direct access to the property manager, not a call center",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2">
                 <span className="mt-1 text-black font-bold">&#10003;</span>
@@ -241,9 +241,9 @@ export default function TenantRelationsPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Building Owners and Managers Association (BOMA) — <em>Tenant Retention Best Practices</em></li>
-          <li>Institute of Real Estate Management (IREM) — <em>Managing Commercial Real Estate</em></li>
-          <li>Florida Statute 83, Part II — Florida Landlord and Tenant Act</li>
+          <li>Building Owners and Managers Association (BOMA), <em>Tenant Retention Best Practices</em></li>
+          <li>Institute of Real Estate Management (IREM), <em>Managing Commercial Real Estate</em></li>
+          <li>Florida Statute 83, Part II, Florida Landlord and Tenant Act</li>
         </ul>
       </section>
 

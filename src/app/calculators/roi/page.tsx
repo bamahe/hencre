@@ -12,7 +12,7 @@ import ROICalculator from "./ROICalculator";
 export const metadata: Metadata = {
   title: "Commercial Property ROI Calculator | Investment Return Analysis",
   description:
-    "Analyze commercial real estate ROI — cash-on-cash return, cap rate, annual cash flow, and 5-year and 10-year total return projections. Free tool from Barrett Henry, REMAX Commercial. (813) 733-7907.",
+    "Analyze commercial real estate ROI, cash-on-cash return, cap rate, annual cash flow, and 5-year and 10-year total return projections. Free tool from Barrett Henry, REMAX Collective. (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/calculators/roi" },
   openGraph: {
     title: "Commercial Property ROI Calculator | Investment Returns",
@@ -66,7 +66,7 @@ const schema = {
       name: "What is the difference between cap rate and cash-on-cash return?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Cap rate is an unlevered metric — it divides NOI by the full property price regardless of how you finance it. Cash-on-cash return is a levered metric — it divides your actual cash flow (after debt service) by your actual cash invested. Leverage amplifies returns: a 7% cap rate property can deliver a 10%+ cash-on-cash return with the right financing.",
+        text: "Cap rate is an unlevered metric, it divides NOI by the full property price regardless of how you finance it. Cash-on-cash return is a levered metric, it divides your actual cash flow (after debt service) by your actual cash invested. Leverage amplifies returns: a 7% cap rate property can deliver a 10%+ cash-on-cash return with the right financing.",
       },
     },
       ],
@@ -95,7 +95,7 @@ export default function ROIPage() {
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-[#666666]">
           Every commercial investment decision comes down to one question: what is my return?
-          This calculator goes beyond simple cap rate to give you the full picture — cash-on-cash
+          This calculator goes beyond simple cap rate to give you the full picture, cash-on-cash
           return, annual cash flow after debt service, and projected total returns over 5 and 10
           years including appreciation. These are the same metrics I analyze with my clients
           before writing an offer on any income-producing property.
@@ -113,11 +113,11 @@ export default function ROIPage() {
             Commercial real estate investors should evaluate deals using multiple metrics, not just one:
           </p>
           <ul className="mt-3 space-y-2 text-[#666666] list-disc list-inside">
-            <li><strong>Cap Rate</strong> — unlevered return; compares properties regardless of financing</li>
-            <li><strong>Cash-on-Cash Return</strong> — actual return on your cash invested; accounts for leverage</li>
-            <li><strong>Net Operating Income (NOI)</strong> — the property&apos;s income after expenses but before debt service</li>
-            <li><strong>Debt Service Coverage Ratio (DSCR)</strong> — NOI divided by annual debt service; lenders require 1.20-1.30x minimum</li>
-            <li><strong>Internal Rate of Return (IRR)</strong> — time-weighted return that accounts for the timing of all cash flows</li>
+            <li><strong>Cap Rate</strong>, unlevered return; compares properties regardless of financing</li>
+            <li><strong>Cash-on-Cash Return</strong>, actual return on your cash invested; accounts for leverage</li>
+            <li><strong>Net Operating Income (NOI)</strong>, the property&apos;s income after expenses but before debt service</li>
+            <li><strong>Debt Service Coverage Ratio (DSCR)</strong>, NOI divided by annual debt service; lenders require 1.20-1.30x minimum</li>
+            <li><strong>Internal Rate of Return (IRR)</strong>, time-weighted return that accounts for the timing of all cash flows</li>
           </ul>
 
           <h2 className="mt-10 text-2xl font-bold">How Does Leverage Amplify Returns?</h2>
@@ -125,7 +125,7 @@ export default function ROIPage() {
             The difference between cap rate and cash-on-cash return is <strong>leverage</strong>. When you finance 75%
             of a purchase and the property&apos;s cap rate exceeds your mortgage rate, you earn a spread on borrowed
             money. That is why a 7% cap rate deal with 75% LTV financing at 6.5% can deliver a 10%+ cash-on-cash return.
-            The reverse is also true — if your mortgage rate exceeds the cap rate, leverage works against you.
+            The reverse is also true, if your mortgage rate exceeds the cap rate, leverage works against you.
             This calculator shows you both sides so you can evaluate the deal with eyes open.
           </p>
 
@@ -134,7 +134,7 @@ export default function ROIPage() {
             Year-one returns only tell part of the story. Appreciation, rent escalations, and
             mortgage paydown all compound over time. A property that looks modest in year one
             can deliver exceptional total returns by year ten. The multi-year projections in this
-            calculator help you evaluate the full investment arc — which is exactly how institutional
+            calculator help you evaluate the full investment arc, which is exactly how institutional
             investors and seasoned operators think about deals.
           </p>
         </section>
@@ -163,14 +163,14 @@ export default function ROIPage() {
               <dt className="text-lg font-semibold text-black">How does appreciation affect commercial property ROI?</dt>
               <dd className="mt-2 text-[#666666]">
                 Appreciation builds equity beyond cash flow. Commercial property values are driven primarily by NOI
-                growth — raising rents, reducing expenses — rather than comparable sales. A 3% annual appreciation
+                growth, raising rents, reducing expenses, rather than comparable sales. A 3% annual appreciation
                 on a $1.5M property adds $45,000 in equity the first year alone.
               </dd>
             </div>
             <div className="border-b border-[#E5E5E5] pb-6">
               <dt className="text-lg font-semibold text-black">What is the difference between cap rate and cash-on-cash return?</dt>
               <dd className="mt-2 text-[#666666]">
-                Cap rate divides NOI by the full property price — ignoring financing. Cash-on-cash divides actual
+                Cap rate divides NOI by the full property price, ignoring financing. Cash-on-cash divides actual
                 cash flow (after debt service) by actual cash invested. Leverage amplifies returns: a 7% cap rate
                 property can deliver 10%+ cash-on-cash with the right financing.
               </dd>
@@ -245,7 +245,7 @@ export default function ROIPage() {
             Evaluating a Commercial Investment?
           </h2>
           <p className="mt-4 text-lg text-white/80">
-            A calculator gives you the math. I give you the market context — tenant quality,
+            A calculator gives you the math. I give you the market context, tenant quality,
             lease rollover risk, submarket trends, and deal structure. Let me help you underwrite
             your next acquisition.
           </p>

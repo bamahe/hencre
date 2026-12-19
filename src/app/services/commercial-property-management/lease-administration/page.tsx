@@ -9,7 +9,7 @@ import CTASection from "@/components/CTASection";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Lease Administration — sub-page under Commercial PM.
+ * Lease Administration, sub-page under Commercial PM.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     question: "What is lease abstraction and why is it important?",
-    answer: "Lease abstraction is the process of extracting key terms from a commercial lease into a standardized summary — rent amounts, escalation schedules, renewal options, termination rights, insurance requirements, and special clauses. Abstractions make it possible to track dozens of leases without reading full documents every time a decision needs to be made.",
+    answer: "Lease abstraction is the process of extracting key terms from a commercial lease into a standardized summary, rent amounts, escalation schedules, renewal options, termination rights, insurance requirements, and special clauses. Abstractions make it possible to track dozens of leases without reading full documents every time a decision needs to be made.",
   },
   {
     question: "What critical dates should a commercial property manager track?",
@@ -36,7 +36,7 @@ const FAQS = [
   },
   {
     question: "What is an estoppel certificate and when is it needed?",
-    answer: "An estoppel certificate is a signed statement by a tenant confirming the terms of their lease — rent amount, lease dates, security deposit, and any modifications. Estoppels are required during property sales, refinancing, or loan applications. Barrett prepares and distributes estoppel requests as part of every disposition or financing engagement.",
+    answer: "An estoppel certificate is a signed statement by a tenant confirming the terms of their lease, rent amount, lease dates, security deposit, and any modifications. Estoppels are required during property sales, refinancing, or loan applications. Barrett prepares and distributes estoppel requests as part of every disposition or financing engagement.",
   },
   {
     question: "How does Barrett monitor tenant compliance?",
@@ -44,7 +44,7 @@ const FAQS = [
   },
   {
     question: "What happens if a lease renewal deadline is missed?",
-    answer: "Missing a lease renewal option deadline can mean losing a quality tenant or losing leverage in negotiation — depending on which side misses it. If the tenant misses their option exercise window, the lease may convert to month-to-month or terminate. Barrett's tracking system flags all critical dates 120, 90, 60, and 30 days in advance to prevent missed deadlines.",
+    answer: "Missing a lease renewal option deadline can mean losing a quality tenant or losing leverage in negotiation, depending on which side misses it. If the tenant misses their option exercise window, the lease may convert to month-to-month or terminate. Barrett's tracking system flags all critical dates 120, 90, 60, and 30 days in advance to prevent missed deadlines.",
   },
   {
     question: "How often should a commercial lease audit be conducted?",
@@ -114,7 +114,7 @@ export default function LeaseAdministrationPage() {
             Lease administration is the operational backbone of <Link href="/services/commercial-property-management" className="font-semibold text-black underline">commercial property management</Link>. A typical multi-tenant commercial property has dozens of critical dates, compliance requirements, and financial triggers buried across multiple lease documents. Without systematic tracking, deadlines get missed, rent escalations go unapplied, and insurance lapses go unnoticed.
           </p>
           <p>
-            According to IREM, revenue leakage from poor lease administration — missed escalations, unapplied late fees, expired insurance — averages 2% to 5% of gross revenue for self-managed commercial properties. On a $500,000 annual rent roll, that is $10,000 to $25,000 walking out the door every year.
+            According to IREM, revenue leakage from poor lease administration, missed escalations, unapplied late fees, expired insurance, averages 2% to 5% of gross revenue for self-managed commercial properties. On a $500,000 annual rent roll, that is $10,000 to $25,000 walking out the door every year.
           </p>
           <p>
             Barrett&apos;s lease administration system tracks every critical date, compliance requirement, and financial trigger across every lease in the portfolio. Alerts fire at 120, 90, 60, and 30 days before each deadline, giving owners and tenants adequate time to review, negotiate, and act. This is especially critical for multi-tenant properties in active markets like <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>, <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>, and <Link href="/markets/polk" className="font-semibold text-black underline">Polk County</Link>, where lease terms and renewal windows directly affect property value.
@@ -216,7 +216,7 @@ export default function LeaseAdministrationPage() {
             Tenant compliance monitoring ensures every tenant operates within the terms of their lease. This includes verifying that insurance certificates remain current (liability, property, and workers&apos; comp where required), tenants operate within permitted use restrictions, signage meets building and zoning standards, and NNN tenants fulfill their maintenance obligations.
           </p>
           <p>
-            Barrett conducts quarterly compliance reviews for every managed property. When non-compliance is identified, tenants receive written notice with a cure period as specified in their lease. This protects the owner legally while maintaining a professional relationship with the tenant — a balance that ties directly into the <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant relations</Link> program.
+            Barrett conducts quarterly compliance reviews for every managed property. When non-compliance is identified, tenants receive written notice with a cure period as specified in their lease. This protects the owner legally while maintaining a professional relationship with the tenant, a balance that ties directly into the <Link href="/services/commercial-property-management/tenant-relations" className="font-semibold text-black underline">tenant relations</Link> program.
           </p>
         </div>
       </section>
@@ -246,10 +246,10 @@ export default function LeaseAdministrationPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Institute of Real Estate Management (IREM) — <em>Lease Administration and Revenue Protection</em></li>
-          <li>Building Owners and Managers Association (BOMA) — <em>Lease Audit Standards</em></li>
-          <li>FASB ASC 842 — Lease Accounting and Disclosure Requirements</li>
-          <li>Florida Statute 475 — Broker Fiduciary and Trust Accounting Requirements</li>
+          <li>Institute of Real Estate Management (IREM), <em>Lease Administration and Revenue Protection</em></li>
+          <li>Building Owners and Managers Association (BOMA), <em>Lease Audit Standards</em></li>
+          <li>FASB ASC 842, Lease Accounting and Disclosure Requirements</li>
+          <li>Florida Statute 475, Broker Fiduciary and Trust Accounting Requirements</li>
         </ul>
       </section>
 

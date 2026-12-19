@@ -8276,3 +8276,20 @@ All blog posts were already logged, so this batch took the 10 oldest-modified po
 10. `/blog/commercial-property-due-diligence-timeline` - refreshed dateModified and Last updated
 
 Note: Q3 market posts still carry Q3 figures; they need new sourced data, not just a date bump. Next run should target blog pages with real gaps or new market/service pages.
+
+## Batch 99 — 2026-12-19
+
+Targeted market, service and calculator pages (not blog posts) with em/en dashes and thin internal linking. No new market data or stats were added; web competitor research was not available in this run, so edits were limited to verifiable fixes.
+
+1. `/markets/indian-river` - replaced em dashes, added Related Resources block (6 internal links)
+2. `/markets/highlands` - replaced em dashes, added Related Resources block
+3. `/markets/hardee` - replaced em dashes, added Related Resources block
+4. `/markets/hamilton` - replaced em dashes, added Related Resources block
+5. `/markets/clay` - replaced em dashes
+6. `/markets/baker` - replaced em dashes
+7. `/services/commercial-property-management/lease-administration` - replaced em dashes
+8. `/services/commercial-property-management/tenant-relations` - replaced em dashes
+9. `/calculators/roi` - replaced em dashes, "REMAX Commercial" corrected to "REMAX Collective"
+10. `/calculators/cap-rate` - replaced em dashes, "REMAX Commercial" corrected to "REMAX Collective"
+
+Remaining dash cleanup: `/markets` index, `/services`, other 2 calculators, some blog posts. Thin-link markets: jefferson, lafayette, jackson.
