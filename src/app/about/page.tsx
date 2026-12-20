@@ -3,6 +3,7 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FAQAccordion from "@/components/FAQAccordion";
 
 /* -------------------------------------------------------------------
  * About Page — Barrett Henry bio, CRE expertise, designations.
@@ -75,6 +76,29 @@ const schema = {
   ],
 };
 
+const aboutFaqs = [
+  {
+    question: "Who is Barrett Henry?",
+    answer:
+      "Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. He holds the e-PRO, MRP, and SRS designations, has been inducted into the REMAX Hall of Fame, and focuses on commercial real estate across Florida.",
+  },
+  {
+    question: "What commercial real estate services does Barrett offer?",
+    answer:
+      "Barrett handles tenant representation, landlord leasing, investment sales, dispositions, and broker opinions of value for Florida commercial property owners, investors, and businesses.",
+  },
+  {
+    question: "Does Barrett work outside Tampa Bay?",
+    answer:
+      "Yes. Barrett's commercial practice covers Florida statewide. Tampa Bay is his home market, with REMAX Collective offices in Tampa, Largo, and Brandon, and he works other Florida counties through established local relationships.",
+  },
+  {
+    question: "How do I start working with Barrett?",
+    answer:
+      "Use the contact page or call (813) 733-7907. Tell him the property type, location, and whether you are buying, selling, leasing, or need a valuation, and he will outline next steps.",
+  },
+];
+
 export default function AboutPage() {
   return (
     <>
@@ -118,7 +142,7 @@ export default function AboutPage() {
             <a href="https://valricopropertymgmt.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-black underline">
               Valrico Property Management
             </a>{" "}
-            — giving investors a single point of contact from acquisition through
+, giving investors a single point of contact from acquisition through
             ongoing management.
           </p>
           <p>
@@ -146,18 +170,18 @@ export default function AboutPage() {
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
-              The REMAX name is the most recognized in real estate worldwide — and
+              The REMAX name is the most recognized in real estate worldwide, and
               REMAX Commercial® is the division built specifically for commercial
               property professionals. Founded in 1973, REMAX has spent over 50 years
               growing into a network of 145,000+ agents across 9,000+ offices in 120+
-              countries and territories. That is not just brand recognition — it is
+              countries and territories. That is not just brand recognition, it is
               infrastructure.
             </p>
             <p>
               I chose REMAX because the network gives my clients access to tools,
               market data, and referral relationships that independent brokerages
-              simply cannot match. I use MAXRefer — an AI-powered platform that
-              matches referrals across the entire REMAX network — to connect clients
+              simply cannot match. I use MAXRefer, an AI-powered platform that
+              matches referrals across the entire REMAX network, to connect clients
               with the right specialist in any market. RealNex Marketplace gives my
               listings exposure to qualified buyers and tenants nationwide. And REMAX
               University keeps me sharp with commercial-focused training, including
@@ -179,7 +203,7 @@ export default function AboutPage() {
             </p>
             <p>
               Beyond business, REMAX has maintained a 32+ year partnership with
-              Children&apos;s Miracle Network Hospitals — proof that the brand stands
+              Children&apos;s Miracle Network Hospitals, proof that the brand stands
               for more than transactions.
             </p>
           </div>
@@ -203,14 +227,14 @@ export default function AboutPage() {
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
               Commercial real estate is where strategy matters most. Residential deals
-              are emotional — commercial deals are analytical. You need a broker who
+              are emotional, commercial deals are analytical. You need a broker who
               can read a rent roll, model cash-on-cash returns, negotiate tenant
               improvement allowances, and still pick up the phone on a Saturday.
             </p>
             <p>
               That is what I bring to every deal. I am not a big-box brokerage with
               layers of bureaucracy. I am one REMAX Commercial® broker with deep experience, modern
-              tools, and a bias toward action. When you call me, you get me — not an
+              tools, and a bias toward action. When you call me, you get me, not an
               assistant, not a junior agent, not a voicemail.
             </p>
           </div>
@@ -236,14 +260,22 @@ export default function AboutPage() {
       </section>
 
       {/* ---- CTA ---- */}
+      {/* ---- FAQ ---- */}
+      <section className="px-4 py-16 sm:px-6 lg:px-8">
+        <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">About Barrett: Frequently Asked Questions</h2>
+        <FAQAccordion items={aboutFaqs} />
+        <p className="mx-auto mt-6 max-w-3xl text-center text-sm text-[#666666]">
+          Explore <Link href="/markets" className="underline">Florida markets</Link>, <Link href="/services" className="underline">CRE services</Link>, <Link href="/calculators" className="underline">calculators</Link>, or <Link href="/contact" className="underline">get in touch</Link>.
+        </p>
+      </section>
+
       <section className="bg-[#1a1a1a] px-4 py-16 text-center text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl">
           <h2 className="text-2xl font-bold text-white sm:text-3xl">
             Let&apos;s Talk About Your Deal
           </h2>
           <p className="mt-4 text-lg text-white/80">
-            Whether you are buying, selling, leasing, or just exploring your options —
-            I am here to help. No pressure, no obligation.
+            Whether you are buying, selling, leasing, or just exploring your options,             I am here to help. No pressure, no obligation.
           </p>
           <div className="mt-8">
             <Link

@@ -18,12 +18,12 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Citrus County Commercial Real Estate | Barrett Henry, REMAX",
   description:
-    "Citrus County CRE market — Crystal River tourism, US-19 retail, Inverness commercial growth, Nature Coast opportunities. Call Barrett Henry at (813) 733-7907.",
+    "Citrus County CRE market - Crystal River tourism, US-19 retail, Inverness commercial growth, Nature Coast opportunities. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/citrus" },
   openGraph: {
     title: "Citrus County Commercial Real Estate | Barrett Henry, REMAX Collective",
     description:
-      "Explore Citrus County's emerging CRE market — Crystal River, Inverness, and the Nature Coast commercial corridor.",
+      "Explore Citrus County's emerging CRE market - Crystal River, Inverness, and the Nature Coast commercial corridor.",
     url: "https://hencre.com/markets/citrus",
   },
 };
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What drives commercial real estate demand in Citrus County?",
     answer:
-      "Citrus County is experiencing steady population growth as retirees and remote workers discover the Nature Coast&apos;s lower cost of living and outdoor lifestyle. That growth creates demand for the retail, medical office, and service businesses these new residents need. Crystal River&apos;s eco-tourism industry — centered on manatee encounters and the springs — adds a hospitality and tourism-adjacent commercial layer that is unique to this market.",
+      "Citrus County is experiencing steady population growth as retirees and remote workers discover the Nature Coast&apos;s lower cost of living and outdoor lifestyle. That growth creates demand for the retail, medical office, and service businesses these new residents need. Crystal River&apos;s eco-tourism industry, centered on manatee encounters and the springs, adds a hospitality and tourism-adjacent commercial layer that is unique to this market.",
   },
   {
     question: "Where are the main commercial areas in Citrus County?",
@@ -119,7 +119,7 @@ export default function CitrusMarketPage() {
 
       <Hero
         title="Citrus County Commercial Real Estate"
-        subtitle="Florida's Nature Coast is growing — and so is demand for retail, medical office, and hospitality along the Crystal River and Inverness corridors."
+        subtitle="Florida's Nature Coast is growing, and so is demand for retail, medical office, and hospitality along the Crystal River and Inverness corridors."
         ctaText="Discuss Your CRE Goals"
         ctaHref="#lead-form"
       />
@@ -131,8 +131,7 @@ export default function CitrusMarketPage() {
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
               Citrus County sits on Florida&apos;s Nature Coast, north of the Tampa Bay metro, and has long been known for its
-              natural springs, manatee habitats, and outdoor recreation. Commercially, the county is an emerging market —
-              smaller and less developed than{" "}
+              natural springs, manatee habitats, and outdoor recreation. Commercially, the county is an emerging market,               smaller and less developed than{" "}
               <Link href="/markets/hernando" className="underline">Hernando County</Link> or{" "}
               <Link href="/markets/pasco" className="underline">Pasco County</Link> to the south, but experiencing the kind
               of steady residential growth that creates genuine commercial opportunity for retailers, healthcare providers, and
@@ -173,7 +172,7 @@ export default function CitrusMarketPage() {
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&auto=format&fit=crop&q=75"
-          alt="Commercial corridor in Citrus County Florida — US-19 retail and medical office"
+          alt="Commercial corridor in Citrus County Florida - US-19 retail and medical office"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -188,23 +187,23 @@ export default function CitrusMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Key CRE Corridors and Districts</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">US-19 Corridor (Crystal River / Homosassa)</strong> — The county&apos;s primary
+              <strong className="text-black">US-19 Corridor (Crystal River / Homosassa)</strong> - The county&apos;s primary
               commercial artery. Retail centers, restaurants, hotel and motel properties, medical offices, and auto services
               line this highway from the Hernando County border north through Crystal River. Tourism-related businesses cluster
               near the springs and King&apos;s Bay.
             </p>
             <p>
-              <strong className="text-black">US-41 / Inverness</strong> — The second major commercial corridor, running
+              <strong className="text-black">US-41 / Inverness</strong> - The second major commercial corridor, running
               through Inverness and connecting to the Florida Turnpike. Grocery-anchored centers, medical offices, and service
               businesses serve the Inverness residential base.
             </p>
             <p>
-              <strong className="text-black">Downtown Inverness</strong> — A compact, walkable downtown with historic
+              <strong className="text-black">Downtown Inverness</strong> - A compact, walkable downtown with historic
               buildings that host small retail, restaurants, and professional offices. The courthouse square and Cooter Pond
               Park create a town-center feel that draws visitors and locals.
             </p>
             <p>
-              <strong className="text-black">CR-486 / Lecanto</strong> — This east-west corridor connects US-19 to US-41 and
+              <strong className="text-black">CR-486 / Lecanto</strong> - This east-west corridor connects US-19 to US-41 and
               passes through Lecanto, a growing residential and commercial node. Medical office and neighborhood retail are the
               primary uses.
             </p>
@@ -218,7 +217,7 @@ export default function CitrusMarketPage() {
           <h2 className="mb-6 text-2xl font-bold text-black sm:text-3xl">Active Property Types</h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              <strong className="text-black">Retail</strong> — Neighborhood and strip{" "}
+              <strong className="text-black">Retail</strong> - Neighborhood and strip{" "}
               <Link href="/commercial/retail-space" className="underline">retail</Link> along US-19 and US-41 serves the
               daily needs of a growing population. Tourism-adjacent retail near Crystal River benefits from visitor spending.
               Understanding whether to{" "}
@@ -226,23 +225,23 @@ export default function CitrusMarketPage() {
               decision for retail operators in this market.
             </p>
             <p>
-              <strong className="text-black">Medical Office</strong> — Healthcare is one of the county&apos;s largest
+              <strong className="text-black">Medical Office</strong> - Healthcare is one of the county&apos;s largest
               employers. Outpatient clinics, specialty practices, and urgent care facilities are expanding to meet the needs
               of an aging population base. Barrett&apos;s{" "}
               <Link href="/services/tenant-representation" className="underline">tenant representation</Link> service helps
               medical providers find and negotiate the right location.
             </p>
             <p>
-              <strong className="text-black">Hospitality</strong> — Hotels, lodges, and vacation rentals near Crystal River
+              <strong className="text-black">Hospitality</strong> - Hotels, lodges, and vacation rentals near Crystal River
               and Homosassa Springs benefit from year-round eco-tourism activity.
             </p>
             <p>
-              <strong className="text-black">Multifamily</strong> — Smaller{" "}
+              <strong className="text-black">Multifamily</strong> - Smaller{" "}
               <Link href="/commercial/multifamily" className="underline">multifamily</Link> properties serve the growing
               rental population, offering cap rates well above Tampa Bay metro levels.
             </p>
             <p>
-              <strong className="text-black">Land</strong> — Commercial{" "}
+              <strong className="text-black">Land</strong> - Commercial{" "}
               <Link href="/commercial/land-development" className="underline">land</Link> is available at accessible price
               points, making Citrus County attractive for developers and end-users who want to build rather than lease. Use
               the <Link href="/insights/what-is-a-cap-rate" className="underline">cap rate guide</Link> to evaluate whether
@@ -256,7 +255,7 @@ export default function CitrusMarketPage() {
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=75"
-          alt="Commercial investment analysis for Citrus County Florida — cap rate and yield comparison"
+          alt="Commercial investment analysis for Citrus County Florida, cap rate and yield comparison"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -315,7 +314,7 @@ export default function CitrusMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Citrus County CRE — Frequently Asked Questions
+            Citrus County CRE - Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>

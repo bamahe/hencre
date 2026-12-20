@@ -8276,3 +8276,20 @@ All blog posts were already logged, so this batch took the 10 oldest-modified po
 10. `/blog/commercial-property-due-diligence-timeline` - refreshed dateModified and Last updated
 
 Note: Q3 market posts still carry Q3 figures; they need new sourced data, not just a date bump. Next run should target blog pages with real gaps or new market/service pages.
+
+## Batch 99 — 2026-12-20
+
+Em/en dash cleanup in visible copy (code comments left alone) on 10 pages, plus a new FAQ section and internal links on About.
+
+1. `/about` - replaced em dashes, added 4-question FAQ and 3 internal links (markets, services, calculators)
+2. `/contact` - replaced em dashes
+3. `/markets/glades` - replaced em/en dashes
+4. `/markets/gilchrist` - replaced em/en dashes
+5. `/markets/citrus` - replaced em/en dashes
+6. `/markets/highlands` - replaced em/en dashes
+7. `/markets/bay` - replaced em/en dashes
+8. `/markets/alachua` - replaced em/en dashes
+9. `/markets/clay` - replaced em/en dashes
+10. `/calculators/roi` - replaced em/en dashes
+
+Note: `npm run build` fails in the cloud sandbox only because next/font cannot fetch Google Fonts (no network). `tsc --noEmit` and eslint pass with 0 errors. Competitor web research was not performed this run; no new facts were added.

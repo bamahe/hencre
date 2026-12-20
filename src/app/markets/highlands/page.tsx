@@ -12,12 +12,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Highlands County Commercial Real Estate | HenCRE",
   description:
-    "Commercial real estate in Highlands County, FL — Sebring, Avon Park, Avon Park Air Force Range, the Sebring Raceway, lake-front hospitality, and healthcare-driven retail. Barrett Henry, REMAX Collective.",
+    "Commercial real estate in Highlands County, FL - Sebring, Avon Park, Avon Park Air Force Range, the Sebring Raceway, lake-front hospitality, and healthcare-driven retail. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/highlands" },
   openGraph: {
     title: "Highlands County Commercial Real Estate | HenCRE",
     description:
-      "Commercial real estate in Highlands County, FL — Sebring, Avon Park, Sebring Raceway, lake-front hospitality, and healthcare-driven retail. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Highlands County, FL - Sebring, Avon Park, Sebring Raceway, lake-front hospitality, and healthcare-driven retail. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/highlands",
     siteName: "HenCRE",
     type: "article",
@@ -33,7 +33,7 @@ const faqItems = [
   {
     question: "What property types are most active in Highlands County?",
     answer:
-      "Healthcare and medical office is the fastest-growing category, driven by the county&apos;s aging demographic. Retail and service commercial in Sebring and Avon Park serves a steady residential base. Hospitality properties — hotels, lodges, and short-term rentals — see demand from the Sebring Raceway event calendar and lake-front tourism. Agricultural land (citrus, cattle) remains a significant transaction category in the rural parts of the county.",
+      "Healthcare and medical office is the fastest-growing category, driven by the county&apos;s aging demographic. Retail and service commercial in Sebring and Avon Park serves a steady residential base. Hospitality properties, hotels, lodges, and short-term rentals, see demand from the Sebring Raceway event calendar and lake-front tourism. Agricultural land (citrus, cattle) remains a significant transaction category in the rural parts of the county.",
   },
   {
     question: "Is the Sebring Raceway a meaningful commercial opportunity?",
@@ -43,7 +43,7 @@ const faqItems = [
   {
     question: "How does Highlands County compare to Polk County for commercial investment?",
     answer:
-      "Polk County is significantly more commercially developed — Lakeland, Winter Haven, and the I-4 corridor provide a deeper market with more investor activity, higher transaction volume, and a broader range of commercial property types. Highlands County has a smaller market with tighter inventory, less competition for acquisitions, and a demographic profile (older, retirement-oriented) that suits healthcare, service retail, and hospitality investors specifically. Cap rates in Highlands County have historically been somewhat higher than Polk County given the smaller market and lower liquidity.",
+      "Polk County is significantly more commercially developed - Lakeland, Winter Haven, and the I-4 corridor provide a deeper market with more investor activity, higher transaction volume, and a broader range of commercial property types. Highlands County has a smaller market with tighter inventory, less competition for acquisitions, and a demographic profile (older, retirement-oriented) that suits healthcare, service retail, and hospitality investors specifically. Cap rates in Highlands County have historically been somewhat higher than Polk County given the smaller market and lower liquidity.",
   },
   {
     question: "How does Barrett Henry serve Highlands County commercial clients?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services — Highlands County, FL",
+      name: "Commercial Real Estate Services - Highlands County, FL",
       description:
         "Commercial real estate brokerage in Highlands County, Florida. Healthcare-driven retail, hospitality, agricultural land, and Sebring/Avon Park commercial. Barrett Henry, REMAX Collective.",
       provider: {
@@ -93,12 +93,12 @@ const schema = {
 };
 
 const relatedLinks = [
-  { href: "/markets/polk", title: "Polk County Commercial Real Estate", description: "Lakeland and Winter Haven — the nearest major commercial market to Highlands County." },
+  { href: "/markets/polk", title: "Polk County Commercial Real Estate", description: "Lakeland and Winter Haven, the nearest major commercial market to Highlands County." },
   { href: "/markets/glades", title: "Glades County Commercial Real Estate", description: "Rural agricultural market south of Highlands County along Lake Okeechobee." },
   { href: "/markets/hardee", title: "Hardee County Commercial Real Estate", description: "Agricultural and light-industrial market to the west of Highlands County." },
   { href: "/markets/desoto", title: "DeSoto County Commercial Real Estate", description: "Another central Florida agricultural county with comparable commercial investment characteristics." },
   { href: "/services/investment-sales", title: "Investment Property Sales", description: "How Barrett helps investors evaluate and acquire income-producing properties across Florida." },
-  { href: "/blog/tampa-bay-medical-office-real-estate-2026", title: "Medical Office CRE 2026", description: "Healthcare real estate trends across Florida — directly relevant to Highlands County's retirement demographic." },
+  { href: "/blog/tampa-bay-medical-office-real-estate-2026", title: "Medical Office CRE 2026", description: "Healthcare real estate trends across Florida, directly relevant to Highlands County's retirement demographic." },
   { href: "/markets", title: "All Florida Markets", description: "Browse Barrett Henry's commercial coverage across all 47 Florida counties." },
   { href: "/blog/florida-1031-exchange-what-investors-need-to-know", title: "Florida 1031 Exchange Guide", description: "How to defer capital gains taxes when repositioning Highlands County investment properties." },
   { href: "/blog/what-makes-a-good-commercial-investment", title: "What Makes a Good Commercial Investment?", description: "Core criteria for evaluating any Florida commercial property acquisition." },
@@ -118,7 +118,7 @@ export default function Page() {
       />
       <Hero
         title="Highlands County Commercial Real Estate"
-        subtitle="Sebring and Avon Park — a lake-rich interior market driven by retirees, the Sebring Raceway, and agricultural land. Barrett Henry, REMAX Collective."
+        subtitle="Sebring and Avon Park, a lake-rich interior market driven by retirees, the Sebring Raceway, and agricultural land. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -138,7 +138,7 @@ export default function Page() {
           <h2>Highlands County Commercial Real Estate Market Overview</h2>
           <p>
             Highlands County occupies a distinctive position in central Florida&apos;s lake country. Surrounded by dozens of lakes
-            — including access to Lake Istokpoga, one of Florida&apos;s largest — the county draws a substantial retirement and
+, including access to Lake Istokpoga, one of Florida&apos;s largest, the county draws a substantial retirement and
             seasonal resident population that creates steady demand for healthcare services, retail, and hospitality. Sebring,
             the county seat, is the dominant commercial center; Avon Park provides a secondary commercial base to the north.
           </p>
@@ -165,7 +165,7 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Active Commercial Areas</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Sebring — US-27 Corridor and Downtown</h3>
+              <h3 className="font-semibold text-gray-800">Sebring - US-27 Corridor and Downtown</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The county seat contains Highlands County&apos;s strongest concentration of retail, medical office, and service
                 commercial. US-27 is the primary commercial spine. The downtown Sebring circle (a distinctive roundabout-centered
@@ -232,7 +232,7 @@ export default function Page() {
           <h3>Retirement and Aging Population</h3>
           <p>
             Highlands County has consistently attracted retirees and seasonal residents seeking Florida&apos;s climate at lower
-            cost than coastal markets. This demographic is the strongest driver of commercial demand — healthcare services,
+            cost than coastal markets. This demographic is the strongest driver of commercial demand, healthcare services,
             pharmacy, grocery, and personal care retail all see sustained demand from an aging population. For investors evaluating
             medical office, compare Highlands County to what is happening in the broader{" "}
             <Link href="/blog/tampa-bay-medical-office-real-estate-2026">Florida medical office market</Link>.
@@ -242,14 +242,13 @@ export default function Page() {
           <p>
             The Twelve Hours of Sebring is one of the most storied endurance races in North American motorsport, held annually
             in March. It draws tens of thousands of spectators and participants to a county that has a small year-round population
-            — generating significant hospitality, food-and-beverage, and service demand during the event window. Hospitality
+, generating significant hospitality, food-and-beverage, and service demand during the event window. Hospitality
             operators in Sebring benefit from this built-in annual traffic spike alongside their year-round base.
           </p>
 
           <h3>Lake-Oriented Recreation and Tourism</h3>
           <p>
-            Highlands County&apos;s lakes — particularly Lake Istokpoga, one of Florida&apos;s top bass fishing destinations —
-            generate recreation-driven commercial demand for outfitters, boat storage, lodging, and food-and-beverage. This
+            Highlands County&apos;s lakes, particularly Lake Istokpoga, one of Florida&apos;s top bass fishing destinations,             generate recreation-driven commercial demand for outfitters, boat storage, lodging, and food-and-beverage. This
             is similar in character to the lake-driven demand in <Link href="/markets/glades">Glades County</Link> around
             Lake Okeechobee, though Highlands County has a more developed retail and service base supporting it.
           </p>
@@ -258,7 +257,7 @@ export default function Page() {
           <p>
             Citrus and cattle land in Highlands County represents an accessible entry point for agricultural land investors
             who want central Florida exposure at lower per-acre costs than coastal or Tampa Bay corridor markets. Greening
-            disease has changed the citrus calculus significantly — buyers should conduct thorough due diligence on any
+            disease has changed the citrus calculus significantly, buyers should conduct thorough due diligence on any
             grove properties. Pastoral land for cattle is generally more straightforward to underwrite.
           </p>
         </section>
@@ -269,7 +268,7 @@ export default function Page() {
             Barrett approaches Highlands County with 23+ years of Florida commercial real estate experience as a Broker Associate
             at REMAX Collective. He evaluates healthcare-anchored retail, hospitality properties, and agricultural land with
             honest market assessment and statewide pricing context. His value is connecting buyers, sellers, and operators with
-            the right opportunities — not inflating expectations in a market where depth is limited.
+            the right opportunities, not inflating expectations in a market where depth is limited.
           </p>
           <ul>
             <li>

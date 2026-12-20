@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Alachua County Commercial Real Estate | HenCRE",
     description:
-      "University of Florida drives unique CRE demand in Alachua County — medical office, student housing, mixed-use, and innovation district opportunities in Gainesville.",
+      "University of Florida drives unique CRE demand in Alachua County, medical office, student housing, mixed-use, and innovation district opportunities in Gainesville.",
     url: "https://hencre.com/markets/alachua",
   },
 };
@@ -26,12 +26,12 @@ const faqItems = [
   {
     question: "Is Alachua County a good market for student housing investors?",
     answer:
-      "Yes. University of Florida enrollment stability and graduate program growth create strong, consistent demand for student-focused housing. The market supports both traditional multifamily and purpose-built student housing. Returns depend on understanding local absorption, occupancy patterns, and university enrollment trends — all factors worth modeling with a local advisor before committing capital.",
+      "Yes. University of Florida enrollment stability and graduate program growth create strong, consistent demand for student-focused housing. The market supports both traditional multifamily and purpose-built student housing. Returns depend on understanding local absorption, occupancy patterns, and university enrollment trends, all factors worth modeling with a local advisor before committing capital.",
   },
   {
     question: "What commercial property types are most active in Gainesville?",
     answer:
-      "Medical office, student and conventional multifamily, mixed-use retail in the Midtown corridor, and research/innovation office near UF campus are the most active categories. Traditional Class A and B office serves professional services and university-adjacent tenants. Light industrial and flex space is present but limited — this is not a logistics hub market.",
+      "Medical office, student and conventional multifamily, mixed-use retail in the Midtown corridor, and research/innovation office near UF campus are the most active categories. Traditional Class A and B office serves professional services and university-adjacent tenants. Light industrial and flex space is present but limited, this is not a logistics hub market.",
   },
   {
     question: "How does University of Florida research activity affect commercial real estate?",
@@ -46,7 +46,7 @@ const faqItems = [
   {
     question: "How does Alachua County differ from other Florida CRE markets?",
     answer:
-      "The university-anchored economic base creates fundamentally different demand drivers than coastal Florida markets. Alachua County is driven by institutional tenant activity, student demographics, medical and research demand — not coastal tourism, retiree migration, or pure population growth. It is less competitive than Tampa Bay or South Florida markets, rewarding investors who understand institutional demand patterns and are willing to take a longer-term view.",
+      "The university-anchored economic base creates fundamentally different demand drivers than coastal Florida markets. Alachua County is driven by institutional tenant activity, student demographics, medical and research demand, not coastal tourism, retiree migration, or pure population growth. It is less competitive than Tampa Bay or South Florida markets, rewarding investors who understand institutional demand patterns and are willing to take a longer-term view.",
   },
 ];
 
@@ -122,25 +122,25 @@ export default function AlachiuaPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-black">Alachua County CRE Market Overview</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Alachua County is one of North Central Florida&apos;s most distinctive commercial markets, operating on fundamentals that differ fundamentally from coastal Florida submarkets. The University of Florida anchors this entire region — everything from multifamily absorption to medical office leasing to research park activity radiates outward from UF&apos;s campus and its economic ecosystem. If you&apos;re evaluating Alachua County, you&apos;re looking at a market driven by institutional demand, student demographics, and innovation tenants not found in comparable volume anywhere else in Florida.
+          Alachua County is one of North Central Florida&apos;s most distinctive commercial markets, operating on fundamentals that differ fundamentally from coastal Florida submarkets. The University of Florida anchors this entire region, everything from multifamily absorption to medical office leasing to research park activity radiates outward from UF&apos;s campus and its economic ecosystem. If you&apos;re evaluating Alachua County, you&apos;re looking at a market driven by institutional demand, student demographics, and innovation tenants not found in comparable volume anywhere else in Florida.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Alachua County as referral territory — connecting investors, owner-occupants, and institutional clients with opportunities across Gainesville, Alachua, Newberry, and High Springs.
+          Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Alachua County as referral territory, connecting investors, owner-occupants, and institutional clients with opportunities across Gainesville, Alachua, Newberry, and High Springs.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Key Commercial Corridors in Alachua County</h2>
 
         <div className="mt-6 space-y-6">
           <div>
-            <h3 className="text-lg font-semibold text-black">Gainesville — The Market Hub</h3>
+            <h3 className="text-lg font-semibold text-black">Gainesville - The Market Hub</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              Gainesville is the dominant market center, home to UF&apos;s main campus, a sprawling medical complex, and downtown redevelopment reshaping the retail and hospitality landscape. The <strong>Midtown corridor</strong> continues to attract <Link href="/commercial/retail-space" className="text-accent underline">mixed-use development</Link> — retail, office, and residential stacked together. This is where most institutional capital and small business activity concentrates.
+              Gainesville is the dominant market center, home to UF&apos;s main campus, a sprawling medical complex, and downtown redevelopment reshaping the retail and hospitality landscape. The <strong>Midtown corridor</strong> continues to attract <Link href="/commercial/retail-space" className="text-accent underline">mixed-use development</Link>, retail, office, and residential stacked together. This is where most institutional capital and small business activity concentrates.
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-black">Southwest Gainesville — Archer Road Corridor</h3>
+            <h3 className="text-lg font-semibold text-black">Southwest Gainesville - Archer Road Corridor</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              Southwest Gainesville along Archer Road and SW 34th Street has been the traditional commercial spine. <Link href="/commercial/office-space" className="text-accent underline">Office parks</Link>, service retail, and automotive uses dominate — bread-and-butter commercial real estate serving both the university community and the broader residential population.
+              Southwest Gainesville along Archer Road and SW 34th Street has been the traditional commercial spine. <Link href="/commercial/office-space" className="text-accent underline">Office parks</Link>, service retail, and automotive uses dominate, bread-and-butter commercial real estate serving both the university community and the broader residential population.
             </p>
           </div>
           <div>
@@ -184,13 +184,13 @@ export default function AlachiuaPage() {
           <div>
             <h3 className="text-lg font-semibold text-black">Medical Office</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              UF&apos;s College of Medicine and affiliated medical center drive concentrated medical office demand. Specialty practices, healthcare tenants, and clinical spaces cluster near the university&apos;s health sciences campus — institutional-grade demand that is steady, not speculative. The regional trends are covered in our post on <Link href="/blog/tampa-bay-medical-office-real-estate-2026" className="text-accent underline">Florida medical office real estate in 2026</Link>.
+              UF&apos;s College of Medicine and affiliated medical center drive concentrated medical office demand. Specialty practices, healthcare tenants, and clinical spaces cluster near the university&apos;s health sciences campus, institutional-grade demand that is steady, not speculative. The regional trends are covered in our post on <Link href="/blog/tampa-bay-medical-office-real-estate-2026" className="text-accent underline">Florida medical office real estate in 2026</Link>.
             </p>
           </div>
           <div>
             <h3 className="text-lg font-semibold text-black">Retail and Mixed-Use</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              Downtown Gainesville is experiencing mixed-use redevelopment momentum. Older <Link href="/commercial/retail-space" className="text-accent underline">retail stock</Link> is being repositioned; new mixed-use projects targeting both the student demographic and the broader Gainesville community are delivering. Experiential retail — restaurants, entertainment, local services — performs well in this market.
+              Downtown Gainesville is experiencing mixed-use redevelopment momentum. Older <Link href="/commercial/retail-space" className="text-accent underline">retail stock</Link> is being repositioned; new mixed-use projects targeting both the student demographic and the broader Gainesville community are delivering. Experiential retail, restaurants, entertainment, local services, performs well in this market.
             </p>
           </div>
           <div>

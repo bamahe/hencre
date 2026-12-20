@@ -26,19 +26,19 @@ export const metadata: Metadata = {
 /* -- Office data -- */
 const OFFICES = [
   {
-    name: "REMAX Collective — Tampa",
+    name: "REMAX Collective - Tampa",
     address: "14310 N Dale Mabry Hwy Ste 100",
     city: "Tampa, FL 33618",
     mapUrl: "https://maps.google.com/?q=14310+N+Dale+Mabry+Hwy+Ste+100+Tampa+FL+33618",
   },
   {
-    name: "REMAX Collective — Largo",
+    name: "REMAX Collective - Largo",
     address: "11200 Seminole Blvd Ste 202",
     city: "Largo, FL 33778",
     mapUrl: "https://maps.google.com/?q=11200+Seminole+Blvd+Ste+202+Largo+FL+33778",
   },
   {
-    name: "REMAX Collective — Brandon",
+    name: "REMAX Collective - Brandon",
     address: "417 Lithia Pinecrest Rd",
     city: "Brandon, FL 33511",
     mapUrl: "https://maps.google.com/?q=417+Lithia+Pinecrest+Rd+Brandon+FL+33511",
@@ -58,7 +58,7 @@ const schema = {
     },
     ...OFFICES.map((office) => ({
       "@type": "LocalBusiness" as const,
-      name: `REMAX Commercial Real Estate — ${office.name}`,
+      name: `REMAX Commercial Real Estate, ${office.name}`,
       image: "https://hencre.com/logo.png",
       telephone: "+1-813-733-7907",
       email: "barrett@hencre.com",
@@ -85,7 +85,7 @@ export default function ContactPage() {
         subtitle="Have a commercial real estate question? Need a broker opinion of value? Ready to make a move? Barrett Henry, Broker Associate at REMAX Collective, is here to help."
       />
 
-      {/* ---- Contact form — first thing after hero ---- */}
+      {/* ---- Contact form, first thing after hero ---- */}
       <section className="px-4 py-16 sm:px-6 lg:px-8" id="lead-form">
         <div className="mx-auto max-w-2xl">
           <h2 className="text-center text-2xl font-bold sm:text-3xl">
@@ -93,7 +93,7 @@ export default function ContactPage() {
           </h2>
           <p className="mt-3 text-center text-[#666666]">
             Tell me about your commercial real estate needs. I respond within one
-            business day — usually faster.
+            business day, usually faster.
           </p>
           <div className="mt-8">
             <ContactForm />
@@ -132,7 +132,7 @@ export default function ContactPage() {
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-center text-[#666666]">
             Three REMAX Collective offices across Tampa Bay. Meet in person or connect
-            by phone — whatever works for you.
+            by phone, whatever works for you.
           </p>
           <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {OFFICES.map((office) => (

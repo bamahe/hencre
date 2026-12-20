@@ -11,11 +11,11 @@ import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
   title: "Glades County Commercial Real Estate | HenCRE",
-  description: "Commercial real estate in Glades County, FL — Moore Haven, Lake Okeechobee, cattle ranching, and seasonal recreation. Barrett Henry, REMAX Collective.",
+  description: "Commercial real estate in Glades County, FL - Moore Haven, Lake Okeechobee, cattle ranching, and seasonal recreation. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/glades" },
   openGraph: {
     title: "Glades County Commercial Real Estate | HenCRE",
-    description: "Commercial real estate in Glades County, FL — Moore Haven, Lake Okeechobee, cattle ranching, and seasonal recreation. Barrett Henry, REMAX Collective.",
+    description: "Commercial real estate in Glades County, FL - Moore Haven, Lake Okeechobee, cattle ranching, and seasonal recreation. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/glades",
     siteName: "HenCRE",
     type: "article",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const faqItems = [
   {
     question: "What makes Glades County commercial real estate unique?",
-    answer: "Glades County operates on two economic engines: agricultural production (cattle ranching and sugar cane) and Lake Okeechobee recreational tourism. Most Florida commercial markets chase retail density or office growth. Glades County is about function — serving ranchers, equipment operators, marinas, and seasonal fishermen. The market rewards operators who understand that dynamic, not those importing urban strategies to a rural setting.",
+    answer: "Glades County operates on two economic engines: agricultural production (cattle ranching and sugar cane) and Lake Okeechobee recreational tourism. Most Florida commercial markets chase retail density or office growth. Glades County is about function, serving ranchers, equipment operators, marinas, and seasonal fishermen. The market rewards operators who understand that dynamic, not those importing urban strategies to a rural setting.",
   },
   {
     question: "What property types are active in Glades County?",
@@ -33,7 +33,7 @@ const faqItems = [
   },
   {
     question: "Is Lake Okeechobee recreational tourism a real commercial opportunity?",
-    answer: "Yes — for the right operator. The lake generates consistent seasonal traffic from fishing, hunting, boating, and wildlife tourism, peaking in fall and winter months. Marinas, fish camps, lodges, and outfitter operations near lake access see genuine demand from this seasonal base. It is a hands-on operator market, not a passive investor play. Special-use zoning and seasonal cash flow require an owner who understands the business.",
+    answer: "Yes, for the right operator. The lake generates consistent seasonal traffic from fishing, hunting, boating, and wildlife tourism, peaking in fall and winter months. Marinas, fish camps, lodges, and outfitter operations near lake access see genuine demand from this seasonal base. It is a hands-on operator market, not a passive investor play. Special-use zoning and seasonal cash flow require an owner who understands the business.",
   },
   {
     question: "How does Glades County compare to neighboring agricultural markets like Hendry County?",
@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     question: "How does Barrett Henry approach Glades County commercial real estate?",
-    answer: "Barrett treats Glades County as a referral territory — he does not oversell the market and he does not force urban tactics onto rural assets. With 23+ years of Florida commercial real estate experience as a Broker Associate at REMAX Collective, he connects agricultural operators, marina and lodge investors, and small-town retail buyers with the right properties and counterparties. His value here is honest assessment, statewide market context, and qualified introductions.",
+    answer: "Barrett treats Glades County as a referral territory, he does not oversell the market and he does not force urban tactics onto rural assets. With 23+ years of Florida commercial real estate experience as a Broker Associate at REMAX Collective, he connects agricultural operators, marina and lodge investors, and small-town retail buyers with the right properties and counterparties. His value here is honest assessment, statewide market context, and qualified introductions.",
   },
 ];
 
@@ -58,7 +58,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      "name": "Commercial Real Estate Services — Glades County, FL",
+      "name": "Commercial Real Estate Services - Glades County, FL",
       "description": "Commercial real estate brokerage in Glades County, Florida. Agricultural properties, Lake Okeechobee hospitality, and rural commercial from Barrett Henry, REMAX Collective.",
       "provider": {
         "@type": "Person",
@@ -104,7 +104,7 @@ export default function Page() {
       ]} />
       <Hero
         title="Glades County Commercial Real Estate"
-        subtitle="Agricultural Florida at its most authentic — cattle ranching, sugar cane, and Lake Okeechobee recreational tourism. Barrett Henry, REMAX Collective."
+        subtitle="Agricultural Florida at its most authentic, cattle ranching, sugar cane, and Lake Okeechobee recreational tourism. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -115,7 +115,7 @@ export default function Page() {
           <h2 className="text-lg font-semibold text-blue-900 mb-2">Quick Answer: What is Glades County commercial real estate about?</h2>
           <p className="text-blue-800 text-sm leading-relaxed">
             Glades County is an agricultural-first market anchored by Moore Haven, Lake Okeechobee, and the cattle and sugar cane operations that
-            define Southwest Florida&apos;s rural interior. Commercial real estate here is about function — serving ranchers, agricultural operators,
+            define Southwest Florida&apos;s rural interior. Commercial real estate here is about function, serving ranchers, agricultural operators,
             seasonal fishermen, and the small local population. It rewards operators and patient investors, not speculators or those expecting
             urban-style growth.
           </p>
@@ -127,7 +127,7 @@ export default function Page() {
           <p>
             Glades County sits in the heart of <Link href="/markets">Southwest Florida&apos;s</Link> agricultural region, anchored by Lake Okeechobee
             and defined by one of the state&apos;s most distinctive rural economies. This is cattle ranching country and sugar cane production
-            territory — authentic Old Florida, not a market chasing vertical development or trophy assets. But that does not mean there is no
+            territory, authentic Old Florida, not a market chasing vertical development or trophy assets. But that does not mean there is no
             commercial real estate story here.
           </p>
           <div className="my-6 rounded-lg overflow-hidden">
@@ -142,12 +142,12 @@ export default function Page() {
           <p>
             If you are operating in Glades County, you are either serving the agricultural backbone or capturing the seasonal and transient
             traffic around the lake. That is your actual demand. I work this market carefully because it requires a different lens than
-            <Link href="/markets/hillsborough"> Tampa Bay</Link> or <Link href="/markets">Miami-Dade</Link> — and frankly, most
+            <Link href="/markets/hillsborough"> Tampa Bay</Link> or <Link href="/markets">Miami-Dade</Link>, and frankly, most
             brokers do not understand it. The county&apos;s remoteness is both limitation and advantage. Land is abundant and affordable.
             Competition from national operators is minimal. But your tenant pool and buyer profile are deeply local or agricultural-focused.
           </p>
           <p>
-            You are not competing on location against forty similar properties. You are competing on fit — does this space serve ranchers,
+            You are not competing on location against forty similar properties. You are competing on fit, does this space serve ranchers,
             equipment dealers, marinas, hunting lodges, or seasonal tourism? That is the question that drives <Link href="/services/investment-sales">every
             commercial transaction</Link> in this market.
           </p>
@@ -169,7 +169,7 @@ export default function Page() {
             <div>
               <h3 className="font-semibold text-gray-800">Lake Okeechobee Waterfront & Seasonal Zones</h3>
               <p className="text-gray-700 text-sm mt-1">
-                Marinas, fishing camps, lodge facilities, and hospitality-adjacent uses. Seasonal demand spikes are real here — fishing season peaks
+                Marinas, fishing camps, lodge facilities, and hospitality-adjacent uses. Seasonal demand spikes are real here, fishing season peaks
                 fall through winter, hunting season brings additional traffic. Property near water access or with lake proximity commands attention
                 from a specific operator class. This is the tourism component of Glades County&apos;s commercial market.
               </p>
@@ -189,8 +189,7 @@ export default function Page() {
         <section>
           <h2>Active Property Types & Use Categories</h2>
           <p>
-            The Glades market operates on a limited but focused set of asset types. Do not look for suburban-style strip centers or Class A office —
-            the demand simply is not there. What exists tends to be older, smaller-scale, and purpose-built for agricultural or rural hospitality use.
+            The Glades market operates on a limited but focused set of asset types. Do not look for suburban-style strip centers or Class A office,             the demand simply is not there. What exists tends to be older, smaller-scale, and purpose-built for agricultural or rural hospitality use.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose my-6">
             {[
@@ -200,7 +199,7 @@ export default function Page() {
               },
               {
                 title: "Small Retail & Service Properties",
-                desc: "Standalone buildings and small multi-tenant spaces in Moore Haven and surrounding town centers. Anchored by necessity — gas, food, hardware, local services. Tenant stability is decent because these fill genuine local needs.",
+                desc: "Standalone buildings and small multi-tenant spaces in Moore Haven and surrounding town centers. Anchored by necessity, gas, food, hardware, local services. Tenant stability is decent because these fill genuine local needs.",
               },
               {
                 title: "Marina & Waterfront Hospitality",
@@ -208,7 +207,7 @@ export default function Page() {
               },
               {
                 title: "Equipment & Agricultural Supply Facilities",
-                desc: "Dealer space for farm equipment, feed supply, fuel distribution, and logistics. Industrial character at rural scale — not a warehouse park, but a building that moves goods efficiently for agricultural operators.",
+                desc: "Dealer space for farm equipment, feed supply, fuel distribution, and logistics. Industrial character at rural scale, not a warehouse park, but a building that moves goods efficiently for agricultural operators.",
               },
             ].map((type) => (
               <div key={type.title} className="bg-gray-50 rounded-lg p-4 border border-gray-200">
@@ -225,9 +224,9 @@ export default function Page() {
 
           <h3>Agricultural Production</h3>
           <p>
-            Cattle ranching and sugar cane dominate the economic landscape. Property demand flows from operational need — land, equipment storage,
+            Cattle ranching and sugar cane dominate the economic landscape. Property demand flows from operational need, land, equipment storage,
             processing facilities, supply distribution. When agricultural commodity prices shift, investment appetite changes. But the structural
-            demand for <Link href="/commercial/land-development">agricultural land and support facilities</Link> is durable — these operations have
+            demand for <Link href="/commercial/land-development">agricultural land and support facilities</Link> is durable, these operations have
             been here for generations and are not relocating.
           </p>
 
@@ -235,14 +234,14 @@ export default function Page() {
           <p>
             The lake is a genuine commercial draw for fishing, hunting, boating, and seasonal leisure. Property with lake access or near recreational
             infrastructure sees consistent interest from lodge operators, marina owners, and hospitality investors. This is counter-cyclical to some
-            markets — it peaks in fall and winter months when snowbirds and seasonal fishermen arrive. A <Link href="/services/investment-sales">hospitality
+            markets, it peaks in fall and winter months when snowbirds and seasonal fishermen arrive. A <Link href="/services/investment-sales">hospitality
             property</Link> here is a different animal than a Tampa Bay hotel, and it requires an operator who understands that.
           </p>
 
           <h3>Local Operational Need</h3>
           <p>
             Small retail, services, and equipment facilities serve the resident population and the agricultural workforce. Demand is steady but
-            not exciting — it is about necessity, not growth chasing. Compare this to <Link href="/markets/sarasota">Sarasota</Link> or
+            not exciting, it is about necessity, not growth chasing. Compare this to <Link href="/markets/sarasota">Sarasota</Link> or
             <Link href="/markets/collier"> Collier County</Link>, where retail demand is driven by population growth and tourism spending.
             In Glades, the demand drivers are more fundamental but also more stable.
           </p>
@@ -261,7 +260,7 @@ export default function Page() {
           <p>
             Barrett treats Glades County as a referral territory with 23+ years of Florida commercial real estate experience as a Broker
             Associate at REMAX Collective. That is exactly why his approach works here. He does not oversell or overprice. He understands
-            the difference between agricultural land transactions, seasonal hospitality properties, and small-town retail — and he respects
+            the difference between agricultural land transactions, seasonal hospitality properties, and small-town retail, and he respects
             the decision-making pace and priorities of agricultural operators and rural property owners.
           </p>
           <ul>
@@ -279,7 +278,7 @@ export default function Page() {
               their actual market, price realistically, and find tenants or buyers who fit the property&apos;s capability.
             </li>
             <li>
-              <strong>Networking & Introductions:</strong> His value here is often relationship-building — connecting buyers, tenants, or
+              <strong>Networking & Introductions:</strong> His value here is often relationship-building, connecting buyers, tenants, or
               operators who understand rural Florida agriculture and <Link href="/commercial/land-development">land-based investment</Link>.
             </li>
           </ul>
@@ -312,7 +311,7 @@ export default function Page() {
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate?"
-        body="Whether you&apos;re leasing, buying, selling, or investing — Barrett Henry has the experience and local knowledge to get it done right."
+        body="Whether you&apos;re leasing, buying, selling, or investing - Barrett Henry has the experience and local knowledge to get it done right."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
