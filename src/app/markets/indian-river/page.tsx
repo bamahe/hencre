@@ -10,14 +10,14 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Indian River County Commercial Real Estate | HenCRE",
+  title: "Indian River County Commercial Real Estate",
   description:
-    "Commercial real estate in Indian River County, FL — Vero Beach, Sebastian, Treasure Coast market, Indian River citrus, healthcare, and retail. Barrett Henry, REMAX Collective.",
+    "Commercial real estate in Indian River County, FL, Vero Beach, Sebastian, Treasure Coast market, Indian River citrus, healthcare, and retail. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/indian-river" },
   openGraph: {
     title: "Indian River County Commercial Real Estate | HenCRE",
     description:
-      "Commercial real estate in Indian River County, FL — Vero Beach, Sebastian, Treasure Coast, Indian River citrus heritage, and healthcare. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Indian River County, FL, Vero Beach, Sebastian, Treasure Coast, Indian River citrus heritage, and healthcare. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/indian-river",
     siteName: "HenCRE",
     type: "article",
@@ -33,7 +33,7 @@ const faqItems = [
   {
     question: "What property types are most active in Indian River County?",
     answer:
-      "Healthcare and medical office is the most consistently active commercial category, driven by the county&apos;s aging and affluent demographic. Retail properties serving the Vero Beach market — particularly grocery-anchored centers and service retail catering to higher-income households — trade reliably. Office space is primarily professional services (legal, financial, wealth management) aligned with the residential profile. Agricultural land — citrus groves, including the Indian River District citrus that is geographically protected — remains a distinctive asset class in the rural parts of the county.",
+      "Healthcare and medical office is the most consistently active commercial category, driven by the county&apos;s aging and affluent demographic. Retail properties serving the Vero Beach market, particularly grocery-anchored centers and service retail catering to higher-income households, trade reliably. Office space is primarily professional services (legal, financial, wealth management) aligned with the residential profile. Agricultural land, citrus groves, including the Indian River District citrus that is geographically protected, remains a distinctive asset class in the rural parts of the county.",
   },
   {
     question: "What is Indian River citrus and why does it matter commercially?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services — Indian River County, FL",
+      name: "Commercial Real Estate Services, Indian River County, FL",
       description:
         "Commercial real estate brokerage in Indian River County, Florida. Healthcare, Vero Beach retail, professional office, and Indian River citrus land. Barrett Henry, REMAX Collective.",
       provider: {
@@ -118,7 +118,7 @@ export default function Page() {
       />
       <Hero
         title="Indian River County Commercial Real Estate"
-        subtitle="Vero Beach, Sebastian, and the Treasure Coast — an upscale Florida market with strong healthcare demand, quality retail, and Indian River citrus heritage. Barrett Henry, REMAX Collective."
+        subtitle="Vero Beach, Sebastian, and the Treasure Coast, an upscale Florida market with strong healthcare demand, quality retail, and Indian River citrus heritage. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -127,7 +127,7 @@ export default function Page() {
         <section className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-10 not-prose">
           <h2 className="text-lg font-semibold text-blue-900 mb-2">Quick Answer: What is Indian River County commercial real estate about?</h2>
           <p className="text-blue-800 text-sm leading-relaxed">
-            Indian River County is Vero Beach — a Treasure Coast market defined by an affluent and aging resident base, strong
+            Indian River County is Vero Beach, a Treasure Coast market defined by an affluent and aging resident base, strong
             healthcare demand, quality retail aligned with higher household incomes, and the legendary Indian River citrus heritage.
             It is quieter than St. Lucie County to the south and grows more slowly, but offers demographic quality and market
             stability that rewards patient investors.
@@ -138,7 +138,7 @@ export default function Page() {
           <h2>Indian River County Commercial Real Estate Market Overview</h2>
           <p>
             Indian River County sits on Florida&apos;s Treasure Coast between Brevard County (Space Coast) to the north and
-            St. Lucie County to the south. Vero Beach — the county seat and by far the largest city — has long been known as
+            St. Lucie County to the south. Vero Beach, the county seat and by far the largest city, has long been known as
             one of Florida&apos;s more understated upscale markets: lower profile than Palm Beach, less frenetic than Miami, but
             with a well-established affluent residential base and a quality of life that consistently attracts retirees and
             remote workers seeking quieter coastal Florida.
@@ -166,7 +166,7 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Active Commercial Areas</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Vero Beach — US-1 and Indian River Boulevard Corridors</h3>
+              <h3 className="font-semibold text-gray-800">Vero Beach, US-1 and Indian River Boulevard Corridors</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The primary commercial concentration in Indian River County. Medical office, grocery-anchored retail, professional
                 services, and dining along US-1 and Indian River Boulevard. Vero&apos;s downtown and beachside areas add
@@ -181,7 +181,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-gray-800">Agricultural and Citrus Land — Rural Interior</h3>
+              <h3 className="font-semibold text-gray-800">Agricultural and Citrus Land, Rural Interior</h3>
               <p className="text-gray-700 text-sm mt-1">
                 Indian River District citrus groves and cattle land in the western parts of the county. Greening disease has
                 reduced active grove acreage, but agricultural land values remain supported by long-term holding appeal and
@@ -238,7 +238,7 @@ export default function Page() {
             driver. Cleveland Clinic Indian River Hospital is the major institutional anchor, and its presence has catalyzed
             a surrounding medical office ecosystem. Investors evaluating{" "}
             <Link href="/blog/tampa-bay-medical-office-real-estate-2026">medical office</Link> across Florida should include
-            Indian River County in their analysis — the demographics here are unusually favorable for long-term healthcare
+            Indian River County in their analysis, the demographics here are unusually favorable for long-term healthcare
             demand.
           </p>
 
@@ -277,7 +277,12 @@ export default function Page() {
         </section>
 
         <section>
-          <h2>Frequently Asked Questions: Indian River County Commercial Real Estate</h2>
+          <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Indian River County alongside nearby markets? Compare it with <a href="/markets/brevard" className="text-accent underline">Brevard County</a>, <a href="/markets/volusia" className="text-accent underline">Volusia County</a>, <a href="/markets/lee" className="text-accent underline">Lee County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
+        <h2>Frequently Asked Questions: Indian River County Commercial Real Estate</h2>
           <FAQAccordion items={faqItems} />
         </section>
 
@@ -292,7 +297,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Indian River County?"

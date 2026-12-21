@@ -7,14 +7,14 @@ import RelatedLinks from "@/components/RelatedLinks";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Lafayette County FL Commercial Real Estate | HenCRE",
+  title: "Lafayette County FL Commercial Real Estate",
   description:
-    "Lafayette County is Florida's least populated county -- and a genuine opportunity for agricultural land, timber property, and rural commercial real estate. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Lafayette County is Florida's least populated county, and a genuine opportunity for agricultural land, timber property, and rural commercial real estate. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/lafayette" },
   openGraph: {
     title: "Lafayette County FL Commercial Real Estate | HenCRE",
     description:
-      "Lafayette County is Florida's least populated county -- and a genuine opportunity for agricultural land, timber property, and rural commercial real estate.",
+      "Lafayette County is Florida's least populated county, and a genuine opportunity for agricultural land, timber property, and rural commercial real estate.",
     url: "https://hencre.com/markets/lafayette",
     siteName: "HenCRE",
     type: "article",
@@ -30,12 +30,12 @@ const faqItems = [
   {
     question: "Who buys commercial real estate in Lafayette County?",
     answer:
-      "Buyers typically include larger farming operations seeking acreage expansion, institutional and private timber investors building diversified natural resource portfolios, local business owners seeking affordable owner-user space, and out-of-state investors evaluating rural Florida land as a portfolio component. This isn't institutional urban capital -- it's operators and informed private investors.",
+      "Buyers typically include larger farming operations seeking acreage expansion, institutional and private timber investors building diversified natural resource portfolios, local business owners seeking affordable owner-user space, and out-of-state investors evaluating rural Florida land as a portfolio component. This isn't institutional urban capital, it's operators and informed private investors.",
   },
   {
     question: "What drives commercial real estate demand in Lafayette County?",
     answer:
-      "Agricultural consolidation, timber investment cycles, local business expansion, regional land banking, and conservation and legacy planning are the core demand drivers. Lafayette County's CRE demand is fundamentally different from suburban Florida markets -- it's driven by operational needs and long-term land value, not population growth or retail expansion.",
+      "Agricultural consolidation, timber investment cycles, local business expansion, regional land banking, and conservation and legacy planning are the core demand drivers. Lafayette County's CRE demand is fundamentally different from suburban Florida markets, it's driven by operational needs and long-term land value, not population growth or retail expansion.",
   },
   {
     question: "Is Lafayette County a good place to invest in commercial real estate?",
@@ -64,9 +64,9 @@ const schema = {
       "@type": "Article",
       headline: "Lafayette County FL Commercial Real Estate Market Guide",
       description:
-        "Lafayette County is Florida's least populated county -- and a genuine opportunity for agricultural land, timber property, and rural commercial real estate.",
+        "Lafayette County is Florida's least populated county, and a genuine opportunity for agricultural land, timber property, and rural commercial real estate.",
       datePublished: "2026-07-20",
-      dateModified: "2026-08-11",
+      dateModified: "2026-12-21",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -93,7 +93,7 @@ const relatedLinks = [
   {
     title: "Jefferson County Commercial Real Estate",
     href: "/markets/jefferson",
-    description: "Neighboring Jefferson County -- rural North Florida with Tallahassee proximity.",
+    description: "Neighboring Jefferson County, rural North Florida with Tallahassee proximity.",
   },
   {
     title: "Hamilton County Commercial Real Estate",
@@ -103,7 +103,7 @@ const relatedLinks = [
   {
     title: "Columbia County Commercial Real Estate",
     href: "/markets/columbia",
-    description: "Lake City and Columbia County -- a more active North Florida commercial market.",
+    description: "Lake City and Columbia County, a more active North Florida commercial market.",
   },
   {
     title: "Gilchrist County Commercial Real Estate",
@@ -157,7 +157,7 @@ export default function Page() {
 
       <Hero
         title="Lafayette County FL Commercial Real Estate"
-        subtitle="Florida&apos;s least populated county is a genuine opportunity for agricultural land, timber investment, and rural commercial real estate -- for buyers who understand what drives this unique market."
+        subtitle="Florida&apos;s least populated county is a genuine opportunity for agricultural land, timber investment, and rural commercial real estate, for buyers who understand what drives this unique market."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
@@ -182,7 +182,7 @@ export default function Page() {
             <strong>Mayo Commercial Area:</strong> The primary concentration point for retail, office, and service-related commercial activity. This is where you&apos;ll find local business services, agricultural supply operations, and county-focused commerce.
           </li>
           <li>
-            <strong>Agricultural Land Base:</strong> The largest CRE asset class by far. Working farms, ranch operations, and row crop properties dominate the landscape. These aren&apos;t speculative holdings -- they&apos;re operating businesses with established tenant relationships and revenue streams. See our overview of <a href="/commercial/land-development" className="text-accent underline">land development and agricultural properties</a> across Florida.
+            <strong>Agricultural Land Base:</strong> The largest CRE asset class by far. Working farms, ranch operations, and row crop properties dominate the landscape. These aren&apos;t speculative holdings, they&apos;re operating businesses with established tenant relationships and revenue streams. See our overview of <a href="/commercial/land-development" className="text-accent underline">land development and agricultural properties</a> across Florida.
           </li>
           <li>
             <strong>Timber Property Corridor:</strong> Significant forestland throughout the county represents stable, long-term value. Timber operations have predictable harvest cycles and established management structures.
@@ -198,13 +198,13 @@ export default function Page() {
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li>
-            <strong>Land -- Agricultural:</strong> Productive farmland with operating tenants or owned and operated by sellers. These assets generate income and serve as vehicles for farm operator expansion or consolidation.
+            <strong>Land, Agricultural:</strong> Productive farmland with operating tenants or owned and operated by sellers. These assets generate income and serve as vehicles for farm operator expansion or consolidation.
           </li>
           <li>
-            <strong>Land -- Timber/Forestry:</strong> Managed timber stands with long-term appreciation and income potential. These appeal to investors seeking stable, tax-efficient returns over multi-year holding periods. A <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">1031 exchange</a> is frequently used to move into or out of these assets efficiently.
+            <strong>Land, Timber/Forestry:</strong> Managed timber stands with long-term appreciation and income potential. These appeal to investors seeking stable, tax-efficient returns over multi-year holding periods. A <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">1031 exchange</a> is frequently used to move into or out of these assets efficiently.
           </li>
           <li>
-            <strong>Land -- Development/Speculation:</strong> Raw acreage positioned for future commercial or mixed-use development. Activity here is slower, but investor interest emerges when regional growth patterns shift or infrastructure improvements occur.
+            <strong>Land, Development/Speculation:</strong> Raw acreage positioned for future commercial or mixed-use development. Activity here is slower, but investor interest emerges when regional growth patterns shift or infrastructure improvements occur.
           </li>
           <li>
             <strong>Small Commercial Buildings:</strong> Limited inventory of retail, office, and agricultural service buildings in and around Mayo. These typically house local businesses and are owner-occupied or held by long-term local investors.
@@ -228,7 +228,7 @@ export default function Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">Market Positioning and Why It Matters</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Lafayette County is a Tier 2 referral market for my business, and I treat it that way -- with the same professionalism and expertise I bring to primary markets, but with clarity about its distinct characteristics.
+          Lafayette County is a Tier 2 referral market for my business, and I treat it that way, with the same professionalism and expertise I bring to primary markets, but with clarity about its distinct characteristics.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           If you&apos;re looking for rapid lease-up cycles or tight cap rate compression, look elsewhere. But if you&apos;re an operator seeking to expand your agricultural footprint, an investor evaluating rural land as a portfolio component, or a timber company assessing acquisition opportunities, this market deserves serious attention. Use our <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> and review <a href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">what makes a good commercial investment</a> before approaching any Lafayette County deal.
@@ -242,9 +242,9 @@ export default function Page() {
           <li><strong>Land Transactions:</strong> Buy-sell-exchange advisory for agricultural, timber, and development land. I handle due diligence, market positioning, and negotiation.</li>
           <li><strong>Property Valuations:</strong> Market analysis and appraisal support for land and operating ag/timber properties tied to financing, refinance, or strategic planning.</li>
           <li><strong>Tenant Placement:</strong> For the limited commercial space that turns over, I help identify qualified tenants and structure lease terms.</li>
-          <li><strong>Market Intelligence:</strong> Ongoing insight into local transaction activity, operator needs, and value trends -- essential when market data is sparse.</li>
+          <li><strong>Market Intelligence:</strong> Ongoing insight into local transaction activity, operator needs, and value trends, essential when market data is sparse.</li>
           <li><strong>Investment Consultation:</strong> Advisory for out-of-state or institutional investors evaluating rural Florida land as part of diversified portfolios.</li>
-          <li><strong>Referral Network:</strong> When specialized expertise is needed -- forestry consultants, ag economists, conservation specialists -- I facilitate connections.</li>
+          <li><strong>Referral Network:</strong> When specialized expertise is needed, forestry consultants, ag economists, conservation specialists, I facilitate connections.</li>
         </ul>
 
         <div className="my-10 rounded-lg bg-[#1a1a1a] p-8 text-center text-white">
@@ -255,12 +255,17 @@ export default function Page() {
           </p>
         </div>
 
+        <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Lafayette County alongside nearby markets? Compare it with <a href="/markets/dixie" className="text-accent underline">Dixie County</a>, <a href="/markets/gilchrist" className="text-accent underline">Gilchrist County</a>, <a href="/markets/columbia" className="text-accent underline">Columbia County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
         <h2 className="mt-10 text-2xl font-bold text-black">Frequently Asked Questions</h2>
         <div className="mt-6">
           <FAQAccordion items={faqItems} />
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: August 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Explore More Florida Markets" links={relatedLinks} />

@@ -7,7 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Jefferson County FL Commercial Real Estate | HenCRE",
+  title: "Jefferson County FL Commercial Real Estate",
   description:
     "Commercial real estate guide for Jefferson County, FL. Rural North Florida market between Tallahassee and the Gulf with stable ag, government, and small-business demand. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/jefferson" },
@@ -25,7 +25,7 @@ const faqItems = [
   {
     question: "Is there enough commercial real estate inventory in Jefferson County to justify a search?",
     answer:
-      "Yes, but inventory is limited and moves slowly. The market works best if you have specific needs -- a location requirement, a use type, or an investment profile. Generic shopping doesn't work here; focused intention does. I can tell you quickly whether what you're looking for exists in the county or if you need to expand your geographic search.",
+      "Yes, but inventory is limited and moves slowly. The market works best if you have specific needs, a location requirement, a use type, or an investment profile. Generic shopping doesn't work here; focused intention does. I can tell you quickly whether what you're looking for exists in the county or if you need to expand your geographic search.",
   },
   {
     question: "What's the typical timeline for closing a commercial transaction in Jefferson County?",
@@ -40,7 +40,7 @@ const faqItems = [
   {
     question: "What types of investors are actively buying commercial property in Jefferson County?",
     answer:
-      "Owner-operators looking for affordable space, agricultural investors seeking land and facilities, and small residential investors building rental portfolios. You also see occasional relocating professionals buying small commercial buildings as combined owner-user/investment plays. This isn't institutional capital -- it's individual investors and small business owners making practical decisions.",
+      "Owner-operators looking for affordable space, agricultural investors seeking land and facilities, and small residential investors building rental portfolios. You also see occasional relocating professionals buying small commercial buildings as combined owner-user/investment plays. This isn't institutional capital, it's individual investors and small business owners making practical decisions.",
   },
   {
     question: "Does Barrett Henry represent buyers and sellers in Jefferson County?",
@@ -66,7 +66,7 @@ const schema = {
       description:
         "Commercial real estate guide for Jefferson County, FL. Rural North Florida market between Tallahassee and the Gulf with stable ag, government, and small-business demand.",
       datePublished: "2026-07-20",
-      dateModified: "2026-08-11",
+      dateModified: "2026-12-21",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -93,7 +93,7 @@ const relatedLinks = [
   {
     title: "Leon County Commercial Real Estate",
     href: "/markets/leon",
-    description: "Tallahassee and Leon County -- the major metro immediately east of Jefferson County.",
+    description: "Tallahassee and Leon County, the major metro immediately east of Jefferson County.",
   },
   {
     title: "Gadsden County Commercial Real Estate",
@@ -162,7 +162,7 @@ export default function Page() {
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          Jefferson County sits in a unique position in Northwest Florida -- small, rural, and anchored by Monticello as its county seat. It&apos;s the kind of market where relationships matter more than volume, and where understanding the local economy means understanding agriculture, government services, and the quiet spillover demand from Tallahassee just to the east. I work this territory as a referral market because the opportunities here are real, even if they don&apos;t make headlines.
+          Jefferson County sits in a unique position in Northwest Florida, small, rural, and anchored by Monticello as its county seat. It&apos;s the kind of market where relationships matter more than volume, and where understanding the local economy means understanding agriculture, government services, and the quiet spillover demand from Tallahassee just to the east. I work this territory as a referral market because the opportunities here are real, even if they don&apos;t make headlines.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Market Character &amp; Geography</h2>
@@ -170,10 +170,10 @@ export default function Page() {
           This is rural North Florida at its core. You&apos;re looking at a county with limited commercial inventory, a historic downtown in Monticello that&apos;s slowly finding its footing, and scattered commercial nodes around Lloyd and other smaller communities. The landscape is dominated by agricultural land, pine forests, and low-density development patterns typical of this region.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          What makes Jefferson County interesting to me as a broker isn&apos;t what&apos;s here -- it&apos;s where it sits. You&apos;re positioned between <a href="/markets/leon" className="text-accent underline">Tallahassee&apos;s Leon County</a> sprawl and the Gulf Coast. That proximity creates subtle but real demand: rural residential investors, small business owners looking for affordable lease rates, agricultural operators seeking equipment storage or processing space, and the occasional relocating professional who wants land and quiet.
+          What makes Jefferson County interesting to me as a broker isn&apos;t what&apos;s here, it&apos;s where it sits. You&apos;re positioned between <a href="/markets/leon" className="text-accent underline">Tallahassee&apos;s Leon County</a> sprawl and the Gulf Coast. That proximity creates subtle but real demand: rural residential investors, small business owners looking for affordable lease rates, agricultural operators seeking equipment storage or processing space, and the occasional relocating professional who wants land and quiet.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The county economy rests on three pillars: government employment (many residents work in Tallahassee), agricultural operations, and light tourism tied to proximity to natural areas and coastal destinations. That&apos;s not volatile -- it&apos;s stable and predictable, which matters if you&apos;re considering long-term commercial real estate plays here.
+          The county economy rests on three pillars: government employment (many residents work in Tallahassee), agricultural operations, and light tourism tied to proximity to natural areas and coastal destinations. That&apos;s not volatile, it&apos;s stable and predictable, which matters if you&apos;re considering long-term commercial real estate plays here.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Key Commercial Corridors &amp; Areas</h2>
@@ -184,7 +184,7 @@ export default function Page() {
           <strong>Lloyd Commercial Node:</strong> Lloyd functions as a secondary commercial hub with scattered retail, service establishments, and agricultural-related businesses. Less dense than Monticello but accessible and practical for rural commercial operators.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>US 27/Highway 90 Corridors:</strong> These routes carry through traffic and serve as the primary commercial frontage for the county. You&apos;ll find scattered retail, fuel, food service, and lodging uses along these corridors -- the kind of opportunistic commercial real estate that serves travelers and local needs alike.
+          <strong>US 27/Highway 90 Corridors:</strong> These routes carry through traffic and serve as the primary commercial frontage for the county. You&apos;ll find scattered retail, fuel, food service, and lodging uses along these corridors, the kind of opportunistic commercial real estate that serves travelers and local needs alike.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Agricultural Belt:</strong> The broader county area supports ag-related commercial uses: equipment storage, grain handling, processing facilities, and <a href="/commercial/land-development" className="text-accent underline">land-based operations</a>. This isn&apos;t visible downtown, but it&apos;s significant economic activity and represents real commercial demand that often gets overlooked.
@@ -232,12 +232,17 @@ export default function Page() {
           </p>
         </div>
 
+        <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Jefferson County alongside nearby markets? Compare it with <a href="/markets/leon" className="text-accent underline">Leon County</a>, <a href="/markets/gadsden" className="text-accent underline">Gadsden County</a>, <a href="/markets/hamilton" className="text-accent underline">Hamilton County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
         <h2 className="mt-10 text-2xl font-bold text-black">Frequently Asked Questions</h2>
         <div className="mt-6">
           <FAQAccordion items={faqItems} />
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Explore More Florida Markets" links={relatedLinks} />
@@ -269,7 +274,7 @@ export default function Page() {
 
       <CTASection
         heading="Ready to Talk Jefferson County Commercial Real Estate?"
-        body="If you&apos;re considering a commercial real estate move in Jefferson County -- buying, selling, leasing, or investing -- let&apos;s talk. Call (813) 733-7907 or reach out through hencre.com."
+        body="If you&apos;re considering a commercial real estate move in Jefferson County, buying, selling, leasing, or investing, let&apos;s talk. Call (813) 733-7907 or reach out through hencre.com."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

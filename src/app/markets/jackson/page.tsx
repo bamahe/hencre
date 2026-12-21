@@ -7,7 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
-  title: "Jackson County FL Commercial Real Estate | HenCRE",
+  title: "Jackson County FL Commercial Real Estate",
   description:
     "Expert guide to commercial real estate in Jackson County, FL. I-10 corridor industrial, Marianna retail, and government-anchored investment opportunities from Barrett Henry at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/jackson" },
@@ -35,7 +35,7 @@ const faqItems = [
   {
     question: "How did Hurricane Michael affect Jackson County commercial real estate?",
     answer:
-      "Hurricane Michael materially impacted Jackson County in 2018. Post-storm reconstruction tightened available inventory, created sustained demand for construction services and materials, and strengthened values on undamaged properties. Recovery is ongoing, so some properties remain in transition -- but the market has shown quiet resilience rather than collapse.",
+      "Hurricane Michael materially impacted Jackson County in 2018. Post-storm reconstruction tightened available inventory, created sustained demand for construction services and materials, and strengthened values on undamaged properties. Recovery is ongoing, so some properties remain in transition, but the market has shown quiet resilience rather than collapse.",
   },
   {
     question: "What commercial corridors matter most in Jackson County?",
@@ -66,7 +66,7 @@ const schema = {
       description:
         "Expert guide to commercial real estate in Jackson County, FL. I-10 corridor industrial, Marianna retail, and government-anchored investment opportunities from Barrett Henry at REMAX Collective.",
       datePublished: "2026-07-20",
-      dateModified: "2026-08-11",
+      dateModified: "2026-12-21",
       author: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -93,12 +93,12 @@ const relatedLinks = [
   {
     title: "Calhoun County Commercial Real Estate",
     href: "/markets/calhoun",
-    description: "Commercial real estate in Calhoun County, FL -- Jackson County's neighbor to the south.",
+    description: "Commercial real estate in Calhoun County, FL, Jackson County's neighbor to the south.",
   },
   {
     title: "Bay County Commercial Real Estate",
     href: "/markets/bay",
-    description: "Panama City and Bay County CRE -- another active Panhandle market.",
+    description: "Panama City and Bay County CRE, another active Panhandle market.",
   },
   {
     title: "Holmes County Commercial Real Estate",
@@ -133,7 +133,7 @@ const relatedLinks = [
   {
     title: "NNN Net Lease Properties",
     href: "/commercial/nnn-net-lease",
-    description: "Triple-net investment opportunities statewide -- including stable secondary markets.",
+    description: "Triple-net investment opportunities statewide, including stable secondary markets.",
   },
   {
     title: "What Makes a Good Commercial Investment",
@@ -162,7 +162,7 @@ export default function Page() {
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          Jackson County sits in the heart of Northwest Florida&apos;s Panhandle -- a rural market with distinct economic anchors and genuine recovery momentum. As a Broker Associate with 23+ years navigating Florida&apos;s varied commercial landscapes, I&apos;ve watched this county rebuild post-Hurricane Michael with quiet but measurable resilience. The correctional facilities, I-10 corridor positioning, and emerging retail corridors create real opportunities for investors and occupants willing to understand the local dynamics.
+          Jackson County sits in the heart of Northwest Florida&apos;s Panhandle, a rural market with distinct economic anchors and genuine recovery momentum. As a Broker Associate with 23+ years navigating Florida&apos;s varied commercial landscapes, I&apos;ve watched this county rebuild post-Hurricane Michael with quiet but measurable resilience. The correctional facilities, I-10 corridor positioning, and emerging retail corridors create real opportunities for investors and occupants willing to understand the local dynamics.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Market Fundamentals: What Makes Jackson County Different</h2>
@@ -170,7 +170,7 @@ export default function Page() {
           Jackson County is not Miami, Tampa, or Jacksonville. It&apos;s not meant to be. This is a working market anchored by federal and state correctional facilities that drive stable, long-term occupancy and employment. Marianna, the county seat, serves as the administrative and commercial hub. Graceville and Sneads round out the secondary markets, each with distinct tenant bases and property demands.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Post-Hurricane Michael, the county has focused on steady reconstruction rather than speculative growth. That&apos;s actually good news for investors seeking stability. The market is smaller -- inventory is genuinely limited -- which means available properties command attention from serious buyers and tenants.
+          Post-Hurricane Michael, the county has focused on steady reconstruction rather than speculative growth. That&apos;s actually good news for investors seeking stability. The market is smaller, inventory is genuinely limited, which means available properties command attention from serious buyers and tenants.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Key Commercial Corridors &amp; Asset Types</h2>
@@ -182,7 +182,7 @@ export default function Page() {
 
         <h3 className="mt-8 text-xl font-bold text-black">Marianna Downtown &amp; Central Business District</h3>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Marianna remains the administrative and retail anchor. Downtown commercial real estate -- office, street-level retail, small mixed-use -- centers around the county government presence. Medical services, professional offices, and local retail create steady tenant demand. This is not high-velocity commercial, but it&apos;s predictable and anchored by institutional occupancy.
+          Marianna remains the administrative and retail anchor. Downtown commercial real estate, office, street-level retail, small mixed-use, centers around the county government presence. Medical services, professional offices, and local retail create steady tenant demand. This is not high-velocity commercial, but it&apos;s predictable and anchored by institutional occupancy.
         </p>
 
         <h3 className="mt-8 text-xl font-bold text-black">Secondary Retail &amp; Service Corridors</h3>
@@ -192,7 +192,7 @@ export default function Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Actually Drives Demand in Jackson County</h2>
 
-        <h3 className="mt-8 text-xl font-bold text-black">Correctional Facilities -- The Anchor Tenant</h3>
+        <h3 className="mt-8 text-xl font-bold text-black">Correctional Facilities, The Anchor Tenant</h3>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Federal and state correctional facilities are the economic engine. These aren&apos;t going anywhere. They drive stable, long-term government employment; ancillary service demand for food, logistics, and professional services; consistent housing and retail demand from facility staff and families; and predictable community investment. If you&apos;re evaluating a commercial opportunity in Jackson County, understanding its proximity to facility supply chains and staff needs is critical due diligence.
         </p>
@@ -217,7 +217,7 @@ export default function Page() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">How I Work in Jackson County</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          At REMAX Collective, I serve Jackson County as a referral territory -- which means I partner with local brokers, investors, and occupants to solve real CRE problems. My <a href="/services/investment-sales" className="text-accent underline">investment sales</a> and <a href="/services/tenant-representation" className="text-accent underline">tenant representation</a> services cover the full range of commercial transactions in this market.
+          At REMAX Collective, I serve Jackson County as a referral territory, which means I partner with local brokers, investors, and occupants to solve real CRE problems. My <a href="/services/investment-sales" className="text-accent underline">investment sales</a> and <a href="/services/tenant-representation" className="text-accent underline">tenant representation</a> services cover the full range of commercial transactions in this market.
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Market intelligence.</strong> I understand which corridors are moving, which tenants are actively seeking space, and where institutional demand is strongest.</li>
@@ -235,12 +235,17 @@ export default function Page() {
           </p>
         </div>
 
+        <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Jackson County alongside nearby markets? Compare it with <a href="/markets/calhoun" className="text-accent underline">Calhoun County</a>, <a href="/markets/gadsden" className="text-accent underline">Gadsden County</a>, <a href="/markets/bay" className="text-accent underline">Bay County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
         <h2 className="mt-10 text-2xl font-bold text-black">Frequently Asked Questions</h2>
         <div className="mt-6">
           <FAQAccordion items={faqItems} />
         </div>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </article>
 
       <RelatedLinks heading="Explore More Florida Markets" links={relatedLinks} />
@@ -272,7 +277,7 @@ export default function Page() {
 
       <CTASection
         heading="Ready to Talk Jackson County Commercial Real Estate?"
-        body="Whether you&apos;re leasing, buying, selling, or investing in Jackson County -- Barrett Henry has the experience and Florida network to get it done right. Call (813) 733-7907 to start the conversation."
+        body="Whether you&apos;re leasing, buying, selling, or investing in Jackson County, Barrett Henry has the experience and Florida network to get it done right. Call (813) 733-7907 to start the conversation."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

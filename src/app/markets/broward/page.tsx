@@ -10,7 +10,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Broward County Commercial Real Estate | HenCRE",
+  title: "Broward County Commercial Real Estate",
   description:
     "Expert guide to commercial real estate in Broward County, FL. Office, retail, industrial, and investment opportunities from Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/broward" },
@@ -60,7 +60,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate — Broward County, FL",
+      name: "Commercial Real Estate, Broward County, FL",
       description: "Commercial real estate brokerage services for buyers, sellers, tenants, and landlords in Broward County, Florida.",
       provider: {
         "@type": "Person",
@@ -277,20 +277,25 @@ export default function Page() {
         </section>
 
         <section className="mt-12">
-          <h2 className="text-2xl font-bold text-black">Frequently Asked Questions</h2>
+          <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Broward County alongside nearby markets? Compare it with <a href="/markets/collier" className="text-accent underline">Collier County</a>, <a href="/markets/lee" className="text-accent underline">Lee County</a>, <a href="/markets/hillsborough" className="text-accent underline">Hillsborough County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
+        <h2 className="text-2xl font-bold text-black">Frequently Asked Questions</h2>
           <div className="mt-6">
             <FAQAccordion items={faqs} />
           </div>
         </section>
 
-        <p className="mt-10 text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="mt-10 text-xs text-[#666666]">Last updated: December 2026</p>
       </main>
 
       <RelatedLinks heading="Explore Related Markets &amp; Services" links={relatedLinks} />
 
       <CTASection
         heading="Ready to Talk Commercial Real Estate?"
-        body="Whether you&apos;re leasing, buying, selling, or investing — Barrett Henry has the experience and local knowledge to get it done right."
+        body="Whether you&apos;re leasing, buying, selling, or investing, Barrett Henry has the experience and local knowledge to get it done right."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

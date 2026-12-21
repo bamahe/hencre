@@ -8276,3 +8276,17 @@ All blog posts were already logged, so this batch took the 10 oldest-modified po
 10. `/blog/commercial-property-due-diligence-timeline` - refreshed dateModified and Last updated
 
 Note: Q3 market posts still carry Q3 figures; they need new sourced data, not just a date bump. Next run should target blog pages with real gaps or new market/service pages.
+
+## Batch 102 -- 2026-12-21
+
+**Build:** clean | **Pages improved:** 10 (county market pages with the fewest body links)
+
+Pages: `/markets/jackson`, `/markets/lafayette`, `/markets/bradford`, `/markets/jefferson`, `/markets/broward`, `/markets/holmes`, `/markets/indian-river`, `/markets/hamilton`, `/markets/hardee`, `/markets/hendry`
+
+For each page:
+- Removed duplicated "| HenCRE" from the meta title (layout template already appends the brand, so titles were over 70 chars)
+- Replaced all em/en dashes and " -- " with commas or hyphens
+- Added dateModified 2026-12-21 and "Last updated: December 2026"
+- Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 neighboring county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
+
+Notes: No new market data was added (competitor web research skipped; no unverified claims introduced). Next run: add sourced local data to thin county pages, or build new content.

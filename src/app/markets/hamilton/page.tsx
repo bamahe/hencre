@@ -10,14 +10,14 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Hamilton County Commercial Real Estate | HenCRE",
+  title: "Hamilton County Commercial Real Estate",
   description:
-    "Commercial real estate in Hamilton County, FL — Jasper, White Springs, I-10/I-75 interchange corridor, timber, and agricultural land. Barrett Henry, REMAX Collective.",
+    "Commercial real estate in Hamilton County, FL, Jasper, White Springs, I-10/I-75 interchange corridor, timber, and agricultural land. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/hamilton" },
   openGraph: {
     title: "Hamilton County Commercial Real Estate | HenCRE",
     description:
-      "Commercial real estate in Hamilton County, FL — Jasper, I-10/I-75 corridor, timber, and agricultural land. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Hamilton County, FL, Jasper, I-10/I-75 corridor, timber, and agricultural land. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/hamilton",
     siteName: "HenCRE",
     type: "article",
@@ -28,7 +28,7 @@ const faqItems = [
   {
     question: "What drives commercial real estate demand in Hamilton County?",
     answer:
-      "Hamilton County sits at the crossroads of two major interstates — I-10 and I-75 — which creates ongoing demand for logistics-related facilities, fuel and food service for through traffic, and industrial uses that benefit from dual-interstate access. Timber production and agricultural operations form the county&apos;s economic backbone alongside this highway corridor activity. Jasper, the county seat, provides the small-scale retail and service commercial that serves the local population.",
+      "Hamilton County sits at the crossroads of two major interstates, I-10 and I-75, which creates ongoing demand for logistics-related facilities, fuel and food service for through traffic, and industrial uses that benefit from dual-interstate access. Timber production and agricultural operations form the county&apos;s economic backbone alongside this highway corridor activity. Jasper, the county seat, provides the small-scale retail and service commercial that serves the local population.",
   },
   {
     question: "What property types are most active in Hamilton County?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services — Hamilton County, FL",
+      name: "Commercial Real Estate Services, Hamilton County, FL",
       description:
         "Commercial real estate brokerage in Hamilton County, Florida. Agricultural land, I-10/I-75 corridor industrial, timber, and rural commercial from Barrett Henry, REMAX Collective.",
       provider: {
@@ -138,7 +138,7 @@ export default function Page() {
           <h2>Hamilton County Commercial Real Estate Market Overview</h2>
           <p>
             Hamilton County occupies a distinctive position in north-central Florida: two of the state&apos;s most heavily traveled
-            interstates — I-10 and I-75 — intersect within its boundaries, creating logistics relevance that belies the county&apos;s
+            interstates, I-10 and I-75, intersect within its boundaries, creating logistics relevance that belies the county&apos;s
             small population. The Jennings interchange on I-75 and the overall corridor connectivity have historically attracted
             fuel and hospitality service businesses, and the dual-interstate access makes agricultural and light industrial land
             attractive to operators needing efficient statewide distribution access.
@@ -155,7 +155,7 @@ export default function Page() {
           <p>
             Beyond the interstate corridor, Hamilton County is timber and agricultural country. Pine plantation management,
             cattle operations, and row crop production form the county&apos;s economic foundation. This is authentic rural Florida
-            — a market that rewards operators who understand the pace, the relationships, and the specific demand drivers here.
+           , a market that rewards operators who understand the pace, the relationships, and the specific demand drivers here.
             Compare it to the more developed corridor in <Link href="/markets/columbia">Columbia County</Link> to the south, or the
             agricultural character of <Link href="/markets">Suwannee County</Link> to the west, and you get a sense
             of Hamilton&apos;s place in north Florida&apos;s commercial landscape.
@@ -166,10 +166,10 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Active Commercial Areas</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Jasper — County Seat Commercial Core</h3>
+              <h3 className="font-semibold text-gray-800">Jasper, County Seat Commercial Core</h3>
               <p className="text-gray-700 text-sm mt-1">
                 Small retail, services, and professional office concentrated in Jasper along US-129 and the downtown area. This is
-                the commercial center for Hamilton County&apos;s resident population — necessities-driven demand with modest depth.
+                the commercial center for Hamilton County&apos;s resident population, necessities-driven demand with modest depth.
               </p>
             </div>
             <div>
@@ -234,7 +234,7 @@ export default function Page() {
           <h3>Timber and Agricultural Production</h3>
           <p>
             Pine plantation management, cattle ranching, and row crop production generate steady demand for land, equipment
-            facilities, and agricultural supply operations. Timber is particularly important — Hamilton County contains significant
+            facilities, and agricultural supply operations. Timber is particularly important, Hamilton County contains significant
             commercial timberland, and its management drives both real estate transactions and the local economy. The
             <Link href="/commercial/land-development"> land development</Link> dynamic here is about agricultural value, not
             residential subdivision.
@@ -243,7 +243,7 @@ export default function Page() {
           <h3>Local Population Service Needs</h3>
           <p>
             Hamilton County&apos;s resident population requires basic retail, healthcare access, and professional services. This
-            demand is steady and stable but not deep — the right scale for a local operator, not an investor expecting retail
+            demand is steady and stable but not deep, the right scale for a local operator, not an investor expecting retail
             growth driven by population inflow. Compare the more robust retail demand in <Link href="/markets/columbia">Columbia
             County</Link> or along the <Link href="/markets/duval">Duval County</Link> corridor if scale matters to your underwriting.
           </p>
@@ -255,7 +255,7 @@ export default function Page() {
             Barrett approaches Hamilton County as part of his statewide Florida commercial practice, with 23+ years of experience
             as a Broker Associate at REMAX Collective. He connects agricultural land buyers and sellers, highway corridor investors,
             and timber-related operators with the right properties and qualified counterparties. His approach here is honest
-            assessment — he does not overstate the market and he understands the specific pace and relationship dynamics of
+            assessment, he does not overstate the market and he understands the specific pace and relationship dynamics of
             rural north Florida commercial real estate.
           </p>
           <ul>
@@ -280,7 +280,12 @@ export default function Page() {
         </section>
 
         <section>
-          <h2>Frequently Asked Questions: Hamilton County Commercial Real Estate</h2>
+          <h2 className="mt-10 text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Considering Hamilton County alongside nearby markets? Compare it with <a href="/markets/columbia" className="text-accent underline">Columbia County</a>, <a href="/markets/jefferson" className="text-accent underline">Jefferson County</a>, <a href="/markets/alachua" className="text-accent underline">Alachua County</a>. For deal strategy, see our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background</a>.
+        </p>
+
+        <h2>Frequently Asked Questions: Hamilton County Commercial Real Estate</h2>
           <FAQAccordion items={faqItems} />
         </section>
 
@@ -295,7 +300,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: August 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Hamilton County?"
