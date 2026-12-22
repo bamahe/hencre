@@ -11,18 +11,18 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Charlotte County Market Page
- * Punta Gorda, Port Charlotte, Englewood — SW Florida CRE.
+ * Punta Gorda, Port Charlotte, Englewood, SW Florida CRE.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Commercial Real Estate in Charlotte County, Florida | HenCRE",
+  title: "Commercial Real Estate in Charlotte County, Florida",
   description:
-    "Charlotte County CRE market — US-41 retail, medical office, flex space in Punta Gorda and Port Charlotte. Barrett Henry, REMAX Collective.",
+    "Charlotte County CRE market, US-41 retail, medical office, flex space in Punta Gorda and Port Charlotte. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/charlotte" },
   openGraph: {
-    title: "Commercial Real Estate in Charlotte County, Florida | HenCRE",
+    title: "Commercial Real Estate in Charlotte County, Florida",
     description:
-      "Explore Charlotte County commercial real estate — retail, medical office, and flex space in Punta Gorda, Port Charlotte, and Englewood.",
+      "Explore Charlotte County commercial real estate, retail, medical office, and flex space in Punta Gorda, Port Charlotte, and Englewood.",
     url: "https://hencre.com/markets/charlotte",
   },
 };
@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "Is Charlotte County a good market for medical office investments?",
     answer:
-      "Yes. The retiree demographic is substantial and stable, which drives consistent tenant demand for medical services. Medical office is the strongest asset class here, and it is where you see the most active leasing and sales activity. That does not mean every property works — location and condition matter — but the demand is real and predictable. Medical office in Charlotte County with strong tenant credit typically trades in the 6.5 to 7.5 percent cap rate range.",
+      "Yes. The retiree demographic is substantial and stable, which drives consistent tenant demand for medical services. Medical office is the strongest asset class here, and it is where you see the most active leasing and sales activity. That does not mean every property works, location and condition matter, but the demand is real and predictable. Medical office in Charlotte County with strong tenant credit typically trades in the 6.5 to 7.5 percent cap rate range.",
   },
   {
     question: "What is the difference between Charlotte County and Lee County or Collier County commercial markets?",
@@ -164,7 +164,7 @@ export default function CharlotteMarketPage() {
             <p>
               While my primary practice is in Tampa Bay, I work as a trusted advisor and referral partner
               for serious commercial real estate needs in Charlotte County. I provide market analysis,
-              comparable data, and connections to qualified local specialists — so clients get my
+              comparable data, and connections to qualified local specialists, so clients get my
               perspective on how Charlotte County fits within broader{" "}
               <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">commercial real estate investment</Link>{" "}
               strategy while also having local expertise on the ground.
@@ -209,7 +209,7 @@ export default function CharlotteMarketPage() {
             <p>
               <strong className="text-black">Port Charlotte:</strong> As the larger population center,
               Port Charlotte supports broader retail demand and increasingly attracts service-oriented
-              businesses — everything from healthcare to personal services to quick-service restaurants.
+              businesses, everything from healthcare to personal services to quick-service restaurants.
               Grocery-anchored centers and neighborhood retail perform consistently here.
             </p>
             <p>
@@ -238,7 +238,7 @@ export default function CharlotteMarketPage() {
             </p>
             <p>
               <strong className="text-black">Neighborhood Retail and Service Space:</strong> Retail
-              real estate in Charlotte County is not about big-box anchors or regional centers — it is
+              real estate in Charlotte County is not about big-box anchors or regional centers, it is
               about neighborhood convenience, and that is a genuine strength. Grocery-anchored centers,
               small strip retail, and inline service space see steady demand from both local operators
               and regional chains looking to serve the residential base. See available{" "}
@@ -281,10 +281,10 @@ export default function CharlotteMarketPage() {
               <Link href="/services/investment-sales" className="text-accent underline">investors</Link>,
               you are entering a market with clear demand drivers and less cyclical pressure than larger
               metros. Cap rates in Charlotte County generally run higher than equivalent assets in Sarasota
-              or Lee County, reflecting the smaller investor pool — which means better yield for disciplined buyers.
+              or Lee County, reflecting the smaller investor pool, which means better yield for disciplined buyers.
             </p>
             <p>
-              The post-Ian period also means you are looking at newer, upgraded inventory in many cases —
+              The post-Ian period also means you are looking at newer, upgraded inventory in many cases ,
               construction that is recent, code-compliant, and built for current tenant needs. Understanding{" "}
               <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">what a cap rate means</Link>{" "}
               in the context of this specific market is the starting point for any serious analysis.
@@ -328,10 +328,16 @@ export default function CharlotteMarketPage() {
       </section>
 
       {/* ---- FAQ ---- */}
+<section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Charlotte County with nearby markets? See <a href="/markets/lee" className="text-accent underline">Lee County</a>, <a href="/markets/sarasota" className="text-accent underline">Sarasota County</a>, <a href="/markets/desoto" className="text-accent underline">DeSoto County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Charlotte County CRE — Frequently Asked Questions
+            Charlotte County CRE, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>
@@ -347,7 +353,7 @@ export default function CharlotteMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

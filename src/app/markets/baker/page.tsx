@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Baker County Commercial Real Estate | HenCRE",
+  title: "Baker County Commercial Real Estate",
   description:
     "Baker County, FL CRE: Macclenny, I-10 and US-90 corridor, agricultural land, light industrial, and rural commercial opportunities. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/baker" },
   openGraph: {
-    title: "Baker County Commercial Real Estate | HenCRE",
+    title: "Baker County Commercial Real Estate",
     description:
       "Rural North Florida market with agricultural land, light industrial, and I-10 corridor commercial opportunities in Macclenny and Glen St. Mary.",
     url: "https://hencre.com/markets/baker",
@@ -41,7 +41,7 @@ const faqItems = [
   {
     question: "How active is the commercial real estate market in Baker County?",
     answer:
-      "It is modest but steady. Turnover is low — properties stay in the same hands for years. When deals do move, they are typically between serious operators, not speculators. This creates a different transaction dynamic: longer due diligence, more practical negotiation, fewer financing complications. Deal flow is lower velocity than Duval or Clay counties, but fundamentals are sound for the right buyer.",
+      "It is modest but steady. Turnover is low, properties stay in the same hands for years. When deals do move, they are typically between serious operators, not speculators. This creates a different transaction dynamic: longer due diligence, more practical negotiation, fewer financing complications. Deal flow is lower velocity than Duval or Clay counties, but fundamentals are sound for the right buyer.",
   },
   {
     question: "Does Barrett Henry handle commercial real estate transactions in Baker County?",
@@ -122,7 +122,7 @@ export default function BakerPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-black">Baker County CRE Market Overview</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Baker County sits in Northeast Florida as a rural market with real fundamentals. It is not a primary investment corridor — it is a secondary market with specific, practical uses. Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Baker County because there is genuine opportunity for the right buyer or tenant, and the land economics are compelling for rural agricultural, light industrial, and neighborhood retail operators.
+          Baker County sits in Northeast Florida as a rural market with real fundamentals. It is not a primary investment corridor, it is a secondary market with specific, practical uses. Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Baker County because there is genuine opportunity for the right buyer or tenant, and the land economics are compelling for rural agricultural, light industrial, and neighborhood retail operators.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           This county is not where you go to buy a Class A office tower. It is where you go to acquire <Link href="/commercial/land-development" className="text-accent underline">commercial land</Link> at favorable pricing, establish agricultural operations, or serve the communities of Macclenny and Glen St. Mary without the overhead of higher-cost markets. That has real value for operators who understand it.
@@ -138,7 +138,7 @@ export default function BakerPage() {
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-black">Macclenny — County Seat</h3>
+            <h3 className="text-lg font-semibold text-black">Macclenny, County Seat</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
               Downtown Macclenny functions as the service hub for Baker County. Agricultural supply dealers, local equipment services, and essential <Link href="/commercial/retail-space" className="text-accent underline">retail</Link> cluster here. It is a stable, necessary commercial market that serves farming operations and residents who need local services without driving to Jacksonville.
             </p>
@@ -146,7 +146,7 @@ export default function BakerPage() {
           <div>
             <h3 className="text-lg font-semibold text-black">Jacksonville Metro Spillover Zone</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              As Jacksonville-area land costs climb in closer-in Duval County, operators seeking raw acreage, warehouse space, or agricultural support services increasingly look to Baker County. This is a gradual trend, not a dramatic shift — but savvy operators are seeing value here before closer-in markets do. For comparison, see how the <Link href="/markets/clay" className="text-accent underline">Clay County market</Link> and <Link href="/markets/columbia" className="text-accent underline">Columbia County market</Link> serve similar roles in their respective corridors.
+              As Jacksonville-area land costs climb in closer-in Duval County, operators seeking raw acreage, warehouse space, or agricultural support services increasingly look to Baker County. This is a gradual trend, not a dramatic shift, but savvy operators are seeing value here before closer-in markets do. For comparison, see how the <Link href="/markets/clay" className="text-accent underline">Clay County market</Link> and <Link href="/markets/columbia" className="text-accent underline">Columbia County market</Link> serve similar roles in their respective corridors.
             </p>
           </div>
         </div>
@@ -178,7 +178,7 @@ export default function BakerPage() {
           <div>
             <h3 className="text-lg font-semibold text-black">Neighborhood Retail</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              Small-format retail serving local demand — gas, food, convenience items. These properties typically cluster along US-90 and in Macclenny proper. They are necessity retail, not destination retail. But they lease and perform because people live here and need services. <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">Understanding the lease structure</Link> before acquiring or leasing these properties is essential.
+              Small-format retail serving local demand, gas, food, convenience items. These properties typically cluster along US-90 and in Macclenny proper. They are necessity retail, not destination retail. But they lease and perform because people live here and need services. <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">Understanding the lease structure</Link> before acquiring or leasing these properties is essential.
             </p>
           </div>
           <div>
@@ -197,10 +197,10 @@ export default function BakerPage() {
 
         <h2 className="mt-12 text-2xl font-bold text-black">The Realistic Assessment</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Baker County is not flashy. There is no Class A office park, no major corporate relocation, no development boom on the horizon. What is here is functional, rural, and economical. If that matches what you need — affordable land, highway access, agricultural infrastructure — the county offers real value at a price point that does not exist in Tampa Bay or South Florida.
+          Baker County is not flashy. There is no Class A office park, no major corporate relocation, no development boom on the horizon. What is here is functional, rural, and economical. If that matches what you need, affordable land, highway access, agricultural infrastructure, the county offers real value at a price point that does not exist in Tampa Bay or South Florida.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Before committing to any acquisition, use the <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link> to evaluate yield expectations, and review our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial due diligence timeline</Link> to understand what to check before closing. Florida&apos;s insurance environment also affects rural commercial properties — our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis</Link> is worth reading before underwriting any acquisition.
+          Before committing to any acquisition, use the <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link> to evaluate yield expectations, and review our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial due diligence timeline</Link> to understand what to check before closing. Florida&apos;s insurance environment also affects rural commercial properties, our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis</Link> is worth reading before underwriting any acquisition.
         </p>
       </section>
 
@@ -219,6 +219,12 @@ export default function BakerPage() {
         </div>
       </section>
 
+<section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Baker County with nearby markets? See <a href="/markets/duval" className="text-accent underline">Duval County</a>, <a href="/markets/columbia" className="text-accent underline">Columbia County</a>, <a href="/markets/clay" className="text-accent underline">Clay County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="mb-6 text-2xl font-bold text-black">Baker County CRE: Frequently Asked Questions</h2>
         <FAQAccordion items={faqItems} />
@@ -227,7 +233,7 @@ export default function BakerPage() {
       <RelatedLinks heading="Explore Related Markets and Resources" links={relatedLinks} />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
 
       <CTASection

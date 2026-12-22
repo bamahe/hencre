@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Hernando County Commercial Real Estate | HenCRE",
+  title: "Hernando County Commercial Real Estate",
   description:
     "Hernando County CRE market: Spring Hill retail, Suncoast Parkway corridor, Brooksville industrial, medical office growth. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/hernando" },
   openGraph: {
-    title: "Hernando County Commercial Real Estate | HenCRE",
+    title: "Hernando County Commercial Real Estate",
     description:
       "Explore Spring Hill and Brooksville commercial real estate: a growing suburban market along the Suncoast Parkway with retail, medical, and industrial opportunities.",
     url: "https://hencre.com/markets/hernando",
@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "What commercial property types are active in Hernando County?",
     answer:
-      "Retail is the most active property type, concentrated along US-19 in Spring Hill and at Suncoast Parkway interchanges. Medical office is expanding as hospital systems and specialty providers open satellite facilities. Light industrial and flex space is in demand in Brooksville and along US-41. Commercial land — both entitled and pre-entitled — is one of the most traded asset types as developers position for future growth.",
+      "Retail is the most active property type, concentrated along US-19 in Spring Hill and at Suncoast Parkway interchanges. Medical office is expanding as hospital systems and specialty providers open satellite facilities. Light industrial and flex space is in demand in Brooksville and along US-41. Commercial land, both entitled and pre-entitled, is one of the most traded asset types as developers position for future growth.",
   },
   {
     question: "What CRE services does Barrett Henry offer in Hernando County?",
@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "How does Hernando County compare to neighboring Pasco and Citrus counties for CRE investment?",
     answer:
-      "Hernando sits between the more developed Pasco County market to the south and the nature-tourism-driven Citrus County market to the north. Pasco offers higher population density and more established commercial corridors, while Citrus offers waterfront and recreational-related opportunities. Hernando's sweet spot is affordable land and retail-medical growth tied to residential in-migration — making it attractive for investors willing to buy ahead of the next development wave.",
+      "Hernando sits between the more developed Pasco County market to the south and the nature-tourism-driven Citrus County market to the north. Pasco offers higher population density and more established commercial corridors, while Citrus offers waterfront and recreational-related opportunities. Hernando's sweet spot is affordable land and retail-medical growth tied to residential in-migration, making it attractive for investors willing to buy ahead of the next development wave.",
   },
   {
     question: "What cap rates can investors expect for commercial properties in Hernando County?",
@@ -110,7 +110,7 @@ export default function HernandoMarketPage() {
 
       <Hero
         title="Hernando County Commercial Real Estate"
-        subtitle="Spring Hill and Brooksville are growing fast — and the Suncoast Parkway is creating new commercial nodes that did not exist five years ago."
+        subtitle="Spring Hill and Brooksville are growing fast, and the Suncoast Parkway is creating new commercial nodes that did not exist five years ago."
         ctaText="Discuss Your CRE Goals"
         ctaHref="#lead-form"
       />
@@ -138,7 +138,7 @@ export default function HernandoMarketPage() {
               <Link href="/markets/hillsborough" className="text-accent underline">Tampa</Link>{" "}
               and north toward{" "}
               <Link href="/markets/citrus" className="text-accent underline">Citrus County</Link>.
-              Each interchange along the parkway has become a development target — commercial land
+              Each interchange along the parkway has become a development target, commercial land
               near these interchanges is among the most actively traded in the county.
             </p>
             <p>
@@ -187,7 +187,7 @@ export default function HernandoMarketPage() {
             </p>
             <p>
               <strong className="text-black">Suncoast Parkway Interchanges:</strong> Each
-              interchange — at SR 50 (Cortez Boulevard), Spring Hill Drive, and points north —
+              interchange, at SR 50 (Cortez Boulevard), Spring Hill Drive, and points north ,
               is developing into a commercial hub. Early-stage development includes gas stations,
               convenience stores, and fast-food restaurants, with larger retail and medical
               projects in the pipeline. This corridor mirrors the early development pattern
@@ -329,7 +329,7 @@ export default function HernandoMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Hernando County CRE — Frequently Asked Questions
+            Hernando County CRE, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>
@@ -339,14 +339,20 @@ export default function HernandoMarketPage() {
 
       <CTASection
         heading="Looking at Hernando County for CRE?"
-        body="Barrett can help you capitalize on this growing market — from Suncoast Parkway land to Spring Hill retail space. Call (813) 733-7907."
+        body="Barrett can help you capitalize on this growing market, from Suncoast Parkway land to Spring Hill retail space. Call (813) 733-7907."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
 
+<section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Hernando County with nearby markets? See <a href="/markets/pasco" className="text-accent underline">Pasco County</a>, <a href="/markets/citrus" className="text-accent underline">Citrus County</a>, <a href="/markets/hillsborough" className="text-accent underline">Hillsborough County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: August 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
     </>
   );

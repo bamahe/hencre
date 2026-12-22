@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Bay County Commercial Real Estate | HenCRE",
+  title: "Bay County Commercial Real Estate",
   description:
     "Panama City and Bay County CRE: Tyndall AFB expansion, beach tourism corridor, post-Hurricane Michael recovery, and Gulf Coast commercial opportunities. Call Barrett Henry (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/bay" },
   openGraph: {
-    title: "Bay County Commercial Real Estate | HenCRE",
+    title: "Bay County Commercial Real Estate",
     description:
       "Northwest Florida CRE market: Tyndall Air Force Base expansion, Panama City Beach tourism, industrial and flex demand, and post-Michael reconstruction activity.",
     url: "https://hencre.com/markets/bay",
@@ -31,7 +31,7 @@ const faqItems = [
   {
     question: "How does the Tyndall Air Force Base expansion affect Bay County CRE?",
     answer:
-      "The Tyndall expansion is a direct commercial catalyst. Defense contractors are actively leasing industrial and flex space. Workforce housing demand is real. Commercial activity in Lynn Haven and Callaway, near the base, has accelerated. If you are evaluating industrial, flex, or workforce-housing-related retail near the base area, the expansion is the primary demand driver and it is ongoing — not theoretical.",
+      "The Tyndall expansion is a direct commercial catalyst. Defense contractors are actively leasing industrial and flex space. Workforce housing demand is real. Commercial activity in Lynn Haven and Callaway, near the base, has accelerated. If you are evaluating industrial, flex, or workforce-housing-related retail near the base area, the expansion is the primary demand driver and it is ongoing, not theoretical.",
   },
   {
     question: "What commercial property types are performing best in Bay County?",
@@ -41,12 +41,12 @@ const faqItems = [
   {
     question: "Is Hurricane Michael recovery still affecting Bay County commercial real estate?",
     answer:
-      "Yes, and it is still generating opportunity. New construction across all commercial asset classes continues. Infrastructure improvements, property repositioning, and redevelopment activity remain active. This is a multi-year rebuild cycle — not a short-term story. Investors who entered during or after Michael's aftermath have generally seen meaningful appreciation as reconstruction capital continues to flow into the market.",
+      "Yes, and it is still generating opportunity. New construction across all commercial asset classes continues. Infrastructure improvements, property repositioning, and redevelopment activity remain active. This is a multi-year rebuild cycle, not a short-term story. Investors who entered during or after Michael's aftermath have generally seen meaningful appreciation as reconstruction capital continues to flow into the market.",
   },
   {
     question: "Does Barrett Henry handle commercial real estate transactions in Bay County?",
     answer:
-      "Yes. Bay County is part of Barrett's referral territory within his statewide Florida practice. He represents buyers, sellers, investors, and occupants on Bay County CRE transactions — from industrial and flex acquisitions near Tyndall to beach-adjacent retail and hospitality properties. With 23+ years of real estate experience as a Broker Associate at REMAX Collective, Barrett provides direct market insight and broker expertise. Call (813) 733-7907 to start a real conversation.",
+      "Yes. Bay County is part of Barrett's referral territory within his statewide Florida practice. He represents buyers, sellers, investors, and occupants on Bay County CRE transactions, from industrial and flex acquisitions near Tyndall to beach-adjacent retail and hospitality properties. With 23+ years of real estate experience as a Broker Associate at REMAX Collective, Barrett provides direct market insight and broker expertise. Call (813) 733-7907 to start a real conversation.",
   },
 ];
 
@@ -122,10 +122,10 @@ export default function BayPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-black">Bay County CRE Market Overview</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Bay County is not a minor-league market — it is a tier-2 player with genuine structural demand drivers. Panama City, Panama City Beach, Lynn Haven, and Callaway form one of Northwest Florida&apos;s most dynamic commercial markets. Tyndall Air Force Base expansion, post-Hurricane Michael reconstruction still generating activity, and a tourism and hospitality corridor anchored by Panama City Beach collectively create a market that rewards investors who understand secondary markets with real fundamentals.
+          Bay County is not a minor-league market, it is a tier-2 player with genuine structural demand drivers. Panama City, Panama City Beach, Lynn Haven, and Callaway form one of Northwest Florida&apos;s most dynamic commercial markets. Tyndall Air Force Base expansion, post-Hurricane Michael reconstruction still generating activity, and a tourism and hospitality corridor anchored by Panama City Beach collectively create a market that rewards investors who understand secondary markets with real fundamentals.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Bay County as referral territory. He understands the Tyndall dynamic, the beach tourism market, and the post-Michael reconstruction landscape — and can connect buyers, sellers, and occupants with opportunities that generic market reports miss.
+          Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Bay County as referral territory. He understands the Tyndall dynamic, the beach tourism market, and the post-Michael reconstruction landscape, and can connect buyers, sellers, and occupants with opportunities that generic market reports miss.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">Key Commercial Corridors and Submarkets</h2>
@@ -134,7 +134,7 @@ export default function BayPage() {
           <div>
             <h3 className="text-lg font-semibold text-black">Panama City Beach Tourism Corridor</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              This is the market&apos;s revenue engine. The hospitality sector — hotels, resorts, vacation rental platforms — drives consistent demand for <Link href="/commercial/retail-space" className="text-accent underline">retail</Link>, restaurant space, and ancillary services. Beach-adjacent retail and dining remain resilient and competitive, with seasonal demand patterns that experienced landlords and investors know how to underwrite.
+              This is the market&apos;s revenue engine. The hospitality sector, hotels, resorts, vacation rental platforms, drives consistent demand for <Link href="/commercial/retail-space" className="text-accent underline">retail</Link>, restaurant space, and ancillary services. Beach-adjacent retail and dining remain resilient and competitive, with seasonal demand patterns that experienced landlords and investors know how to underwrite.
             </p>
           </div>
           <div>
@@ -144,9 +144,9 @@ export default function BayPage() {
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-black">Tyndall Air Force Base Corridor — Lynn Haven and Callaway</h3>
+            <h3 className="text-lg font-semibold text-black">Tyndall Air Force Base Corridor, Lynn Haven and Callaway</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              This is the Bay County wildcard. The base expansion has already triggered demand for defense contractor spaces, <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial and flex properties</Link>, and workforce housing. Surrounding municipalities — Lynn Haven and Callaway — are experiencing spillover commercial activity. For investors focused on government contractors or industrial tenancy, this corridor is one of the best emerging opportunities in Northwest Florida.
+              This is the Bay County wildcard. The base expansion has already triggered demand for defense contractor spaces, <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial and flex properties</Link>, and workforce housing. Surrounding municipalities, Lynn Haven and Callaway, are experiencing spillover commercial activity. For investors focused on government contractors or industrial tenancy, this corridor is one of the best emerging opportunities in Northwest Florida.
             </p>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function BayPage() {
           <div>
             <h3 className="text-lg font-semibold text-black">Retail</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              Experiential and restaurant-driven <Link href="/commercial/retail-space" className="text-accent underline">retail</Link> near the beach performs better than traditional strip retail. Value-oriented and service-driven tenants — hair, nails, quick service, medical — stay busy. Understanding CAM charges before leasing is essential; our <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">tenant&apos;s guide to CAM</Link> walks through what to expect.
+              Experiential and restaurant-driven <Link href="/commercial/retail-space" className="text-accent underline">retail</Link> near the beach performs better than traditional strip retail. Value-oriented and service-driven tenants, hair, nails, quick service, medical, stay busy. Understanding CAM charges before leasing is essential; our <Link href="/blog/understanding-cam-charges-tenants-guide" className="text-accent underline">tenant&apos;s guide to CAM</Link> walks through what to expect.
             </p>
           </div>
           <div>
@@ -206,10 +206,10 @@ export default function BayPage() {
           Bay County operates in the sweet spot: real, measurable demand drivers (Tyndall, tourism, reconstruction) without the supply constraints and valuation compression of tier-1 markets. You are not fighting for scraps in a saturated market. For investors seeking secondary-market exposure with actual fundamentals, Bay County is worth the conversation.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The market also offers pricing flexibility. You will find opportunities that do not exist in Tampa or Jacksonville — both in acquisition and in operating economics. For occupants, the cost of occupancy is genuinely lower. Use the <Link href="/calculators/roi" className="text-accent underline">ROI calculator</Link> to model your returns and the <Link href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</Link> to understand your debt service before submitting an offer.
+          The market also offers pricing flexibility. You will find opportunities that do not exist in Tampa or Jacksonville, both in acquisition and in operating economics. For occupants, the cost of occupancy is genuinely lower. Use the <Link href="/calculators/roi" className="text-accent underline">ROI calculator</Link> to model your returns and the <Link href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</Link> to understand your debt service before submitting an offer.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Before committing to any Bay County acquisition, review our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial due diligence timeline</Link> and our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis</Link> — insurance costs in Gulf Coast markets have risen sharply and must be underwritten carefully. Our <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">guide to evaluating commercial investments</Link> provides the full framework for comparing Bay County opportunities against other Florida markets.
+          Before committing to any Bay County acquisition, review our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial due diligence timeline</Link> and our post on <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">Florida&apos;s insurance crisis</Link>, insurance costs in Gulf Coast markets have risen sharply and must be underwritten carefully. Our <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">guide to evaluating commercial investments</Link> provides the full framework for comparing Bay County opportunities against other Florida markets.
         </p>
       </section>
 
@@ -220,7 +220,7 @@ export default function BayPage() {
         <div className="mx-auto max-w-2xl">
           <h2 className="text-2xl font-bold text-black">Inquire About Bay County CRE</h2>
           <p className="mt-2 text-[#666666]">
-            Barrett Henry works Bay County transactions strategically and deliberately. Call <strong>(813) 733-7907</strong> or send a message below for direct market insight — no generic pitches, no wasted time.
+            Barrett Henry works Bay County transactions strategically and deliberately. Call <strong>(813) 733-7907</strong> or send a message below for direct market insight, no generic pitches, no wasted time.
           </p>
           <div className="mt-8">
             <LeadForm />
@@ -228,6 +228,12 @@ export default function BayPage() {
         </div>
       </section>
 
+<section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Bay County with nearby markets? See <a href="/markets/calhoun" className="text-accent underline">Calhoun County</a>, <a href="/markets/gulf" className="text-accent underline">Gulf County</a>, <a href="/markets/jackson" className="text-accent underline">Jackson County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="mb-6 text-2xl font-bold text-black">Bay County CRE: Frequently Asked Questions</h2>
         <FAQAccordion items={faqItems} />
@@ -236,12 +242,12 @@ export default function BayPage() {
       <RelatedLinks heading="Explore Related Markets and Resources" links={relatedLinks} />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
 
       <CTASection
         heading="Bay County CRE: Let&apos;s Talk"
-        body="If you are considering a Bay County transaction — whether investing, expanding, or repositioning — Barrett Henry at REMAX Collective is ready to have a real conversation. With 23+ years of Florida CRE experience, he brings market intelligence that generic brokers cannot. Call (813) 733-7907 today."
+        body="If you are considering a Bay County transaction, whether investing, expanding, or repositioning, Barrett Henry at REMAX Collective is ready to have a real conversation. With 23+ years of Florida CRE experience, he brings market intelligence that generic brokers cannot. Call (813) 733-7907 today."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />

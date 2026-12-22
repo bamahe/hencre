@@ -8290,3 +8290,17 @@ For each page:
 - Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 neighboring county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
 
 Notes: No new market data was added (competitor web research skipped; no unverified claims introduced). Next run: add sourced local data to thin county pages, or build new content.
+
+## Batch 103 -- 2026-12-22
+
+**Build:** clean | **Pages improved:** 10 (county market pages that still had em/en dashes)
+
+Pages: `/markets/citrus`, `/markets/glades`, `/markets/gilchrist`, `/markets/alachua`, `/markets/bay`, `/markets/clay`, `/markets/charlotte`, `/markets/highlands`, `/markets/baker`, `/markets/hernando`
+
+For each page:
+- Replaced all em/en dashes with commas, colons or hyphens
+- Removed duplicated "| HenCRE" from meta titles where present (layout template appends the brand)
+- Updated "Last updated" to December 2026
+- Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 neighboring county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
+
+Notes: No new market data added (no unverified claims introduced). Remaining dash cleanup: calhoun, hillsborough, pasco, pinellas, polk. Next run: those five, then add sourced local data to thin county pages.
