@@ -10,14 +10,14 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Gulf County Commercial Real Estate | HenCRE",
+  title: "Gulf County Commercial Real Estate",
   description:
-    "Commercial real estate in Gulf County, FL -- Port St. Joe, Wewahitchka, post-hurricane rebuilding, boutique hospitality, and ground-up small commercial. Barrett Henry, REMAX Collective.",
+    "Commercial real estate in Gulf County, FL, Port St. Joe, Wewahitchka, post-hurricane rebuilding, boutique hospitality, and ground-up small commercial. Barrett Henry, REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/gulf" },
   openGraph: {
-    title: "Gulf County Commercial Real Estate | HenCRE",
+    title: "Gulf County Commercial Real Estate",
     description:
-      "Commercial real estate in Gulf County, FL -- Port St. Joe, hospitality development, and ground-up small commercial. Barrett Henry, REMAX Collective.",
+      "Commercial real estate in Gulf County, FL, Port St. Joe, hospitality development, and ground-up small commercial. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/gulf",
     siteName: "HenCRE",
     type: "article",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Gulf County, FL",
+      name: "Commercial Real Estate Services, Gulf County, FL",
       description:
         "Commercial real estate brokerage in Gulf County, Florida. Boutique hospitality, small retail, ground-up commercial, and land in Port St. Joe and Wewahitchka from Barrett Henry, REMAX Collective.",
       provider: {
@@ -99,7 +99,7 @@ const relatedLinks = [
   { href: "/services/investment-sales", title: "Investment Property Sales", description: "Barrett Henry&apos;s approach to representing buyers and sellers of income-producing Florida commercial property." },
   { href: "/commercial/land-development", title: "Land Development", description: "Evaluating raw land and development opportunity across Florida&apos;s coastal and rural markets." },
   { href: "/markets", title: "All Florida Markets", description: "Browse Barrett Henry&apos;s coverage of all 67 Florida counties." },
-  { href: "/markets/escambia", title: "Escambia County Commercial Real Estate", description: "Pensacola metro -- the largest commercial market in the Florida Panhandle." },
+  { href: "/markets/escambia", title: "Escambia County Commercial Real Estate", description: "Pensacola metro, the largest commercial market in the Florida Panhandle." },
   { href: "/markets/gadsden", title: "Gadsden County Commercial Real Estate", description: "Capital-region spillover, I-10 logistics, and adaptive reuse opportunity near Tallahassee." },
   { href: "/commercial/retail-space", title: "Retail Space in Florida", description: "Commercial retail strategy for coastal and rural Florida markets." },
   { href: "/blog/florida-1031-exchange-what-investors-need-to-know", title: "1031 Exchange in Florida", description: "How Florida commercial investors can defer capital gains and reposition into coastal or rural assets." },
@@ -130,7 +130,7 @@ export default function Page() {
             Gulf County is a small, post-hurricane-recovery coastal Panhandle market anchored by Port St. Joe and Wewahitchka.
             Commercial real estate here is about boutique hospitality, small-format retail serving residents and eco-tourism visitors,
             and ground-up small commercial in a market where tight inventory rewards developers who understand the pace and scale.
-            This is not an institutional market -- it is a patient investor and operator market with a genuine coastal identity.
+            This is not an institutional market, it is a patient investor and operator market with a genuine coastal identity.
           </p>
         </section>
 
@@ -141,7 +141,7 @@ export default function Page() {
             that once made Port St. Joe one of Florida&apos;s busiest ports. The commercial market today reflects the county&apos;s
             small size, its ongoing recovery from Hurricane Michael (2018), and the growing appeal of its coastal character to
             both visitors and relocating residents. Port St. Joe has emerged as one of the Panhandle&apos;s more interesting
-            boutique development markets -- modest in scale but genuine in its identity and demand drivers.
+            boutique development markets, modest in scale but genuine in its identity and demand drivers.
           </p>
           <div className="my-6 rounded-lg overflow-hidden">
             <Image
@@ -154,7 +154,7 @@ export default function Page() {
           </div>
           <p>
             Wewahitchka, the county&apos;s secondary community, is known for its Dead Lakes recreational area and tupelo honey
-            production -- a distinctive agricultural product with regional recognition. The commercial base there is smaller and
+            production, a distinctive agricultural product with regional recognition. The commercial base there is smaller and
             more necessity-driven than Port St. Joe. For statewide context on how Gulf County fits into the broader northwest
             Florida CRE landscape, compare it to <Link href="/markets/franklin">Franklin County</Link> (Apalachicola) to the east
             and <Link href="/markets/bay">Bay County</Link> (Panama City) to the west.
@@ -165,7 +165,7 @@ export default function Page() {
           <h2 className="text-xl font-bold text-gray-900 mb-4">Active Commercial Areas</h2>
           <div className="space-y-4">
             <div>
-              <h3 className="font-semibold text-gray-800">Port St. Joe -- Downtown and Highway 98 Corridor</h3>
+              <h3 className="font-semibold text-gray-800">Port St. Joe, Downtown and Highway 98 Corridor</h3>
               <p className="text-gray-700 text-sm mt-1">
                 The primary commercial hub. Historic downtown Port St. Joe is seeing boutique retail, restaurant, and hospitality
                 development as the area&apos;s coastal character draws visitors and relocating buyers. Highway 98 carries the primary
@@ -181,7 +181,7 @@ export default function Page() {
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-gray-800">Wewahitchka -- Local Service Commercial</h3>
+              <h3 className="font-semibold text-gray-800">Wewahitchka, Local Service Commercial</h3>
               <p className="text-gray-700 text-sm mt-1">
                 Small retail, professional services, and necessity-driven commercial serving the permanent resident population.
                 Modest scale with stable, locally-rooted demand. The Dead Lakes recreational area adds modest tourism activity.
@@ -224,10 +224,10 @@ export default function Page() {
 
           <h3>Eco-Tourism and Coastal Recreation</h3>
           <p>
-            St. Joseph Bay and the surrounding state parks draw significant recreational traffic -- kayaking, scalloping,
+            St. Joseph Bay and the surrounding state parks draw significant recreational traffic, kayaking, scalloping,
             birding, and Gulf-front beach activity. The bay is one of Florida&apos;s cleanest and most ecologically active bodies
-            of water. Tourism-oriented commercial development that serves this visitor base -- hospitality, dining, outfitter
-            shops, and experience retail -- has the most active demand. For investors evaluating <Link href="/commercial/land-development">land development</Link> in
+            of water. Tourism-oriented commercial development that serves this visitor base, hospitality, dining, outfitter
+            shops, and experience retail, has the most active demand. For investors evaluating <Link href="/commercial/land-development">land development</Link> in
             Florida coastal markets, Gulf County&apos;s recreational assets create a specific context worth understanding.
           </p>
 
@@ -243,8 +243,8 @@ export default function Page() {
           <h3>Relocating Residents and Growing Permanent Base</h3>
           <p>
             Gulf County&apos;s affordability relative to developed Florida coastal markets has attracted buyers from higher-cost areas
-            seeking a quieter coastal lifestyle. That permanent population growth -- modest by Tampa Bay or South Florida standards,
-            but meaningful in a small county -- is building a base of everyday retail and professional service demand that supplements
+            seeking a quieter coastal lifestyle. That permanent population growth, modest by Tampa Bay or South Florida standards,
+            but meaningful in a small county, is building a base of everyday retail and professional service demand that supplements
             the tourism economy. Compare the more established relocation-driven CRE demand in <Link href="/markets/bay">Bay County</Link> to
             understand how that trajectory might evolve.
           </p>
@@ -255,7 +255,7 @@ export default function Page() {
           <p>
             Barrett approaches Gulf County as part of his statewide Florida commercial practice, with 23+ years of experience
             as a Broker Associate at <Link href="/remax-commercial-florida">REMAX Collective</Link>. He covers Gulf County as a
-            referral and advisory territory -- focused on honest market assessment and statewide context rather than a high-volume
+            referral and advisory territory, focused on honest market assessment and statewide context rather than a high-volume
             listing operation.
           </p>
           <ul>
@@ -296,7 +296,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Gulf County?"
@@ -304,6 +304,12 @@ export default function Page() {
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Gulf County with nearby markets? See <a href="/markets/bay" className="text-accent underline">Bay County</a>, <a href="/markets/franklin" className="text-accent underline">Franklin County</a>, <a href="/markets/calhoun" className="text-accent underline">Calhoun County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

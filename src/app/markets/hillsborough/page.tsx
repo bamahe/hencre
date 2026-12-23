@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Hillsborough County Commercial Real Estate | HenCRE",
+  title: "Hillsborough County Commercial Real Estate",
   description:
     "Hillsborough County commercial real estate market: Tampa Westshore, downtown mixed-use, I-75 industrial corridor. Barrett Henry, Broker Associate at REMAX Collective. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/hillsborough" },
   openGraph: {
-    title: "Hillsborough County Commercial Real Estate | HenCRE",
+    title: "Hillsborough County Commercial Real Estate",
     description:
       "Explore Tampa and Hillsborough County's commercial real estate landscape: office, industrial, retail, and investment opportunities.",
     url: "https://hencre.com/markets/hillsborough",
@@ -126,7 +126,7 @@ export default function HillsboroughMarketPage() {
 
       <Hero
         title="Hillsborough County Commercial Real Estate"
-        subtitle="Tampa is the commercial engine of Florida's west coast — from the Westshore skyline to the industrial warehouses lining I-75, this is where deals happen."
+        subtitle="Tampa is the commercial engine of Florida's west coast, from the Westshore skyline to the industrial warehouses lining I-75, this is where deals happen."
         ctaText="Discuss Your CRE Goals"
         ctaHref="#lead-form"
       />
@@ -151,8 +151,8 @@ export default function HillsboroughMarketPage() {
               multifamily, and special-use.
             </p>
             <p>
-              The county&apos;s position at the junction of three interstate highways — I-275,
-              I-4, and I-75 — gives it a transportation advantage that few Florida metros
+              The county&apos;s position at the junction of three interstate highways, I-275,
+              I-4, and I-75, gives it a transportation advantage that few Florida metros
               can match. The Port of Tampa, the state&apos;s largest bulk cargo port, further
               strengthens the industrial and distribution pipeline. Add Tampa International
               Airport, consistently rated among the best in the country, and you have a
@@ -326,7 +326,7 @@ export default function HillsboroughMarketPage() {
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
               Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate
-              experience — backed by the REMAX Commercial network. He works with buyers, sellers,
+              experience, backed by the REMAX Commercial network. He works with buyers, sellers,
               tenants, and landlords across every commercial property type in Hillsborough County.
               His approach starts with understanding your business objectives: whether you need to
               secure warehouse space near the port, find a downtown office that helps recruit talent,
@@ -364,7 +364,7 @@ export default function HillsboroughMarketPage() {
       <section className="bg-[#F5F5F5] px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
-            Hillsborough County CRE — Frequently Asked Questions
+            Hillsborough County CRE, Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} />
         </div>
@@ -383,8 +383,14 @@ export default function HillsboroughMarketPage() {
 
       {/* ---- Last updated ---- */}
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Hillsborough County with nearby markets? See <a href="/markets/pasco" className="text-accent underline">Pasco County</a>, <a href="/markets/pinellas" className="text-accent underline">Pinellas County</a>, <a href="/markets/polk" className="text-accent underline">Polk County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

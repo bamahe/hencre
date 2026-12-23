@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "DeSoto County Commercial Real Estate | HenCRE",
+  title: "DeSoto County Commercial Real Estate",
   description:
     "Commercial real estate in DeSoto County, FL: Arcadia downtown, agricultural land, solar transition, and rural tourism growth. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/desoto" },
   openGraph: {
-    title: "DeSoto County Commercial Real Estate | HenCRE",
+    title: "DeSoto County Commercial Real Estate",
     description:
       "DeSoto County is an emerging Southwest Florida market with agricultural land, Arcadia&apos;s historic antique district, and solar energy transition creating new commercial opportunity.",
     url: "https://hencre.com/markets/desoto",
@@ -31,12 +31,12 @@ const faqs = [
   {
     question: "How is the solar energy transition affecting commercial land in DeSoto County?",
     answer:
-      "Agricultural land is increasingly being evaluated for utility-scale and distributed solar development. Solar leases are providing an income stream alternative to traditional agricultural uses, and some landowners are positioning acreage for sale to solar developers as a long-term exit strategy. This creates both opportunity and uncertainty for land planning -- a qualified CRE advisor can help you evaluate the trade-offs.",
+      "Agricultural land is increasingly being evaluated for utility-scale and distributed solar development. Solar leases are providing an income stream alternative to traditional agricultural uses, and some landowners are positioning acreage for sale to solar developers as a long-term exit strategy. This creates both opportunity and uncertainty for land planning, a qualified CRE advisor can help you evaluate the trade-offs.",
   },
   {
     question: "Is Arcadia&apos;s downtown a good investment for retail or office?",
     answer:
-      "Arcadia&apos;s historic antique district has seen improved foot traffic and lease demand as rural tourism interest grows. Commercial inventory is tight -- older brick buildings with limited availability create pricing power for owners but challenges for tenants. Repositioning older buildings for mixed retail and office use is the primary play. This is not a high-velocity market, but stable demand exists for the right concept.",
+      "Arcadia&apos;s historic antique district has seen improved foot traffic and lease demand as rural tourism interest grows. Commercial inventory is tight, older brick buildings with limited availability create pricing power for owners but challenges for tenants. Repositioning older buildings for mixed retail and office use is the primary play. This is not a high-velocity market, but stable demand exists for the right concept.",
   },
   {
     question: "What is the investment case for DeSoto County land?",
@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "How does Barrett Henry serve the DeSoto County market?",
     answer:
-      "Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of Florida CRE experience. While his primary market is Tampa Bay, DeSoto County is an active referral territory where he handles deals directly -- land sales, commercial leasing, investor advisory, and market analysis. He also connects clients with specialists when dedicated local presence is needed.",
+      "Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of Florida CRE experience. While his primary market is Tampa Bay, DeSoto County is an active referral territory where he handles deals directly, land sales, commercial leasing, investor advisory, and market analysis. He also connects clients with specialists when dedicated local presence is needed.",
   },
 ];
 
@@ -75,7 +75,7 @@ const schema = {
       },
       areaServed: { "@type": "County", name: "DeSoto County", containedIn: { "@type": "State", name: "Florida" } },
       description:
-        "Commercial real estate advisory for DeSoto County, Florida -- serving agricultural land transactions, Arcadia commercial leasing, solar development positioning, and rural tourism-driven commercial opportunity.",
+        "Commercial real estate advisory for DeSoto County, Florida, serving agricultural land transactions, Arcadia commercial leasing, solar development positioning, and rural tourism-driven commercial opportunity.",
     },
     {
       "@type": "FAQPage",
@@ -136,7 +136,7 @@ export default function DeSotoMarketPage() {
 
       <Hero
         title="DeSoto County Commercial Real Estate"
-        subtitle="Agricultural land, Arcadia&apos;s historic antique district, solar energy transition, and rural tourism growth -- an emerging Southwest Florida market for patient investors and agricultural operators."
+        subtitle="Agricultural land, Arcadia&apos;s historic antique district, solar energy transition, and rural tourism growth, an emerging Southwest Florida market for patient investors and agricultural operators."
         ctaText="Talk to Barrett Henry"
         ctaHref="/contact"
       />
@@ -161,7 +161,7 @@ export default function DeSotoMarketPage() {
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
             DeSoto County sits in Southwest Florida as one of the state&apos;s most underrated emerging markets. While it is rural in
-            character and agricultural in heritage, what is happening here deserves attention -- especially if you are looking at
+            character and agricultural in heritage, what is happening here deserves attention, especially if you are looking at
             land, agricultural transition plays, or early-stage commercial development in a growth corridor that has not yet hit
             peak competition.
           </p>
@@ -169,7 +169,7 @@ export default function DeSotoMarketPage() {
             Two macro trends are reshaping the market. First, agricultural land is increasingly being evaluated for utility-scale
             and distributed{" "}
             <Link href="/commercial/land-development" className="font-semibold text-black underline">solar development</Link>.
-            Second, Arcadia&apos;s historic downtown and antique district are becoming destination draws -- creating demand for hospitality,
+            Second, Arcadia&apos;s historic downtown and antique district are becoming destination draws, creating demand for hospitality,
             retail, and experiential commercial space that did not exist five years ago.
           </p>
           <p>
@@ -201,11 +201,11 @@ export default function DeSotoMarketPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">Primary Commercial Corridors</h2>
           <div className="mt-6 space-y-8 text-lg leading-relaxed text-[#666666]">
             <div>
-              <h3 className="text-xl font-bold text-black">Downtown Arcadia -- Historic Core and Antique District</h3>
+              <h3 className="text-xl font-bold text-black">Downtown Arcadia, Historic Core and Antique District</h3>
               <p className="mt-2">
                 Arcadia is the county seat and commercial epicenter. Its downtown antique and heritage retail district is the market&apos;s
                 most visible asset. Tourism interest has improved foot traffic and lease demand for ground-floor retail and upper-floor
-                office and mixed-use space. Commercial inventory here is tight -- building availability is limited, and what exists often
+                office and mixed-use space. Commercial inventory here is tight, building availability is limited, and what exists often
                 requires repositioning. This creates pricing power for owners and landlords.
               </p>
             </div>
@@ -214,7 +214,7 @@ export default function DeSotoMarketPage() {
               <p className="mt-2">
                 US 17 and State Road 70 move commercial traffic through the county. These corridors host feed suppliers, equipment dealers,
                 agricultural service providers, and light industrial uses tied to the farming economy. These are functional, occupied, and
-                stable -- the backbone of commercial activity in the county outside the downtown antique district.
+                stable, the backbone of commercial activity in the county outside the downtown antique district.
               </p>
             </div>
             <div>
@@ -244,7 +244,7 @@ export default function DeSotoMarketPage() {
             },
             {
               title: "Office and Medical",
-              body: "Professional and medical offices cluster downtown and along commercial corridors. Demand is steady but modest. Buildings are older, often with dated finishes -- repositioning opportunities exist for value-add buyers.",
+              body: "Professional and medical offices cluster downtown and along commercial corridors. Demand is steady but modest. Buildings are older, often with dated finishes, repositioning opportunities exist for value-add buyers.",
             },
             {
               title: "Light Industrial and Service",
@@ -312,14 +312,20 @@ export default function DeSotoMarketPage() {
 
       <CTASection
         heading="Ready to Talk DeSoto County Commercial Real Estate?"
-        body="Whether you are a buyer, seller, investor, or tenant evaluating DeSoto County land, retail, or commercial property -- Barrett Henry brings 23+ years of Florida CRE experience and the REMAX Collective network to move your deal forward."
+        body="Whether you are a buyer, seller, investor, or tenant evaluating DeSoto County land, retail, or commercial property, Barrett Henry brings 23+ years of Florida CRE experience and the REMAX Collective network to move your deal forward."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: October 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing DeSoto County with nearby markets? See <a href="/markets/charlotte" className="text-accent underline">Charlotte County</a>, <a href="/markets/hardee" className="text-accent underline">Hardee County</a>, <a href="/markets/manatee" className="text-accent underline">Manatee County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

@@ -11,17 +11,17 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Pasco County Market Page
- * New Port Richey, Wesley Chapel — growth corridor, SR 54/56 retail
+ * New Port Richey, Wesley Chapel, growth corridor, SR 54/56 retail
  * expansion, emerging industrial parks.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Pasco County Commercial Real Estate | Barrett Henry, REMAX Collective",
+  title: "Pasco County Commercial Real Estate",
   description:
     "Pasco County CRE market: SR 54/56 retail corridor, Wesley Chapel growth, I-75 industrial expansion. Barrett Henry, Broker Associate at REMAX Collective. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/pasco" },
   openGraph: {
-    title: "Pasco County Commercial Real Estate | Barrett Henry, REMAX Collective",
+    title: "Pasco County Commercial Real Estate",
     description:
       "Explore Pasco County's booming CRE market: Wesley Chapel, SR 54/56 retail, and I-75 industrial growth.",
     url: "https://hencre.com/markets/pasco",
@@ -306,8 +306,14 @@ export default function PascoMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: November 30, 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Pasco County with nearby markets? See <a href="/markets/hillsborough" className="text-accent underline">Hillsborough County</a>, <a href="/markets/pinellas" className="text-accent underline">Pinellas County</a>, <a href="/markets/hernando" className="text-accent underline">Hernando County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

@@ -10,15 +10,15 @@ import LeadForm from "@/components/LeadForm";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Markets: Calhoun County, Florida — Commercial Real Estate
+ * Markets: Calhoun County, Florida, Commercial Real Estate
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Commercial Real Estate in Calhoun County, FL | HenCRE",
+  title: "Commercial Real Estate in Calhoun County, FL",
   description: "Expert guide to commercial real estate in Calhoun County, FL. Office, retail, industrial, land, and investment opportunities from Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/calhoun" },
   openGraph: {
-    title: "Commercial Real Estate in Calhoun County, Florida | HenCRE",
+    title: "Commercial Real Estate in Calhoun County, Florida",
     description: "Expert guide to commercial real estate in Calhoun County, FL. Office, retail, industrial, and investment opportunities from Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/calhoun",
     type: "website",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         url: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200&h=630&fit=crop",
         width: 1200,
         height: 630,
-        alt: "Rural Florida agricultural landscape -- Calhoun County commercial real estate",
+        alt: "Rural Florida agricultural landscape, Calhoun County commercial real estate",
       },
     ],
   },
@@ -40,7 +40,7 @@ const faqItems = [
   },
   {
     question: "What types of commercial properties are most common in Calhoun County?",
-    answer: "Land, small retail and service buildings, professional office space, and agricultural or light industrial facilities. You will also find multi-tenant commercial strips in Blountstown serving local business needs. This is a rural, operational market -- property types reflect that reality. Class A office towers, major retail developments, and speculative apartment complexes are not part of this market.",
+    answer: "Land, small retail and service buildings, professional office space, and agricultural or light industrial facilities. You will also find multi-tenant commercial strips in Blountstown serving local business needs. This is a rural, operational market, property types reflect that reality. Class A office towers, major retail developments, and speculative apartment complexes are not part of this market.",
   },
   {
     question: "Does Barrett Henry handle transactions in Calhoun County?",
@@ -52,7 +52,7 @@ const faqItems = [
   },
   {
     question: "Can I use a 1031 exchange to buy or sell property in Calhoun County?",
-    answer: "Yes. Calhoun County properties -- particularly agricultural land, timberland, and operational commercial assets -- can qualify as like-kind replacement properties in a 1031 exchange. Investors using 1031 proceeds from urban Florida assets to reposition into rural land-based properties in Calhoun have done so successfully. Barrett Henry advises clients on multi-county 1031 strategies and can help structure transactions that include Calhoun as part of a larger Florida portfolio.",
+    answer: "Yes. Calhoun County properties, particularly agricultural land, timberland, and operational commercial assets, can qualify as like-kind replacement properties in a 1031 exchange. Investors using 1031 proceeds from urban Florida assets to reposition into rural land-based properties in Calhoun have done so successfully. Barrett Henry advises clients on multi-county 1031 strategies and can help structure transactions that include Calhoun as part of a larger Florida portfolio.",
   },
 ];
 
@@ -70,7 +70,7 @@ const schema = {
     {
       "@type": "Service",
       name: "Commercial Real Estate Services in Calhoun County, Florida",
-      description: "Expert commercial real estate advisory for buyers, sellers, tenants, and investors in Calhoun County, FL -- including land, agricultural, industrial, and small commercial transactions.",
+      description: "Expert commercial real estate advisory for buyers, sellers, tenants, and investors in Calhoun County, FL, including land, agricultural, industrial, and small commercial transactions.",
       provider: {
         "@type": "Person",
         name: "Barrett Henry",
@@ -97,7 +97,7 @@ const relatedLinks = [
   {
     title: "Jackson County Commercial Real Estate",
     href: "/markets/jackson",
-    description: "Adjacent northwest Florida county -- larger commercial base anchored by Marianna.",
+    description: "Adjacent northwest Florida county, larger commercial base anchored by Marianna.",
   },
   {
     title: "Bay County Commercial Real Estate",
@@ -146,7 +146,7 @@ export default function CalhounPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1600&h=900&fit=crop"
         title="Commercial Real Estate in Calhoun County, Florida"
-        subtitle="Rural, resource-driven, and underserved by most brokers -- Calhoun County offers specific opportunities for the right investors, operators, and land buyers."
+        subtitle="Rural, resource-driven, and underserved by most brokers, Calhoun County offers specific opportunities for the right investors, operators, and land buyers."
       />
 
       {/* ---- Market Overview ---- */}
@@ -155,19 +155,19 @@ export default function CalhounPage() {
         <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
           <div>
             <p className="text-[#666666] leading-relaxed">
-              I&apos;ve worked commercial real estate across Florida for over two decades, and I&apos;ll be straight with you: Calhoun County is about as authentic rural Florida as it gets. This northwest county -- anchored by Blountstown and Altha -- operates on a fundamentally different economic model than the urban and suburban markets most people associate with Florida CRE. That&apos;s not a weakness. It&apos;s a reality that creates specific opportunities for the right investors and operators.
+              I&apos;ve worked commercial real estate across Florida for over two decades, and I&apos;ll be straight with you: Calhoun County is about as authentic rural Florida as it gets. This northwest county, anchored by Blountstown and Altha, operates on a fundamentally different economic model than the urban and suburban markets most people associate with Florida CRE. That&apos;s not a weakness. It&apos;s a reality that creates specific opportunities for the right investors and operators.
             </p>
             <p className="mt-4 text-[#666666] leading-relaxed">
               Calhoun isn&apos;t a growth corridor by conventional metrics. There&apos;s no sprawling residential explosion, no tech hub, no mega-retail development pipeline. What you have instead is a stable, land-rich county with deep roots in natural resource industries and a steady government presence. If you understand that distinction, there&apos;s money to be made here.
             </p>
             <p className="mt-4 text-[#666666] leading-relaxed">
-              For investors considering Calhoun as part of a larger Florida strategy -- or as a 1031 exchange replacement property -- see how the county&apos;s profile compares against other northwest Florida markets and the <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">criteria for evaluating a commercial investment</Link> in any market. Use the <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link> to evaluate yield expectations before committing to any acquisition.
+              For investors considering Calhoun as part of a larger Florida strategy, or as a 1031 exchange replacement property, see how the county&apos;s profile compares against other northwest Florida markets and the <Link href="/blog/what-makes-a-good-commercial-investment" className="text-accent underline">criteria for evaluating a commercial investment</Link> in any market. Use the <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link> to evaluate yield expectations before committing to any acquisition.
             </p>
           </div>
           <div className="overflow-hidden rounded-lg">
             <Image
               src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=700&q=80"
-              alt="Rural Florida landscape in Calhoun County -- timber and agricultural land"
+              alt="Rural Florida landscape in Calhoun County, timber and agricultural land"
               width={700}
               height={450}
               className="w-full object-cover"
@@ -185,7 +185,7 @@ export default function CalhounPage() {
             <div className="rounded-lg bg-white p-6 shadow-sm">
               <h3 className="font-bold text-black">Timber &amp; Forestry</h3>
               <p className="mt-2 text-sm text-[#666666] leading-relaxed">
-                This isn&apos;t a sideline. Timberland management, harvesting operations, and related logistics represent serious year-round business. If you&apos;re involved in forest products -- mills, equipment, fuel, logistics -- Calhoun has the raw material base and established operations to support your business.
+                This isn&apos;t a sideline. Timberland management, harvesting operations, and related logistics represent serious year-round business. If you&apos;re involved in forest products, mills, equipment, fuel, logistics, Calhoun has the raw material base and established operations to support your business.
               </p>
             </div>
             <div className="rounded-lg bg-white p-6 shadow-sm">
@@ -213,7 +213,7 @@ export default function CalhounPage() {
         <p className="mt-4 text-[#666666] leading-relaxed">Calhoun doesn&apos;t have corridors in the commercial sense. What it has are operational nodes.</p>
         <div className="mt-8 space-y-6">
           <div>
-            <h3 className="text-lg font-bold text-black">Blountstown -- The County Hub</h3>
+            <h3 className="text-lg font-bold text-black">Blountstown, The County Hub</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
               This is where commercial activity concentrates. You&apos;ll find small <Link href="/commercial/retail-space" className="text-accent underline">retail storefronts</Link>, professional offices, light service buildings, and some mixed-use properties. The town center and approaches support local businesses that service county residents and workers. Retail and service space here is functional, affordable, and tenant-occupied by necessity rather than by choice competition.
             </p>
@@ -227,7 +227,7 @@ export default function CalhounPage() {
           <div>
             <h3 className="text-lg font-bold text-black">Land</h3>
             <p className="mt-2 text-[#666666] leading-relaxed">
-              This is the real commodity. Calhoun has abundant developable and operational land at prices that reflect rural market fundamentals. For buyers looking to establish operations -- manufacturing, warehousing, equipment storage, agricultural services -- land in Calhoun is genuinely attractive from a cost and availability standpoint. Our <Link href="/commercial/land-development" className="text-accent underline">land and development services</Link> team handles acquisitions across all of northwest Florida.
+              This is the real commodity. Calhoun has abundant developable and operational land at prices that reflect rural market fundamentals. For buyers looking to establish operations, manufacturing, warehousing, equipment storage, agricultural services, land in Calhoun is genuinely attractive from a cost and availability standpoint. Our <Link href="/commercial/land-development" className="text-accent underline">land and development services</Link> team handles acquisitions across all of northwest Florida.
             </p>
           </div>
         </div>
@@ -257,7 +257,7 @@ export default function CalhounPage() {
             If you operate in timber, agriculture, or land-intensive businesses, Calhoun offers cost structures and operational advantages that urban markets can&apos;t match. If you&apos;re a seller of agricultural or forestry operations, the county&apos;s market understands your asset class. If you&apos;re looking to establish a service or light industrial base in a low-cost rural market with actual operational demand, Calhoun delivers.
           </p>
           <p className="mt-4 text-[#666666] leading-relaxed">
-            The county&apos;s stability -- rooted in natural resources and government presence -- means property doesn&apos;t sit vacant waiting for speculative end-users. Tenants and operators here are there because they have legitimate business reasons. That translates to predictable lease performance and utilization.
+            The county&apos;s stability, rooted in natural resources and government presence, means property doesn&apos;t sit vacant waiting for speculative end-users. Tenants and operators here are there because they have legitimate business reasons. That translates to predictable lease performance and utilization.
           </p>
           <p className="mt-4 text-[#666666] leading-relaxed">
             For institutional or sophisticated buyers, Calhoun offers niche opportunities: agricultural operations with defensible revenue streams, timberland and related facilities, or land with operational or development potential at rural market pricing. Our <Link href="/services/investment-sales" className="text-accent underline">investment sales advisory services</Link> team works these transactions across all of rural Florida. Before closing, review our <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">commercial due diligence timeline</Link> to understand what to verify in thin-data rural markets. Florida&apos;s <Link href="/blog/florida-insurance-crisis-investment-properties" className="text-accent underline">insurance environment</Link> also deserves careful underwriting for rural commercial and agricultural properties.
@@ -310,15 +310,21 @@ export default function CalhounPage() {
         <p className="text-xs text-[#999999]">
           Disclaimer: This page is for informational purposes only and does not constitute legal, financial, or investment advice. Consult qualified professionals before making real estate decisions.
         </p>
-        <p className="mt-2 text-xs text-[#999999]">Last updated: September 2026</p>
+        <p className="mt-2 text-xs text-[#999999]">Last updated: December 2026</p>
       </section>
 
       <CTASection
         heading="Ready to Talk Calhoun County Commercial Real Estate?"
-        body="Whether you're leasing, buying, selling, or investing in Calhoun County -- Barrett Henry has 23+ years of Florida CRE experience and the statewide network to get it done right. Call (813) 733-7907."
+        body="Whether you're leasing, buying, selling, or investing in Calhoun County, Barrett Henry has 23+ years of Florida CRE experience and the statewide network to get it done right. Call (813) 733-7907."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Calhoun County with nearby markets? See <a href="/markets/jackson" className="text-accent underline">Jackson County</a>, <a href="/markets/bay" className="text-accent underline">Bay County</a>, <a href="/markets/gadsden" className="text-accent underline">Gadsden County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

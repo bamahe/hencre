@@ -11,17 +11,17 @@ import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
  * Polk County Market Page
- * Lakeland, Winter Haven — Central FL logistics hub, I-4 corridor
+ * Lakeland, Winter Haven, Central FL logistics hub, I-4 corridor
  * warehousing, and emerging downtown revitalization.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Polk County Commercial Real Estate | Barrett Henry, REMAX Collective",
+  title: "Polk County Commercial Real Estate",
   description:
     "Polk County CRE market: I-4 corridor logistics, Lakeland downtown revitalization, Winter Haven retail growth. Barrett Henry, Broker Associate at REMAX Collective. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/polk" },
   openGraph: {
-    title: "Polk County Commercial Real Estate | Barrett Henry, REMAX Collective",
+    title: "Polk County Commercial Real Estate",
     description:
       "Explore Polk County's CRE market: Central Florida's logistics powerhouse along the I-4 corridor.",
     url: "https://hencre.com/markets/polk",
@@ -308,8 +308,14 @@ export default function PolkMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: November 30, 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Polk County with nearby markets? See <a href="/markets/hillsborough" className="text-accent underline">Hillsborough County</a>, <a href="/markets/osceola" className="text-accent underline">Osceola County</a>, <a href="/markets/lake" className="text-accent underline">Lake County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }
