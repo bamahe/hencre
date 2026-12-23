@@ -2790,5 +2790,16 @@
     "county": "Manatee",
     "businessType": "professional services firm (law, accounting, insurance)",
     "image": null
+  },
+  {
+    "slug": "largo-commercial-real-estate-market-guide-2026",
+    "title": "Largo Commercial Real Estate: Market Guide 2026",
+    "excerpt": "Largo is one of Pinellas County's most active commercial submarkets, offering diverse inventory across retail, office, industrial, and service-oriented properties. Here's what tenants and investors need to know right now.",
+    "date": "2026-12-23",
+    "category": "city-market",
+    "city": "Largo",
+    "county": "Pinellas",
+    "businessType": null,
+    "image": null
   }
 ]
