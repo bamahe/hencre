@@ -10,12 +10,12 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral | HenCRE",
+  title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral",
   description:
     "Commercial real estate in Lee County, FL, Fort Myers, Cape Coral, Bonita Springs, industrial, retail, office, and multifamily investment. Barrett Henry, REMAX Collective. (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/lee" },
   openGraph: {
-    title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral | HenCRE",
+    title: "Lee County Commercial Real Estate | Fort Myers, Cape Coral",
     description:
       "Commercial real estate in Lee County, FL, Fort Myers, Cape Coral, Bonita Springs, and the Southwest Florida International Airport corridor. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/lee",
@@ -363,6 +363,12 @@ export default function Page() {
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Lee County with other Florida markets? See <a href="/markets/collier" className="text-accent underline">Collier County</a>, <a href="/markets/charlotte" className="text-accent underline">Charlotte County</a>, <a href="/markets/hendry" className="text-accent underline">Hendry County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

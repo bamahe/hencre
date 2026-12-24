@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Flagler County Commercial Real Estate | HenCRE",
+  title: "Flagler County Commercial Real Estate",
   description:
     "Commercial real estate in Flagler County, FL: retail, medical office, light industrial, and mixed-use opportunities in Palm Coast and along the I-95 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/flagler" },
   openGraph: {
-    title: "Flagler County Commercial Real Estate | HenCRE",
+    title: "Flagler County Commercial Real Estate",
     description:
       "Palm Coast retail, medical office, and light industrial along the I-95 corridor. Expert commercial real estate guidance from Barrett Henry, Broker Associate at REMAX Collective.",
     url: "https://hencre.com/markets/flagler",
@@ -353,8 +353,14 @@ export default function FlaglerMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Flagler County with other Florida markets? See <a href="/markets/volusia" className="text-accent underline">Volusia County</a>, <a href="/markets/st-johns" className="text-accent underline">St. Johns County</a>, <a href="/markets/marion" className="text-accent underline">Marion County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

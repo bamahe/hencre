@@ -8318,3 +8318,16 @@ For each page:
 - Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 neighboring county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
 
 Notes: No new market data added (no unverified claims introduced). Dash cleanup on remaining county pages is complete for this set. Pages still without the Related section: brevard, collier, columbia, duval, escambia, flagler, lake, lee, leon, manatee, marion, orange, osceola, sarasota, seminole, st-johns, volusia. Next run: those, then add sourced local data.
+
+## Batch 105 -- 2026-12-24
+
+**Build:** clean | **Pages improved:** 10 (county market pages)
+
+Pages: `/markets/brevard`, `/markets/collier`, `/markets/columbia`, `/markets/duval`, `/markets/escambia`, `/markets/flagler`, `/markets/lake`, `/markets/lee`, `/markets/leon`, `/markets/manatee`
+
+For each page:
+- Removed duplicated brand suffix from meta titles (layout template appends it)
+- Updated "Last updated" to December 2026
+- Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
+
+Notes: No new market data added (no unverified claims introduced). Pages still without the Related section: marion, orange, osceola, sarasota, seminole, st-johns, volusia. Next run: those, then add sourced local data.

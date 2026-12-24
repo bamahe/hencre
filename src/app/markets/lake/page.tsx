@@ -10,12 +10,12 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Lake County Commercial Real Estate | HenCRE",
+  title: "Lake County Commercial Real Estate",
   description:
     "Commercial real estate in Lake County, FL -- Clermont, Leesburg, Tavares, and the US-27 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/lake" },
   openGraph: {
-    title: "Lake County Commercial Real Estate | HenCRE",
+    title: "Lake County Commercial Real Estate",
     description:
       "Lake County is one of Florida&apos;s fastest-growing counties, with booming suburban retail in Clermont and industrial demand along US-27. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/lake",
@@ -292,7 +292,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Lake County?"
@@ -300,6 +300,12 @@ export default function Page() {
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Lake County with other Florida markets? See <a href="/markets/orange" className="text-accent underline">Orange County</a>, <a href="/markets/marion" className="text-accent underline">Marion County</a>, <a href="/markets/seminole" className="text-accent underline">Seminole County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

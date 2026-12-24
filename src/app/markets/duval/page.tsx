@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Duval County Commercial Real Estate | Jacksonville | HenCRE",
+  title: "Duval County Commercial Real Estate | Jacksonville",
   description:
     "Commercial real estate in Duval County, FL: JAXPORT industrial, downtown office, multifamily, and coastal retail. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/duval" },
   openGraph: {
-    title: "Duval County Commercial Real Estate | Jacksonville | HenCRE",
+    title: "Duval County Commercial Real Estate | Jacksonville",
     description:
       "Jacksonville CRE: JAXPORT-driven industrial, downtown mixed-use, Class A office in Arlington, and Jacksonville Beach retail. Expert guidance from Barrett Henry at REMAX Collective.",
     url: "https://hencre.com/markets/duval",
@@ -376,8 +376,14 @@ export default function DuvalMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Duval County with other Florida markets? See <a href="/markets/baker" className="text-accent underline">Baker County</a>, <a href="/markets/clay" className="text-accent underline">Clay County</a>, <a href="/markets/st-johns" className="text-accent underline">St. Johns County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

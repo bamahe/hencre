@@ -16,12 +16,12 @@ import SchemaOrg from "@/components/SchemaOrg";
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Manatee County Commercial Real Estate | Barrett Henry, REMAX Collective",
+  title: "Manatee County Commercial Real Estate",
   description:
     "Manatee County CRE market: Bradenton commercial corridors, Port Manatee industrial, I-75 retail, downtown revitalization. Call Barrett Henry at (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets/manatee" },
   openGraph: {
-    title: "Manatee County Commercial Real Estate | Barrett Henry, REMAX Collective",
+    title: "Manatee County Commercial Real Estate",
     description:
       "Explore Bradenton and Manatee County commercial real estate, a growing market between Tampa and Sarasota.",
     url: "https://hencre.com/markets/manatee",
@@ -308,8 +308,14 @@ export default function ManateeMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: September 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Manatee County with other Florida markets? See <a href="/markets/sarasota" className="text-accent underline">Sarasota County</a>, <a href="/markets/hillsborough" className="text-accent underline">Hillsborough County</a>, <a href="/markets/desoto" className="text-accent underline">Desoto County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

@@ -10,12 +10,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Collier County Commercial Real Estate | HenCRE",
+  title: "Collier County Commercial Real Estate",
   description:
     "Commercial real estate in Collier County, FL: Naples Class A office, luxury retail, medical, and investment land. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/collier" },
   openGraph: {
-    title: "Collier County Commercial Real Estate | HenCRE",
+    title: "Collier County Commercial Real Estate",
     description:
       "Naples Class A office, luxury retail, Marco Island, and Immokalee development land. Expert Collier County CRE guidance from Barrett Henry at REMAX Collective.",
     url: "https://hencre.com/markets/collier",
@@ -372,8 +372,14 @@ export default function CollierMarketPage() {
       />
 
       <div className="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
-        <p className="text-xs text-[#666666]">Last updated: August 2026</p>
+        <p className="text-xs text-[#666666]">Last updated: December 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Collier County with other Florida markets? See <a href="/markets/lee" className="text-accent underline">Lee County</a>, <a href="/markets/hendry" className="text-accent underline">Hendry County</a>, <a href="/markets/broward" className="text-accent underline">Broward County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }
