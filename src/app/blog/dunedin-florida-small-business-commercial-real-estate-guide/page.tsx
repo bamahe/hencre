@@ -8,7 +8,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-11-09
+ * Auto-generated blog post, 2026-11-09
  * Dunedin, FL Small Business & Commercial Real Estate: Opportunities in Pinellas County's Charming Coastal City
  * ----------------------------------------------------------------- */
 

@@ -10,12 +10,12 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "St. Johns County Commercial Real Estate | HenCRE",
+  title: "St. Johns County Commercial Real Estate",
   description:
     "Commercial real estate in St. Johns County, FL: St. Augustine, Nocatee, Ponte Vedra Beach, and the CR-210 growth corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/st-johns" },
   openGraph: {
-    title: "St. Johns County Commercial Real Estate | HenCRE",
+    title: "St. Johns County Commercial Real Estate",
     description:
       "St. Johns County is Florida&apos;s fastest-growing large county, with historic St. Augustine tourism, Nocatee residential growth, and Ponte Vedra upscale retail. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/st-johns",
@@ -309,7 +309,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: November 30, 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in St. Johns County?"
@@ -317,6 +317,12 @@ export default function Page() {
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing St. Johns County with other Florida markets? See <a href="/markets/duval" className="text-accent underline">Duval County</a>, <a href="/markets/flagler" className="text-accent underline">Flagler County</a>, <a href="/markets/clay" className="text-accent underline">Clay County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }

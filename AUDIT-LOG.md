@@ -8331,3 +8331,19 @@ For each page:
 - Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links (3 county markets, due diligence, 1031 exchange, tenant mistakes, cap rate and mortgage calculators, dispositions, about)
 
 Notes: No new market data added (no unverified claims introduced). Pages still without the Related section: marion, orange, osceola, sarasota, seminole, st-johns, volusia. Next run: those, then add sourced local data.
+
+## Batch 106 -- 2026-12-25
+
+**Build:** clean | **Pages improved:** 10 (7 county market pages, 3 blog posts)
+
+Pages: `/markets/marion`, `/markets/orange`, `/markets/osceola`, `/markets/sarasota`, `/markets/seminole`, `/markets/st-johns`, `/markets/volusia`, `/blog/land-o-lakes-fitness-gym-wellness-commercial-space`, `/blog/dunedin-florida-small-business-commercial-real-estate-guide`, `/blog/lakeland-retail-storefront-space-guide`
+
+For each market page:
+- Removed duplicated brand suffix from meta titles (layout template appends it)
+- Replaced em/en dashes and " -- " with commas or hyphens
+- Updated "Last updated" to December 2026
+- Added a "Related Florida Commercial Real Estate Resources" section with about 9 body links
+
+For each blog post: replaced em/en dashes with commas or hyphens.
+
+Notes: No new market data added (no unverified claims introduced; competitor research skipped). All county market pages now have the Related section. Next run: add sourced local data to thin county pages, and clean remaining blog dashes (sarasota-county-commercial-real-estate-2026, tampa-bay-apartment-market-q4-2026, tampa-retail-storefront-space-guide, valrico-hillsborough-county-commercial-real-estate-2026, new-port-richey-commercial-real-estate-investors, historic-gas-plant-district-st-pete-cre-2026, 5-mistakes-first-time-commercial-tenants-make).

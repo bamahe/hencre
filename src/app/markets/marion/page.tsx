@@ -10,14 +10,14 @@ import FAQAccordion from "@/components/FAQAccordion";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "Marion County Commercial Real Estate | HenCRE",
+  title: "Marion County Commercial Real Estate",
   description:
-    "Commercial real estate in Marion County, FL -- Ocala, the World Equestrian Center, I-75 logistics, and a growing healthcare market. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Marion County, FL, Ocala, the World Equestrian Center, I-75 logistics, and a growing healthcare market. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/marion" },
   openGraph: {
-    title: "Marion County Commercial Real Estate | HenCRE",
+    title: "Marion County Commercial Real Estate",
     description:
-      "Marion County is the Horse Capital of the World -- Ocala&apos;s equestrian economy, World Equestrian Center, I-75 logistics, and a growing healthcare market. Barrett Henry, REMAX Collective.",
+      "Marion County is the Horse Capital of the World, Ocala&apos;s equestrian economy, World Equestrian Center, I-75 logistics, and a growing healthcare market. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/marion",
     siteName: "HenCRE",
     type: "article",
@@ -28,22 +28,22 @@ const faqItems = [
   {
     question: "What drives commercial real estate demand in Marion County?",
     answer:
-      "Marion County&apos;s commercial market runs on several distinct demand layers. The equestrian economy -- Marion County is the Horse Capital of the World, with more horses per capita than any other US county -- generates hospitality, retail, and specialty commercial demand tied to horse shows, the World Equestrian Center (WEC), and the thoroughbred breeding industry. I-75 bisects the county north-south, creating logistics and industrial demand between Tampa, Gainesville, and Jacksonville. Retiree in-migration to The Villages and surrounding communities drives healthcare, service commercial, and retail. AdventHealth Ocala and HCA Healthcare&apos;s Ocala Health anchor the healthcare sector. Downtown Ocala&apos;s revitalization adds mixed-use and professional services demand.",
+      "Marion County&apos;s commercial market runs on several distinct demand layers. The equestrian economy, Marion County is the Horse Capital of the World, with more horses per capita than any other US county, generates hospitality, retail, and specialty commercial demand tied to horse shows, the World Equestrian Center (WEC), and the thoroughbred breeding industry. I-75 bisects the county north-south, creating logistics and industrial demand between Tampa, Gainesville, and Jacksonville. Retiree in-migration to The Villages and surrounding communities drives healthcare, service commercial, and retail. AdventHealth Ocala and HCA Healthcare&apos;s Ocala Health anchor the healthcare sector. Downtown Ocala&apos;s revitalization adds mixed-use and professional services demand.",
   },
   {
     question: "What are the most active commercial areas in Marion County?",
     answer:
-      "The SR-200/US-27 corridor west of downtown Ocala near the World Equestrian Center is the county&apos;s fastest-growing commercial area -- hotel development, equestrian retail, restaurant, and event-adjacent commercial have expanded significantly since WEC opened. Downtown Ocala (Silver Springs Boulevard / US-441) is experiencing active mixed-use redevelopment. The I-75 interchange areas at SR-200 and SR-326 are the county&apos;s primary logistics and industrial nodes. US-441 south of Ocala toward Sumter County supports retiree-driven service commercial and medical office growth. Silver Springs Boulevard east of downtown connects to Silver Springs State Park and supports hospitality and tourism retail.",
+      "The SR-200/US-27 corridor west of downtown Ocala near the World Equestrian Center is the county&apos;s fastest-growing commercial area, hotel development, equestrian retail, restaurant, and event-adjacent commercial have expanded significantly since WEC opened. Downtown Ocala (Silver Springs Boulevard / US-441) is experiencing active mixed-use redevelopment. The I-75 interchange areas at SR-200 and SR-326 are the county&apos;s primary logistics and industrial nodes. US-441 south of Ocala toward Sumter County supports retiree-driven service commercial and medical office growth. Silver Springs Boulevard east of downtown connects to Silver Springs State Park and supports hospitality and tourism retail.",
   },
   {
     question: "What property types perform best in Marion County?",
     answer:
-      "Industrial and logistics along I-75 is the county&apos;s most consistent commercial performer -- Marion County offers lower cost basis than Gainesville to the north or Tampa to the south while maintaining I-75 connectivity. Hospitality near the World Equestrian Center has performed well since WEC opened, with hotel demand driven by horse show schedules and event calendars rather than seasonal leisure travel. Healthcare and medical office anchored by AdventHealth and HCA is growing with the retiree population. Retail in the SR-200 corridor and downtown Ocala benefits from both the local population and equestrian visitor spending. Mixed-use downtown commercial in Ocala proper is an active redevelopment category.",
+      "Industrial and logistics along I-75 is the county&apos;s most consistent commercial performer, Marion County offers lower cost basis than Gainesville to the north or Tampa to the south while maintaining I-75 connectivity. Hospitality near the World Equestrian Center has performed well since WEC opened, with hotel demand driven by horse show schedules and event calendars rather than seasonal leisure travel. Healthcare and medical office anchored by AdventHealth and HCA is growing with the retiree population. Retail in the SR-200 corridor and downtown Ocala benefits from both the local population and equestrian visitor spending. Mixed-use downtown commercial in Ocala proper is an active redevelopment category.",
   },
   {
     question: "What is the World Equestrian Center&apos;s impact on Marion County commercial real estate?",
     answer:
-      "The World Equestrian Center -- opened in 2021 as one of the largest equestrian venues in the world -- has meaningfully changed the commercial real estate calculus along the SR-200 corridor west of Ocala. WEC hosts major horse shows, competitions, and equestrian events year-round, drawing competitors, trainers, owners, and spectators from across the United States and internationally. That event calendar drives hotel demand, restaurant demand, and retail spending at price points that a purely local market cannot generate. Hospitality investment near WEC has performed well relative to comparable Florida markets, and the surrounding SR-200 corridor has absorbed retail and service commercial that serves both event visitors and the growing local residential base.",
+      "The World Equestrian Center, opened in 2021 as one of the largest equestrian venues in the world, has meaningfully changed the commercial real estate calculus along the SR-200 corridor west of Ocala. WEC hosts major horse shows, competitions, and equestrian events year-round, drawing competitors, trainers, owners, and spectators from across the United States and internationally. That event calendar drives hotel demand, restaurant demand, and retail spending at price points that a purely local market cannot generate. Hospitality investment near WEC has performed well relative to comparable Florida markets, and the surrounding SR-200 corridor has absorbed retail and service commercial that serves both event visitors and the growing local residential base.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in Marion County?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Marion County, FL",
+      name: "Commercial Real Estate Services, Marion County, FL",
       description:
         "Commercial real estate brokerage in Marion County, Florida (Ocala). Industrial, hospitality, healthcare, and equestrian-economy commercial from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Marion County Commercial Real Estate"
-        subtitle="Ocala is the Horse Capital of the World -- where the World Equestrian Center generates year-round event commercial demand, I-75 anchors logistics growth, and a growing retiree population drives healthcare and retail. Barrett Henry, REMAX Collective."
+        subtitle="Ocala is the Horse Capital of the World, where the World Equestrian Center generates year-round event commercial demand, I-75 anchors logistics growth, and a growing retiree population drives healthcare and retail. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -128,7 +128,7 @@ export default function Page() {
             The World Equestrian Center on the SR-200 corridor generates year-round hotel, restaurant, and retail demand
             from horse show participants and spectators. Alongside that, I-75 creates industrial and logistics demand,
             and a large retiree population drives healthcare, service commercial, and retail throughout the Ocala metro.
-            It is a mid-size market with multiple demand drivers that do not overlap -- each creates separate commercial
+            It is a mid-size market with multiple demand drivers that do not overlap, each creates separate commercial
             opportunity.
           </p>
         </section>
@@ -137,11 +137,11 @@ export default function Page() {
           <h2>Marion County Commercial Real Estate Market Overview</h2>
           <p>
             Marion County sits at the geographic center of Florida, bisected by I-75 and positioned equidistant between
-            Tampa and Jacksonville -- a logistics advantage that has been underutilized relative to the county&apos;s I-75
+            Tampa and Jacksonville, a logistics advantage that has been underutilized relative to the county&apos;s I-75
             peers. Ocala, the county seat, is best known nationally as the Horse Capital of the World: the county&apos;s
             limestone-rich soil and mild climate have supported thoroughbred breeding, training, and equestrian sport
             for generations. More than 1,000 horse farms operate in Marion County, and the equestrian sector generates
-            commercial demand -- hospitality, specialty retail, feed and supply, veterinary services -- that has no
+            commercial demand, hospitality, specialty retail, feed and supply, veterinary services, that has no
             direct analog in other Florida markets.
           </p>
           <div className="my-6 rounded-lg overflow-hidden">
@@ -154,7 +154,7 @@ export default function Page() {
             />
           </div>
           <p>
-            The opening of the World Equestrian Center in 2021 added a new commercial demand layer -- a world-class
+            The opening of the World Equestrian Center in 2021 added a new commercial demand layer, a world-class
             event venue whose horse show calendar brings competitors and spectators from across North America and
             internationally throughout the year. That event demand has driven hotel development along SR-200 west of
             downtown Ocala and created restaurant and retail opportunity that would not exist in a purely residential
@@ -208,11 +208,11 @@ export default function Page() {
             {[
               {
                 title: "Industrial & Logistics",
-                desc: "I-75 interchange areas at SR-200 and SR-326 are the county&apos;s primary industrial nodes. Lower cost basis than Tampa or Gainesville with comparable I-75 logistics access -- an underappreciated value in the Central Florida industrial market.",
+                desc: "I-75 interchange areas at SR-200 and SR-326 are the county&apos;s primary industrial nodes. Lower cost basis than Tampa or Gainesville with comparable I-75 logistics access, an underappreciated value in the Central Florida industrial market.",
               },
               {
                 title: "Hospitality & Event Commercial",
-                desc: "Hotels, restaurants, and event-adjacent retail serving the World Equestrian Center&apos;s year-round show calendar. WEC-driven hospitality demand is event-calendar-driven rather than seasonal -- a different underwriting model than beach resort markets.",
+                desc: "Hotels, restaurants, and event-adjacent retail serving the World Equestrian Center&apos;s year-round show calendar. WEC-driven hospitality demand is event-calendar-driven rather than seasonal, a different underwriting model than beach resort markets.",
               },
               {
                 title: "Healthcare & Medical Office",
@@ -239,7 +239,7 @@ export default function Page() {
             Marion County&apos;s equestrian sector is the commercial demand driver that has no equivalent elsewhere in
             Florida. More than 1,000 horse farms, training facilities, and breeding operations generate year-round
             commercial spending on veterinary services, feed and supply, transportation, and hospitality. The World
-            Equestrian Center -- operating at a scale that draws national and international competition -- adds an
+            Equestrian Center, operating at a scale that draws national and international competition, adds an
             event-driven commercial layer with predictable show calendars that hospitality and restaurant operators
             can plan around. For investors evaluating <Link href="/services/investment-sales">hospitality assets</Link>
             in Ocala, the WEC calendar is the primary occupancy driver analysis tool.
@@ -247,7 +247,7 @@ export default function Page() {
 
           <h3>I-75 Logistics Position</h3>
           <p>
-            I-75 bisects Marion County between two major commercial markets -- the Gainesville/Alachua County market
+            I-75 bisects Marion County between two major commercial markets, the Gainesville/Alachua County market
             to the north and the Tampa Bay and Orlando metros to the south. As <Link href="/commercial/industrial-warehouse">
             industrial and warehouse</Link> costs have increased across those primary markets, operators have begun
             evaluating Ocala&apos;s I-75 interchanges as viable distribution alternatives. The county&apos;s available industrial
@@ -281,7 +281,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Investment Sales:</strong> Connecting buyers and sellers of Marion County commercial assets --
-              hospitality, retail, industrial, and medical office -- through
+              hospitality, retail, industrial, and medical office, through
               <Link href="/services/investment-sales"> investment sales services</Link>.
             </li>
             <li>
@@ -312,7 +312,7 @@ export default function Page() {
 
         <RelatedLinks links={relatedLinks} />
 
-        <p className="text-sm text-gray-500 mt-8">Last updated: September 2026</p>
+        <p className="text-sm text-gray-500 mt-8">Last updated: December 2026</p>
       </main>
       <CTASection
         heading="Ready to Talk Commercial Real Estate in Marion County?"
@@ -320,6 +320,12 @@ export default function Page() {
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Florida Commercial Real Estate Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Comparing Marion County with other Florida markets? See <a href="/markets/alachua" className="text-accent underline">Alachua County</a>, <a href="/markets/citrus" className="text-accent underline">Citrus County</a>, <a href="/markets/lake" className="text-accent underline">Lake County</a>. For deal strategy, read our guides on <a href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">the commercial due diligence timeline</a>, <a href="/blog/florida-1031-exchange-what-investors-need-to-know" className="text-accent underline">Florida 1031 exchanges</a>, and <a href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">first-time tenant mistakes</a>. Run the numbers with the <a href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</a> or the <a href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</a>, and learn about <a href="/services/dispositions" className="text-accent underline">dispositions</a> or <a href="/about" className="text-accent underline">Barrett Henry&apos;s background as a REMAX Collective broker</a>.
+        </p>
+      </section>
     </>
   );
 }
