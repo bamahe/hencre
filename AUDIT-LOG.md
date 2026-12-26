@@ -8347,3 +8347,15 @@ For each market page:
 For each blog post: replaced em/en dashes with commas or hyphens.
 
 Notes: No new market data added (no unverified claims introduced; competitor research skipped). All county market pages now have the Related section. Next run: add sourced local data to thin county pages, and clean remaining blog dashes (sarasota-county-commercial-real-estate-2026, tampa-bay-apartment-market-q4-2026, tampa-retail-storefront-space-guide, valrico-hillsborough-county-commercial-real-estate-2026, new-port-richey-commercial-real-estate-investors, historic-gas-plant-district-st-pete-cre-2026, 5-mistakes-first-time-commercial-tenants-make).
+
+## Batch 107 -- 2026-12-26
+
+**Build:** clean | **Pages improved:** 10 (blog posts)
+
+Pages: `/blog/largo-commercial-real-estate-market-guide-2026`, `/blog/sarasota-memorial-manatee-campus-medical-cre-2026`, `/blog/land-o-lakes-restaurant-food-service-commercial-space-guide`, `/blog/bradenton-office-space-professional-services-firms`, `/blog/tampa-retail-storefront-space-guide`, `/blog/winter-haven-fitness-gym-wellness-commercial-space`, `/blog/largo-pinellas-county-commercial-real-estate-2026`, `/blog/dunedin-nnn-mixed-use-landlord-investment-strategy-pinellas`, `/blog/new-port-richey-commercial-real-estate-investors`, `/blog/winter-haven-polk-county-commercial-real-estate`
+
+For each post:
+- Replaced all em/en dashes and " -- " with commas, hyphens or "to" for numeric ranges (meta, FAQ, body, schema text)
+- On the 8 posts with few body links, added a "Related Florida Commercial Real Estate Resources" section with about 10 links (county market page, 5 service pages, 2 calculators, tenant mistakes post, about, contact)
+
+Notes: No new market data added (no unverified claims introduced; competitor research skipped). Remaining blog dash cleanup: tampa-bay-veterinary-clinic-nnn-investment-2026, sba-504-loan-commercial-real-estate-tampa-bay, riverview-hillsborough-nnn-retail-landlord-investment, florida-property-insurance-tampa-bay-cre-2026, and ~15 more with 1-2 dashes each. Possible pre-existing issue: literal "\u00AE" in some JSX text may render as raw text; verify and fix next run.

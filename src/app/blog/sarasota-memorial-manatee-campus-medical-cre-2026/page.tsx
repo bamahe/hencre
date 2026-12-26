@@ -64,7 +64,7 @@ const faqItems = [
   {
     question: "Is the SR 64 and I-75 corridor in Manatee County a good commercial real estate investment?",
     answer:
-      "The SR 64 / I-75 corridor in Manatee County is one of the more compelling commercial corridors in the Tampa Bay–Sarasota region heading into the late 2020s. The fundamentals stack up on multiple dimensions: population growth in eastern Manatee County is accelerating, the Sarasota Memorial campus will be a major medical anchor generating employment and foot traffic, and the corridor connects two of Florida's fastest-growing communities, Bradenton and Lakewood Ranch, with direct interstate access. Investors should note that the campus approval is subject to rezoning, which introduces a development timeline variable. But the system's $60 million land commitment makes the project's eventual realization highly likely. Commercial investors focused on medical office, NNN retail, and land in the corridor should be doing their diligence now, not after the rezoning is granted and the market has already re-priced the opportunity.",
+      "The SR 64 / I-75 corridor in Manatee County is one of the more compelling commercial corridors in the Tampa Bay-Sarasota region heading into the late 2020s. The fundamentals stack up on multiple dimensions: population growth in eastern Manatee County is accelerating, the Sarasota Memorial campus will be a major medical anchor generating employment and foot traffic, and the corridor connects two of Florida's fastest-growing communities, Bradenton and Lakewood Ranch, with direct interstate access. Investors should note that the campus approval is subject to rezoning, which introduces a development timeline variable. But the system's $60 million land commitment makes the project's eventual realization highly likely. Commercial investors focused on medical office, NNN retail, and land in the corridor should be doing their diligence now, not after the rezoning is granted and the market has already re-priced the opportunity.",
   },
 ];
 
@@ -143,7 +143,7 @@ const relatedLinks = [
     title: "Sarasota Office Market Trends 2026",
     href: "/blog/sarasota-office-market-trends-2026",
     description:
-      "The Sarasota–Manatee office market context for medical office tenants and investors.",
+      "The Sarasota-Manatee office market context for medical office tenants and investors.",
   },
   {
     title: "Tampa Bay NNN Cap Rates 2026",
@@ -201,7 +201,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-[#666666]">
-          When a hospital system commits $60 million to a 120-acre land purchase, it is not making a speculative bet, it is planting a flag. On September 22, 2026, the Sarasota County Public Hospital Board approved Sarasota Memorial Health Care System&apos;s purchase of approximately 120 acres east of I-75 along the SR 64 corridor in Manatee County, setting in motion what will become one of the most consequential commercial real estate developments in the Bradenton–Sarasota area over the next decade. The deal follows a July 2026 approval of a separate 10-acre parcel with direct SR 64 access, the site earmarked for the first phase of development: a freestanding emergency department. For commercial real estate investors and tenants in Manatee County, the question is not whether this campus will change the commercial landscape along the SR 64 / I-75 corridor. It will. The question is whether you are positioned ahead of that change or behind it.
+          When a hospital system commits $60 million to a 120-acre land purchase, it is not making a speculative bet, it is planting a flag. On September 22, 2026, the Sarasota County Public Hospital Board approved Sarasota Memorial Health Care System&apos;s purchase of approximately 120 acres east of I-75 along the SR 64 corridor in Manatee County, setting in motion what will become one of the most consequential commercial real estate developments in the Bradenton-Sarasota area over the next decade. The deal follows a July 2026 approval of a separate 10-acre parcel with direct SR 64 access, the site earmarked for the first phase of development: a freestanding emergency department. For commercial real estate investors and tenants in Manatee County, the question is not whether this campus will change the commercial landscape along the SR 64 / I-75 corridor. It will. The question is whether you are positioned ahead of that change or behind it.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">
@@ -272,7 +272,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
           Where Exactly Is the SR 64 / I-75 Corridor, and Why Does the Location Matter?
         </h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          State Road 64 connects Bradenton on the west to Lakewood Ranch and eastern Manatee County on the east, crossing I-75 at one of the most active interchanges in the Sarasota–Manatee metro area. The I-75 / SR 64 interchange is the primary gateway to eastern Manatee County, the fastest-growing part of the county, and the corridor east of the interchange is experiencing the most intense residential development in the region. Lakewood Ranch, which straddles the Manatee–Sarasota county line, is consistently one of the best-selling master-planned communities in the United States. The residential buildout of the SR 64 corridor has outpaced commercial development, creating a supply gap in retail, services, and healthcare that SMH&apos;s campus is directly targeting.
+          State Road 64 connects Bradenton on the west to Lakewood Ranch and eastern Manatee County on the east, crossing I-75 at one of the most active interchanges in the Sarasota-Manatee metro area. The I-75 / SR 64 interchange is the primary gateway to eastern Manatee County, the fastest-growing part of the county, and the corridor east of the interchange is experiencing the most intense residential development in the region. Lakewood Ranch, which straddles the Manatee-Sarasota county line, is consistently one of the best-selling master-planned communities in the United States. The residential buildout of the SR 64 corridor has outpaced commercial development, creating a supply gap in retail, services, and healthcare that SMH&apos;s campus is directly targeting.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           For investors familiar with the broader Parrish and eastern Manatee development story, this campus is the healthcare anchor that the corridor has been waiting for. The growth in Parrish, another rapidly expanding Manatee County community, has attracted retail and industrial attention on its own merits, and our post on{" "}
@@ -289,10 +289,10 @@ export default function SarasotaMemorialManateeCampusCREPage() {
           The investment opportunity here operates on multiple timelines depending on the investor&apos;s strategy and hold horizon.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Near-term (1–3 years): land and entitled commercial sites.</strong> The highest-upside play, and the highest-execution-risk play, is land on or adjacent to the SR 64 corridor near the campus site. The rezoning outcome will materially affect land pricing: approval unlocks the commercial development potential fully, while a delay extends the timeline but does not eliminate the thesis. Investors with experience in Florida land entitlement and the risk tolerance to hold through the rezoning process have the most upside available right now. The rule of thumb in commercial real estate corridors: land within a quarter to half mile of a major hospital campus trades at a significant premium to land a mile out, and that premium compresses over time as the market prices in what is already known.
+          <strong>Near-term (1 to 3 years): land and entitled commercial sites.</strong> The highest-upside play, and the highest-execution-risk play, is land on or adjacent to the SR 64 corridor near the campus site. The rezoning outcome will materially affect land pricing: approval unlocks the commercial development potential fully, while a delay extends the timeline but does not eliminate the thesis. Investors with experience in Florida land entitlement and the risk tolerance to hold through the rezoning process have the most upside available right now. The rule of thumb in commercial real estate corridors: land within a quarter to half mile of a major hospital campus trades at a significant premium to land a mile out, and that premium compresses over time as the market prices in what is already known.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Mid-term (3–7 years): medical office and NNN.</strong> As the freestanding ER opens and the physician practice phases begin to develop, demand for nearby medical office building space will emerge. Medical office buildings leased to physician practices, imaging centers, and outpatient specialty care under long-term leases are among the most stable commercial real estate asset classes, they carry low vacancy risk because medical tenants invest heavily in space build-out and relocate infrequently, and their leases are typically triple-net with escalators. For investors seeking income-producing medical real estate in the Manatee County corridor, the window to acquire or develop at pre-campus pricing is now. Our post on{" "}
+          <strong>Mid-term (3 to 7 years): medical office and NNN.</strong> As the freestanding ER opens and the physician practice phases begin to develop, demand for nearby medical office building space will emerge. Medical office buildings leased to physician practices, imaging centers, and outpatient specialty care under long-term leases are among the most stable commercial real estate asset classes, they carry low vacancy risk because medical tenants invest heavily in space build-out and relocate infrequently, and their leases are typically triple-net with escalators. For investors seeking income-producing medical real estate in the Manatee County corridor, the window to acquire or develop at pre-campus pricing is now. Our post on{" "}
           <Link href="/blog/tampa-bay-nnn-cap-rates-2026" className="text-accent underline">
             NNN cap rates in Tampa Bay for 2026
           </Link>{" "}
@@ -315,7 +315,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
           <strong>Construction timeline ambiguity.</strong> SMH has not released construction cost estimates or projected opening dates for any phase beyond the freestanding ER on the 10-acre parcel. Healthcare construction timelines are long, a freestanding ER from groundbreaking to opening is typically 18 to 24 months; a full hospital campus is a 10-to-15-year project. Investors modeling cash flows from corridor commercial real estate need to use conservative timeline assumptions.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          <strong>Competition from existing healthcare providers.</strong> HCA Healthcare has facilities in the Sarasota–Manatee market, and the SMH campus will enter a market that is not without healthcare competition. The competitive dynamics do not change the commercial real estate thesis, a second or third healthcare provider in a market simply intensifies the corridor&apos;s attractiveness to medical tenants and ancillary services, but they are relevant context for investors tracking the healthcare landscape.
+          <strong>Competition from existing healthcare providers.</strong> HCA Healthcare has facilities in the Sarasota-Manatee market, and the SMH campus will enter a market that is not without healthcare competition. The competitive dynamics do not change the commercial real estate thesis, a second or third healthcare provider in a market simply intensifies the corridor&apos;s attractiveness to medical tenants and ancillary services, but they are relevant context for investors tracking the healthcare landscape.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>Interest rate and financing conditions.</strong> Commercial real estate acquisition and development in the current rate environment requires careful attention to debt costs. Our post on{" "}
@@ -345,7 +345,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
           The Bottom Line: Why This Deal Matters for Manatee County CRE
         </h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Sarasota Memorial&apos;s $60 million land buy is the most significant healthcare real estate commitment in Manatee County&apos;s history. It validates what population growth data has been saying for years: Manatee County is no longer a secondary market in the Tampa Bay–Sarasota corridor. It is a primary growth market with primary-market infrastructure needs, and a major hospital system has put $60 million on the line to meet them.
+          Sarasota Memorial&apos;s $60 million land buy is the most significant healthcare real estate commitment in Manatee County&apos;s history. It validates what population growth data has been saying for years: Manatee County is no longer a secondary market in the Tampa Bay-Sarasota corridor. It is a primary growth market with primary-market infrastructure needs, and a major hospital system has put $60 million on the line to meet them.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           For commercial real estate investors, the opportunity is in the corridor. Medical office, NNN retail, land, and senior housing along the SR 64 / I-75 axis in eastern Manatee County will all benefit as the campus phases develop. The investors and tenants who act on this announcement before the market fully reprices will have the advantage of entry pricing that does not yet reflect a fully realized hospital anchor.
@@ -354,7 +354,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
           For tenants, medical and non-medical alike, the corridor is becoming more valuable every month. The question is whether to act now, while lease rates and purchase prices reflect today&apos;s corridor, or to wait until the hospital is open and pricing reflects what the corridor has become.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          With 23+ years of commercial real estate experience across the Tampa Bay and Sarasota–Manatee markets, I help investors identify and evaluate opportunities like this corridor before the market catches up, and I help medical practices and other tenants find space in emerging markets before they become competitive. Whether you are looking to invest in the Manatee County corridor, lease medical or commercial space near the SMH campus site, or evaluate what this development means for a property you already own, reach out.
+          With 23+ years of commercial real estate experience across the Tampa Bay and Sarasota-Manatee markets, I help investors identify and evaluate opportunities like this corridor before the market catches up, and I help medical practices and other tenants find space in emerging markets before they become competitive. Whether you are looking to invest in the Manatee County corridor, lease medical or commercial space near the SMH campus site, or evaluate what this development means for a property you already own, reach out.
         </p>
 
         <p className="mt-10 text-xs text-[#666666]">Last updated: October 2026</p>
@@ -387,7 +387,7 @@ export default function SarasotaMemorialManateeCampusCREPage() {
               Broker Associate at REMAX Collective | e-PRO, MRP, SRS | REMAX Hall of Fame
             </p>
             <p className="mt-2 text-sm text-[#666666]">
-              Barrett is a Broker Associate at REMAX Collective with 23+ years of real estate experience across Tampa Bay and the Sarasota–Manatee corridor. He helps investors identify emerging commercial opportunities and helps tenants find space in growth markets. Learn more about{" "}
+              Barrett is a Broker Associate at REMAX Collective with 23+ years of real estate experience across Tampa Bay and the Sarasota-Manatee corridor. He helps investors identify emerging commercial opportunities and helps tenants find space in growth markets. Learn more about{" "}
               <Link href="/about" className="text-accent underline">
                 Barrett&apos;s background
               </Link>{" "}

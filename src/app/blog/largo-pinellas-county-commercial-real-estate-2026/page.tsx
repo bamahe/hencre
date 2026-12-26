@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog post — 2026-08-19
+ * Blog post, 2026-08-19
  * Largo FL Commercial Real Estate 2026 | Pinellas County
  * ----------------------------------------------------------------- */
 
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 const faqItems = [
   {
     question: "Is Largo, FL a good market for commercial real estate investment in 2026?",
-    answer: "Yes. Largo offers a combination of strong fundamentals — central Pinellas County location, constrained land supply, diverse demand drivers including healthcare, retail, and industrial — that make it an attractive market for a range of investor profiles. Its position between Clearwater and St. Petersburg gives it consistent commercial demand without the premium pricing of those larger markets.",
+    answer: "Yes. Largo offers a combination of strong fundamentals, central Pinellas County location, constrained land supply, diverse demand drivers including healthcare, retail, and industrial, that make it an attractive market for a range of investor profiles. Its position between Clearwater and St. Petersburg gives it consistent commercial demand without the premium pricing of those larger markets.",
   },
   {
     question: "What types of commercial properties are available in Largo, FL?",
@@ -100,7 +100,7 @@ const relatedLinks = [
   {
     title: "Clearwater Retail Space Guide",
     href: "/blog/clearwater-retail-space-guide",
-    description: "A comprehensive look at retail leasing opportunities in Clearwater, FL — Largo's northern neighbor.",
+    description: "A comprehensive look at retail leasing opportunities in Clearwater, FL, Largo's northern neighbor.",
   },
   {
     title: "How to Calculate Commercial Property ROI",
@@ -164,11 +164,11 @@ export default function BlogPost() {
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <h2>Largo, FL: Pinellas County&apos;s Commercial Real Estate Powerhouse</h2>
-        <p>When most people think of Pinellas County commercial real estate, their minds jump immediately to St. Petersburg or Clearwater. But nestled squarely between those two powerhouses lies Largo — a city of nearly 85,000 residents that has quietly become one of the most compelling commercial real estate markets in the entire Tampa Bay region. In 2026, that quiet buzz is growing louder.</p>
+        <p>When most people think of Pinellas County commercial real estate, their minds jump immediately to St. Petersburg or Clearwater. But nestled squarely between those two powerhouses lies Largo, a city of nearly 85,000 residents that has quietly become one of the most compelling commercial real estate markets in the entire Tampa Bay region. In 2026, that quiet buzz is growing louder.</p>
         <p>Whether you&apos;re a first-time investor, an expanding business owner, or a seasoned CRE professional looking to diversify your Pinellas County portfolio, Largo deserves a serious look. Here&apos;s why.</p>
 
         <h2>Strategic Location in the Heart of Pinellas</h2>
-        <p>Largo&apos;s geographic position is one of its greatest assets. Situated along the US-19 corridor and easily accessible via Ulmerton Road (SR-688), the city functions as a natural crossroads for traffic flowing between Tampa, Clearwater, St. Petersburg, and Florida&apos;s Gulf beaches. This accessibility translates directly into commercial value — particularly for retail, service businesses, and light industrial uses that depend on efficient logistics and high customer visibility.</p>
+        <p>Largo&apos;s geographic position is one of its greatest assets. Situated along the US-19 corridor and easily accessible via Ulmerton Road (SR-688), the city functions as a natural crossroads for traffic flowing between Tampa, Clearwater, St. Petersburg, and Florida&apos;s Gulf beaches. This accessibility translates directly into commercial value, particularly for retail, service businesses, and light industrial uses that depend on efficient logistics and high customer visibility.</p>
         <p>The Pinellas Suncoast Transit Authority (PSTA) provides solid public transit coverage throughout Largo, and the ongoing planning discussions around enhanced regional connectivity continue to position the city for long-term appreciation. For businesses looking to attract employees from across the county, Largo offers a centrally located operational base that few other Pinellas cities can match.</p>
         <p>Explore <Link href="/markets/pinellas" className="text-accent underline">Pinellas County commercial real estate</Link> and compare submarkets across the county.</p>
 
@@ -179,11 +179,11 @@ export default function BlogPost() {
         <p><strong>Downtown Largo:</strong> Central Park Drive and the downtown district have undergone meaningful revitalization in recent years. The city&apos;s investment in streetscaping, the Largo Central Park complex, and public programming has created a legitimate urban core that supports boutique retail, restaurants, professional services, and creative office uses. Mixed-use development projects here have attracted both local entrepreneurs and regional developers.</p>
 
         <h2>Industrial and Flex Space: A Growing Demand Story</h2>
-        <p>Pinellas County&apos;s constrained land supply — the county is essentially built out — has created persistent demand for <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial and flex space</Link> that Largo is well-positioned to satisfy. Light manufacturing, distribution, contractor yards, and last-mile logistics users are actively competing for available square footage across the Largo market.</p>
+        <p>Pinellas County&apos;s constrained land supply, the county is essentially built out, has created persistent demand for <Link href="/commercial/industrial-warehouse" className="text-accent underline">industrial and flex space</Link> that Largo is well-positioned to satisfy. Light manufacturing, distribution, contractor yards, and last-mile logistics users are actively competing for available square footage across the Largo market.</p>
         <p>Investors who acquired industrial properties in Largo over the past several years have seen strong rent growth and low vacancy. As e-commerce and local distribution needs continue to evolve, well-located flex and warehouse assets in Largo represent a compelling long-term hold.</p>
 
         <h2>Healthcare and Medical Office: A Secular Demand Driver</h2>
-        <p>Largo is home to HCA Florida Largo Hospital, one of the largest hospitals in Pinellas County, and a dense network of specialty clinics, urgent care centers, and ancillary medical services surrounding it. Medical office space in Largo benefits from both the aging demographics of Pinellas County — which skews significantly older than state and national averages — and the continued growth in outpatient care delivery models.</p>
+        <p>Largo is home to HCA Florida Largo Hospital, one of the largest hospitals in Pinellas County, and a dense network of specialty clinics, urgent care centers, and ancillary medical services surrounding it. Medical office space in Largo benefits from both the aging demographics of Pinellas County, which skews significantly older than state and national averages, and the continued growth in outpatient care delivery models.</p>
         <p>For investors, medical office assets in Largo offer characteristics that many CRE professionals prize: long-term leases, creditworthy tenants, and uses that are fundamentally resistant to remote-work disruption or e-commerce competition. Explore <Link href="/services/investment-sales" className="text-accent underline">investment sales services</Link> to evaluate income-producing assets in this sector.</p>
 
         <h2>Retail Resilience and Redevelopment Opportunity</h2>
@@ -195,7 +195,7 @@ export default function BlogPost() {
         <p>With land constrained across Pinellas County and demand fundamentals remaining strong across multiple asset classes, Largo stands out as a market where the supply-demand equation consistently favors owners and long-term investors. Read about <Link href="/blog/largo-pinellas-county-commercial-real-estate-2026" className="text-accent underline">Pinellas County market trends</Link> and the <Link href="/services/landlord-leasing" className="text-accent underline">landlord leasing services</Link> HenCRE provides to property owners across the county.</p>
 
         <h2>Working with a Local CRE Expert</h2>
-        <p>Navigating Largo&apos;s commercial real estate market — from zoning and permitting nuances to identifying off-market opportunities — requires local expertise. Whether you&apos;re evaluating your first acquisition, relocating your business, or expanding an existing portfolio, working with a broker who knows Pinellas County&apos;s submarkets intimately can make a material difference in your outcomes. At HenCRE, we specialize in connecting clients with the right commercial opportunities throughout the Tampa Bay region, including Largo and greater Pinellas County. Learn more about <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link> and <Link href="/services/dispositions" className="text-accent underline">commercial dispositions</Link>.</p>
+        <p>Navigating Largo&apos;s commercial real estate market, from zoning and permitting nuances to identifying off-market opportunities, requires local expertise. Whether you&apos;re evaluating your first acquisition, relocating your business, or expanding an existing portfolio, working with a broker who knows Pinellas County&apos;s submarkets intimately can make a material difference in your outcomes. At HenCRE, we specialize in connecting clients with the right commercial opportunities throughout the Tampa Bay region, including Largo and greater Pinellas County. Learn more about <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link> and <Link href="/services/dispositions" className="text-accent underline">commercial dispositions</Link>.</p>
 
         {/* ---- Mid-article CTA ---- */}
         <div className="my-10 rounded-lg bg-[#1a1a1a] p-8 text-center text-white">
