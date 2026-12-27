@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-09-30
+ * Auto-generated blog post, 2026-09-30
  * Valrico, FL Commercial Real Estate: Opportunities in Hillsborough County's Growing Suburban Market
  * ----------------------------------------------------------------- */
 
@@ -245,6 +245,12 @@ export default function BlogPost() {
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching Valrico and Hillsborough County? See <Link href="/markets/hillsborough" className="text-accent underline">Hillsborough County market data</Link>, <Link href="/blog/riverview-hillsborough-county-commercial-real-estate-2026" className="text-accent underline">Riverview</Link>, <Link href="/blog/sba-504-loan-commercial-real-estate-tampa-bay" className="text-accent underline">SBA 504 loans</Link> and the <Link href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</Link>.
+        </p>
+      </section>
     </>
   );
 }

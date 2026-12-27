@@ -8347,3 +8347,14 @@ For each market page:
 For each blog post: replaced em/en dashes with commas or hyphens.
 
 Notes: No new market data added (no unverified claims introduced; competitor research skipped). All county market pages now have the Related section. Next run: add sourced local data to thin county pages, and clean remaining blog dashes (sarasota-county-commercial-real-estate-2026, tampa-bay-apartment-market-q4-2026, tampa-retail-storefront-space-guide, valrico-hillsborough-county-commercial-real-estate-2026, new-port-richey-commercial-real-estate-investors, historic-gas-plant-district-st-pete-cre-2026, 5-mistakes-first-time-commercial-tenants-make).
+
+## Batch 107 -- 2026-12-27
+
+**Build:** `npm run build` could not complete in this sandbox (Google Fonts fetch blocked, unrelated to the changes). `tsc --noEmit` is clean and ESLint error count on changed files is unchanged from baseline (130). | **Pages improved:** 10 (blog posts)
+
+Pages: `/blog/sarasota-county-commercial-real-estate-2026`, `/blog/tampa-bay-apartment-market-q4-2026`, `/blog/tampa-retail-storefront-space-guide`, `/blog/valrico-hillsborough-county-commercial-real-estate-2026`, `/blog/new-port-richey-commercial-real-estate-investors`, `/blog/historic-gas-plant-district-st-pete-cre-2026`, `/blog/5-mistakes-first-time-commercial-tenants-make`, `/blog/bradenton-office-space-professional-services-firms`, `/blog/dunedin-commercial-real-estate-landlord-investment-guide`, `/blog/florida-property-insurance-tampa-bay-cre-2026`
+
+- Replaced em/en dashes with commas, hyphens or "to" in visible text, FAQs and comments
+- Added a "Related Resources" section with internal links (county market, neighboring posts, services, calculators) to sarasota, new-port-richey, tampa-retail and valrico posts (verified targets exist)
+
+Notes: No new market data added (competitor research skipped; no unverified claims). About 21 blog posts still contain dashes. Next run: continue that cleanup, then add sourced local data.

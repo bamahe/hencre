@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog: Historic Gas Plant District – St. Petersburg CRE 2026
+ * Blog: Historic Gas Plant District - St. Petersburg CRE 2026
  * Hines + Rays break ground on an 86-acre, $6.5B mixed-use megaproject
  * at the Tropicana Field site. What it means for St. Pete CRE investors
  * and tenants, and the ripple effects across Pinellas County.

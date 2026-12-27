@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-09-23
+ * Auto-generated blog post, 2026-09-23
  * Dunedin CRE Investment: What Landlords Need to Know
  * ----------------------------------------------------------------- */
 

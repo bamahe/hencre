@@ -83,7 +83,7 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Tampa Bay Apartment Market Q4 2026",
       description:
-        "Higher interest rates are squeezing Tampa Bay apartment owners heading into Q4 2026. Vacancy has risen to 7–8%, rent growth has flattened, and floating-rate loans are forcing decisions. A full market update for multifamily owners, buyers, and investors.",
+        "Higher interest rates are squeezing Tampa Bay apartment owners heading into Q4 2026. Vacancy has risen to 7 to 8%, rent growth has flattened, and floating-rate loans are forcing decisions. A full market update for multifamily owners, buyers, and investors.",
       datePublished: "2026-10-13",
       dateModified: "2026-11-06",
       author: {
@@ -177,7 +177,7 @@ export default function TampaBayApartmentMarketQ4Page() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1600&h=900&fit=crop"
         title="Tampa Bay Apartment Market Q4 2026"
-        subtitle="Higher rates are squeezing owners. Vacancy has risen to 7–8%. Rent growth has flattened. Here is what multifamily owners, buyers, and investors need to know heading into year-end."
+        subtitle="Higher rates are squeezing owners. Vacancy has risen to 7 to 8%. Rent growth has flattened. Here is what multifamily owners, buyers, and investors need to know heading into year-end."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">

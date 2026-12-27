@@ -190,7 +190,7 @@ export default function TenantMistakesPage() {
           This is the number one mistake, and it is the most expensive. When a landlord quotes $18 per square foot, most first-time tenants assume that is their cost. In a <Link href="/insights/nnn-lease-explained" className="text-accent underline">NNN lease</Link>, it is not, not even close. You need to add property taxes, insurance, and <Link href="/insights/cam-charges-explained" className="text-accent underline">common area maintenance (CAM) charges</Link> on top of that base rent.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          I have seen tenants sign leases thinking they were getting a great deal, only to discover that their actual monthly cost is 30% to 50% higher than the base rent they negotiated. Always ask for the total occupancy cost — base rent plus all additional charges — before comparing spaces.
+          I have seen tenants sign leases thinking they were getting a great deal, only to discover that their actual monthly cost is 30% to 50% higher than the base rent they negotiated. Always ask for the total occupancy cost, base rent plus all additional charges, before comparing spaces.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           <strong>How to avoid it:</strong> Request a detailed breakdown of all charges before signing. Calculate your total annual and monthly cost, including base rent, NNN expenses, utility estimates, and any required insurance. Compare spaces on an all-in-cost basis, not just base rent.
@@ -236,7 +236,7 @@ export default function TenantMistakesPage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">Mistake 4: Underestimating Build-Out Costs and Timelines</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          Most commercial spaces are delivered as a &ldquo;vanilla shell&rdquo; or in as-is condition. You are responsible for building out the interior to suit your business — flooring, walls, lighting, plumbing, electrical, fixtures, and signage. These costs add up fast, and the construction timeline almost always takes longer than expected.
+          Most commercial spaces are delivered as a &ldquo;vanilla shell&rdquo; or in as-is condition. You are responsible for building out the interior to suit your business, flooring, walls, lighting, plumbing, electrical, fixtures, and signage. These costs add up fast, and the construction timeline almost always takes longer than expected.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           Meanwhile, your lease clock may be ticking. If your rent starts on the lease commencement date but your build-out is not done, you are paying rent on a space you cannot use.
