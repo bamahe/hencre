@@ -8358,3 +8358,14 @@ Pages: `/blog/sarasota-county-commercial-real-estate-2026`, `/blog/tampa-bay-apa
 - Added a "Related Resources" section with internal links (county market, neighboring posts, services, calculators) to sarasota, new-port-richey, tampa-retail and valrico posts (verified targets exist)
 
 Notes: No new market data added (competitor research skipped; no unverified claims). About 21 blog posts still contain dashes. Next run: continue that cleanup, then add sourced local data.
+
+## Batch 108 -- 2026-12-28
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (blog posts)
+
+Pages: `/blog/dunedin-nnn-mixed-use-landlord-investment-strategy-pinellas`, `/blog/land-o-lakes-nnn-landlord-investment-strategy-pasco`, `/blog/largo-pinellas-county-commercial-real-estate-2026`, `/blog/new-port-richey-warehouse-distribution-space-guide`, `/blog/riverview-commercial-property-management-office-space-guide`, `/blog/riverview-hillsborough-nnn-retail-landlord-investment`, `/blog/sarasota-memorial-manatee-campus-medical-cre-2026`, `/blog/tampa-hillsborough-county-commercial-real-estate-2026`, `/blog/wesley-chapel-pasco-county-commercial-real-estate-2026`, `/blog/winter-haven-polk-county-commercial-real-estate`
+
+- Replaced em/en dashes with commas or hyphens in visible text, FAQs and comments
+- Removed duplicated "| HenCRE" from meta titles where present (layout template appends it)
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Remaining blog posts with dashes: about 11 (e.g. tampa-bay-charter-school-education-commercial-real-estate-2026, sba-504-loan-commercial-real-estate-tampa-bay, tampa-bay-tenant-improvement-allowance-guide-2026, tampa-bay-veterinary-clinic-nnn-investment-2026, land-o-lakes-restaurant-food-service-commercial-space-guide, winter-haven-fitness-gym-wellness-commercial-space, largo-commercial-real-estate-market-guide-2026, largo-nnn-landlord-investment-strategy-pinellas, riverview-restaurant-food-service-commercial-space-guide, riverview-hillsborough-county-commercial-real-estate-2026, new-port-richey-pasco-county-commercial-real-estate-2026, blog index). Next run: finish those, then add sourced local data.

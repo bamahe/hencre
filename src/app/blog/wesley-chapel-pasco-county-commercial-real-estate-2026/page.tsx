@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog post — 2026-08-21
+ * Blog post, 2026-08-21
  * Wesley Chapel Commercial Real Estate 2026 | Pasco County
  * ----------------------------------------------------------------- */
 

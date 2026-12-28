@@ -8,7 +8,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-11-27
+ * Auto-generated blog post, 2026-11-27
  * New Port Richey Warehouse Space: Tenant Guide 2026
  * ----------------------------------------------------------------- */
 

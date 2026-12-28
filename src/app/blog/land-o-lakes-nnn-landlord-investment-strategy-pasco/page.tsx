@@ -13,11 +13,11 @@ import SchemaOrg from "@/components/SchemaOrg";
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Land O’ Lakes NNN Investment Strategy 2026 | HenCRE",
+  title: "Land O’ Lakes NNN Investment Strategy 2026",
   description: "Land O’ Lakes NNN retail investments offer strong fundamentals. Call Barrett Henry at (813) 733-7907 to find the right deal in Pasco County.",
   alternates: { canonical: "https://hencre.com/blog/land-o-lakes-nnn-landlord-investment-strategy-pasco" },
   openGraph: {
-    title: "Land O’ Lakes NNN Investment Strategy 2026 | HenCRE",
+    title: "Land O’ Lakes NNN Investment Strategy 2026",
     description: "Land O' Lakes NNN retail investments offer strong fundamentals. Call Barrett Henry at (813) 733-7907 to find the right deal in Pasco County.",
     url: "https://hencre.com/blog/land-o-lakes-nnn-landlord-investment-strategy-pasco",
     type: "article",

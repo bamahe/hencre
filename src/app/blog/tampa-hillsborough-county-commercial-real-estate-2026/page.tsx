@@ -9,17 +9,17 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog post — 2026-08-26
+ * Blog post, 2026-08-26
  * Tampa & Hillsborough County Commercial Real Estate: 2026 Market Guide
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Tampa & Hillsborough County CRE 2026 | HenCRE",
+  title: "Tampa & Hillsborough County CRE 2026",
   description:
     "Explore Tampa and Hillsborough County commercial real estate in 2026. Office, retail, industrial, and investment opportunities across one of Florida's fastest-growing metros.",
   alternates: { canonical: "https://hencre.com/blog/tampa-hillsborough-county-commercial-real-estate-2026" },
   openGraph: {
-    title: "Tampa & Hillsborough County CRE 2026 | HenCRE",
+    title: "Tampa & Hillsborough County CRE 2026",
     description:
       "Explore Tampa and Hillsborough County commercial real estate in 2026. Office, retail, industrial, and investment opportunities across one of Florida's fastest-growing metros.",
     url: "https://hencre.com/blog/tampa-hillsborough-county-commercial-real-estate-2026",
