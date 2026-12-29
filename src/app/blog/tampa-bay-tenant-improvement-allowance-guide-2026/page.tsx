@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Tenant Improvement Allowance in Tampa Bay: 2026 Guide | HenCRE",
+  title: "Tenant Improvement Allowance in Tampa Bay: 2026 Guide",
   description:
     "What is a tenant improvement allowance, how much should you expect in Tampa Bay, and how do you negotiate one? Complete 2026 guide for office, retail, and industrial tenants.",
   alternates: { canonical: "https://hencre.com/blog/tampa-bay-tenant-improvement-allowance-guide-2026" },
@@ -240,7 +240,7 @@ export default function TenantImprovementAllowanceGuidePage() {
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Does a TI Allowance Actually Cover?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          The lease defines what the TI allowance can be spent on — and not every landlord defines it the same way. Items typically covered include:
+          The lease defines what the TI allowance can be spent on, and not every landlord defines it the same way. Items typically covered include:
         </p>
         <ul className="mt-4 list-disc pl-6 text-[#666666] leading-relaxed space-y-2">
           <li><strong>Partitioning and framing.</strong> New walls, doors, and room configurations.</li>
@@ -373,7 +373,7 @@ export default function TenantImprovementAllowanceGuidePage() {
 
       <CTASection
         heading="Negotiating a Commercial Lease in Tampa Bay?"
-        body="Barrett reviews buildout costs, TI allowance structures, and total lease economics on behalf of tenants across Tampa Bay. Tenant representation is typically free — the landlord pays the broker fee. Call 813-765-7483."
+        body="Barrett reviews buildout costs, TI allowance structures, and total lease economics on behalf of tenants across Tampa Bay. Tenant representation is typically free, the landlord pays the broker fee. Call 813-765-7483."
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
@@ -381,6 +381,12 @@ export default function TenantImprovementAllowanceGuidePage() {
       <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
         <p className="text-xs text-[#666666]">Last updated: November 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching Tenant improvement allowances? Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. See our <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/investment-sales" className="text-accent underline">investment sales</Link>, <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>, and these related guides: <Link href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">5 Mistakes First-Time Commercial Tenants Make</Link>, <Link href="/blog/tampa-bay-commercial-lease-renewal-strategy-2026" className="text-accent underline">Tampa Bay Commercial Lease Renewal Strategy 2026</Link>, <Link href="/blog/how-commercial-leases-differ-from-residential" className="text-accent underline">How Commercial Leases Differ From Residential</Link>. You can also <Link href="/about" className="text-accent underline">learn about Barrett</Link> or <Link href="/contact" className="text-accent underline">contact HenCRE</Link>.
+        </p>
+      </section>
     </>
   );
 }

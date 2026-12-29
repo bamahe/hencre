@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "SBA 504 Loans for Commercial Real Estate in Tampa Bay | HenCRE",
+  title: "SBA 504 Loans for Commercial Real Estate in Tampa Bay",
   description:
     "Tampa Bay business owners use SBA 504 loans to buy their own commercial space with as little as 10% down. Rates, eligible properties, and the process, explained by Barrett Henry.",
   alternates: { canonical: "https://hencre.com/blog/sba-504-loan-commercial-real-estate-tampa-bay" },
@@ -54,7 +54,7 @@ const faqItems = [
   {
     question: "Is an SBA 7(a) or SBA 504 loan better for buying commercial real estate?",
     answer:
-      "For purchasing commercial real estate, the SBA 504 is usually the better choice. The 504 offers lower fixed rates, longer terms (20–25 years on the SBA portion), and higher loan amounts on the real estate component. The SBA 7(a) is more flexible, it can be used for working capital, equipment, and real estate together, but it typically carries a variable rate tied to prime and has a maximum loan size of $5 million. If the primary goal is acquiring a building, the 504 structure delivers lower monthly payments and rate certainty.",
+      "For purchasing commercial real estate, the SBA 504 is usually the better choice. The 504 offers lower fixed rates, longer terms (20-25 years on the SBA portion), and higher loan amounts on the real estate component. The SBA 7(a) is more flexible, it can be used for working capital, equipment, and real estate together, but it typically carries a variable rate tied to prime and has a maximum loan size of $5 million. If the primary goal is acquiring a building, the 504 structure delivers lower monthly payments and rate certainty.",
   },
 ];
 
@@ -219,12 +219,12 @@ export default function Sba504LoanTampaBayPage() {
           <li><strong>Medical and dental offices.</strong> Healthcare practices are among the most active owner-users in the SBA 504 program. Read our{" "}
             <Link href="/blog/tampa-bay-medical-office-real-estate-2026" className="text-accent underline">Tampa Bay medical office guide</Link>{" "}
             for more on this sector.</li>
-          <li><strong>Auto service, light manufacturing, and special-use.</strong> These work but may carry a higher down payment (15–20%) depending on the lender&apos;s assessment of the property&apos;s resale utility.</li>
+          <li><strong>Auto service, light manufacturing, and special-use.</strong> These work but may carry a higher down payment (15-20%) depending on the lender&apos;s assessment of the property&apos;s resale utility.</li>
         </ul>
 
         <h2 className="mt-10 text-2xl font-bold text-black">What Are SBA 504 Rates in Mid-2026?</h2>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          SBA 504 debenture rates are set monthly based on the 10-year U.S. Treasury rate and are fixed for the life of the loan. In mid-2026, the 504 debenture rate for a 20-year term is running in the 5.5% to 6.5% range, modestly higher than the 2021–2022 historic lows but competitive against conventional commercial mortgage alternatives.
+          SBA 504 debenture rates are set monthly based on the 10-year U.S. Treasury rate and are fixed for the life of the loan. In mid-2026, the 504 debenture rate for a 20-year term is running in the 5.5% to 6.5% range, modestly higher than the 2021-2022 historic lows but competitive against conventional commercial mortgage alternatives.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
           The conventional first mortgage portion (typically 50% of project cost) carries a rate set by the bank, usually ranging from 6.5% to 8% for strong borrowers in today&apos;s environment. The blended effective rate on the combined first and second mortgage tends to land meaningfully below a conventional stand-alone commercial mortgage at the same loan-to-value.
@@ -344,6 +344,12 @@ export default function Sba504LoanTampaBayPage() {
       <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
         <p className="text-xs text-[#666666]">Last updated: November 2026</p>
       </div>
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching SBA 504 financing? Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. See our <Link href="/calculators/commercial-mortgage" className="text-accent underline">commercial mortgage calculator</Link>, <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/investment-sales" className="text-accent underline">investment sales</Link>, <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>, and these related guides: <Link href="/blog/tampa-bay-commercial-mortgage-rates-2026" className="text-accent underline">Tampa Bay Commercial Mortgage Rates 2026</Link>, <Link href="/blog/commercial-property-due-diligence-timeline" className="text-accent underline">Commercial Property Due Diligence Timeline</Link>, <Link href="/blog/5-mistakes-first-time-commercial-tenants-make" className="text-accent underline">5 Mistakes First-Time Commercial Tenants Make</Link>. You can also <Link href="/about" className="text-accent underline">learn about Barrett</Link> or <Link href="/contact" className="text-accent underline">contact HenCRE</Link>.
+        </p>
+      </section>
     </>
   );
 }

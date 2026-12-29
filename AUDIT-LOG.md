@@ -8369,3 +8369,15 @@ Pages: `/blog/dunedin-nnn-mixed-use-landlord-investment-strategy-pinellas`, `/bl
 - Removed duplicated "| HenCRE" from meta titles where present (layout template appends it)
 
 Notes: No new market data added (no unverified claims; competitor research skipped). Remaining blog posts with dashes: about 11 (e.g. tampa-bay-charter-school-education-commercial-real-estate-2026, sba-504-loan-commercial-real-estate-tampa-bay, tampa-bay-tenant-improvement-allowance-guide-2026, tampa-bay-veterinary-clinic-nnn-investment-2026, land-o-lakes-restaurant-food-service-commercial-space-guide, winter-haven-fitness-gym-wellness-commercial-space, largo-commercial-real-estate-market-guide-2026, largo-nnn-landlord-investment-strategy-pinellas, riverview-restaurant-food-service-commercial-space-guide, riverview-hillsborough-county-commercial-real-estate-2026, new-port-richey-pasco-county-commercial-real-estate-2026, blog index). Next run: finish those, then add sourced local data.
+
+## Batch 109 -- 2026-12-29
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (blog posts)
+
+Pages: `/blog/clearwater-industrial-flex-space-guide-2026`, `/blog/dunedin-pinellas-county-commercial-real-estate-2026`, `/blog/land-o-lakes-restaurant-food-service-commercial-space-guide`, `/blog/largo-commercial-real-estate-market-guide-2026`, `/blog/new-port-richey-pasco-county-commercial-real-estate-2026`, `/blog/parrish-fl-commercial-real-estate-2026`, `/blog/riverview-restaurant-food-service-commercial-space-guide`, `/blog/sba-504-loan-commercial-real-estate-tampa-bay`, `/blog/land-o-lakes-nnn-landlord-investment-strategy-pasco`, `/blog/tampa-bay-tenant-improvement-allowance-guide-2026`
+
+- Replaced em/en dashes and " -- " with commas or hyphens in visible text, FAQs and metadata
+- Removed duplicated "| HenCRE" from meta titles (layout template appends it)
+- Added a "Related Resources" section with about 9 internal links (county market or service page, services, calculator, 3 related posts with verified targets, about, contact) and a Barrett EEAT line (Broker Associate, REMAX Collective, 23+ years)
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Remaining blog posts with dashes: largo-nnn-landlord-investment-strategy-pinellas, riverview-hillsborough-county-commercial-real-estate-2026 (code comments only), port-tampa-bay-expansion-industrial-cre-investors, sarasota-nnn-landlord-investment-strategy-sarasota-county, tampa-bay-charter-school-education-commercial-real-estate-2026, tampa-bay-cre-debt-maturity-wall-2026, tampa-bay-retail-market-q3-2026, tampa-bay-veterinary-clinic-nnn-investment-2026, winter-haven-fitness-gym-wellness-commercial-space, riverview-hillsborough-county-commercial-real-estate-2026. Next run: finish those, then add sourced local data.

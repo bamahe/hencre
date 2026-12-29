@@ -217,7 +217,7 @@ export default function BlogPost() {
             height={500}
             className="w-full object-cover"
           />
-          <p className="mt-2 text-xs text-[#999999] text-center">Parrish&apos;s rapid residential buildout -- communities like North River Ranch are driving commercial demand that current inventory cannot yet meet.</p>
+          <p className="mt-2 text-xs text-[#999999] text-center">Parrish&apos;s rapid residential buildout, communities like North River Ranch are driving commercial demand that current inventory cannot yet meet.</p>
         </div>
 
         {/* ---- Mid-article CTA ---- */}
@@ -272,6 +272,12 @@ export default function BlogPost() {
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching Parrish? Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. See our <Link href="/markets/manatee" className="text-accent underline">Manatee County market data</Link>, <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/investment-sales" className="text-accent underline">investment sales</Link>, <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>, and these related guides: <Link href="/blog/bradenton-office-space-professional-services-firms" className="text-accent underline">Bradenton Office Space for Professional Services Firms</Link>, <Link href="/blog/sarasota-county-commercial-real-estate-2026" className="text-accent underline">Sarasota County Commercial Real Estate 2026 | Market Guide</Link>, <Link href="/blog/tampa-bay-commercial-mortgage-rates-2026" className="text-accent underline">Tampa Bay Commercial Mortgage Rates 2026</Link>. You can also <Link href="/about" className="text-accent underline">learn about Barrett</Link> or <Link href="/contact" className="text-accent underline">contact HenCRE</Link>.
+        </p>
+      </section>
     </>
   );
 }

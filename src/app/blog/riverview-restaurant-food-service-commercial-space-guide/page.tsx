@@ -9,16 +9,16 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-09-16
+ * Auto-generated blog post, 2026-09-16
  * Riverview Restaurant Space: Find the Right Spot
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Riverview Restaurant Space: Find the Right Spot | HenCRE",
+  title: "Riverview Restaurant Space: Find the Right Spot",
   description: "Looking for restaurant or food service space in Riverview, FL? Barrett Henry, Broker Associate at REMAX Collective, covers what to know before you sign. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/blog/riverview-restaurant-food-service-commercial-space-guide" },
   openGraph: {
-    title: "Riverview Restaurant Space: Find the Right Spot | HenCRE",
+    title: "Riverview Restaurant Space: Find the Right Spot",
     description: "Looking for restaurant or food service space in Riverview, FL? Barrett Henry, Broker Associate at REMAX Collective, covers what to know before you sign. Call (813) 733-7907.",
     url: "https://hencre.com/blog/riverview-restaurant-food-service-commercial-space-guide",
     type: "article",
@@ -115,7 +115,7 @@ const schema = {
     },
     {
       "@type": "BlogPosting",
-      headline: "Riverview Restaurant Space: Find the Right Spot | HenCRE",
+      headline: "Riverview Restaurant Space: Find the Right Spot",
       description: "Looking for restaurant or food service space in Riverview, FL? Barrett Henry, Broker Associate at REMAX Collective, covers what to know before you sign. Call (813) 733-7907.",
       datePublished: "2026-09-16",
       dateModified: "2026-12-14",
@@ -219,6 +219,12 @@ export default function BlogPost() {
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching Riverview restaurant space? Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. See our <Link href="/markets/hillsborough" className="text-accent underline">Hillsborough County market data</Link>, <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/investment-sales" className="text-accent underline">investment sales</Link>, <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>, and these related guides: <Link href="/blog/riverview-fl-commercial-real-estate-2026" className="text-accent underline">Riverview FL Commercial Real Estate 2026: Market Guide</Link>, <Link href="/blog/riverview-fl-retail-leasing-guide" className="text-accent underline">Riverview, FL Retail Leasing Guide for Tenants &amp; Investors</Link>, <Link href="/blog/riverview-hillsborough-nnn-retail-landlord-investment" className="text-accent underline">Riverview FL NNN &amp; Retail Investment Guide 2026</Link>. You can also <Link href="/about" className="text-accent underline">learn about Barrett</Link> or <Link href="/contact" className="text-accent underline">contact HenCRE</Link>.
+        </p>
+      </section>
     </>
   );
 }

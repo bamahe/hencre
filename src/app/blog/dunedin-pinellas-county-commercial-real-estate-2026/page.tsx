@@ -14,11 +14,11 @@ import SchemaOrg from "@/components/SchemaOrg";
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
-  title: "Dunedin FL Commercial Real Estate 2026 | HenCRE",
+  title: "Dunedin FL Commercial Real Estate 2026",
   description: "Explore Dunedin, Pinellas County's commercial real estate market in 2026. Discover retail, office, and mixed-use investment opportunities in this thriving Gulf Coast town.",
   alternates: { canonical: "https://hencre.com/blog/dunedin-pinellas-county-commercial-real-estate-2026" },
   openGraph: {
-    title: "Dunedin FL Commercial Real Estate 2026 | HenCRE",
+    title: "Dunedin FL Commercial Real Estate 2026",
     description: "Explore Dunedin, Pinellas County's commercial real estate market in 2026. Discover retail, office, and mixed-use investment opportunities in this thriving Gulf Coast town.",
     url: "https://hencre.com/blog/dunedin-pinellas-county-commercial-real-estate-2026",
     type: "article",
@@ -39,7 +39,7 @@ const schema = {
     },
     {
       "@type": "BlogPosting",
-      headline: "Dunedin FL Commercial Real Estate 2026 | HenCRE",
+      headline: "Dunedin FL Commercial Real Estate 2026",
       description: "Explore Dunedin, Pinellas County's commercial real estate market in 2026. Discover retail, office, and mixed-use investment opportunities in this thriving Gulf Coast town.",
       datePublished: "2026-09-07",
       dateModified: "2026-11-08",
@@ -65,7 +65,7 @@ const schema = {
         {
           "@type": "Question",
           name: "What types of businesses do well in Dunedin, FL?",
-          acceptedAnswer: { "@type": "Answer", text: "Businesses that align with Dunedin's community character tend to perform best -- think boutique retail, breweries, restaurants, wellness studios, creative services, and healthcare providers. National chains are less common and generally less favored by the local consumer base." },
+          acceptedAnswer: { "@type": "Answer", text: "Businesses that align with Dunedin's community character tend to perform best, think boutique retail, breweries, restaurants, wellness studios, creative services, and healthcare providers. National chains are less common and generally less favored by the local consumer base." },
         },
         {
           "@type": "Question",
@@ -236,6 +236,12 @@ export default function BlogPost() {
         buttonText="Contact Barrett"
         buttonHref="/contact"
       />
+      <section className="mx-auto max-w-3xl px-4 pb-6 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-bold text-black">Related Resources</h2>
+        <p className="mt-4 text-[#666666] leading-relaxed">
+          Researching Dunedin? Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of real estate experience. See our <Link href="/markets/pinellas" className="text-accent underline">Pinellas County market data</Link>, <Link href="/services/tenant-representation" className="text-accent underline">tenant representation</Link>, <Link href="/services/investment-sales" className="text-accent underline">investment sales</Link>, <Link href="/calculators/cap-rate" className="text-accent underline">cap rate calculator</Link>, and these related guides: <Link href="/blog/dunedin-commercial-real-estate-landlord-investment-guide" className="text-accent underline">Dunedin CRE Investment: What Landlords Need to Know</Link>, <Link href="/blog/north-pinellas-dunedin-tarpon-springs-commercial-real-estate-2026" className="text-accent underline">North Pinellas Commercial Real Estate 2026</Link>, <Link href="/blog/dunedin-nnn-mixed-use-landlord-investment-strategy-pinellas" className="text-accent underline">Dunedin CRE: NNN &amp; Mixed-Use Investment Guide</Link>. You can also <Link href="/about" className="text-accent underline">learn about Barrett</Link> or <Link href="/contact" className="text-accent underline">contact HenCRE</Link>.
+        </p>
+      </section>
     </>
   );
 }
