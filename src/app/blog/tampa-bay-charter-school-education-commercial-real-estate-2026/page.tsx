@@ -16,7 +16,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Tampa Bay Charter School & Education Commercial Real Estate 2026 | HenCRE",
   description:
-    "Charter schools, private academies, and faith-based education operators are actively acquiring commercial property across Tampa Bay. Recent deals topped $12M–$14M. Here is what investors and buyers need to know.",
+    "Charter schools, private academies, and faith-based education operators are actively acquiring commercial property across Tampa Bay. Recent deals topped $12M-$14M. Here is what investors and buyers need to know.",
   alternates: {
     canonical:
       "https://hencre.com/blog/tampa-bay-charter-school-education-commercial-real-estate-2026",
@@ -86,7 +86,7 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Tampa Bay Charter School & Education Commercial Real Estate 2026",
       description:
-        "Charter schools, private academies, and faith-based education operators are actively acquiring commercial property across Tampa Bay. Recent deals topped $12M–$14M. Here is what investors and buyers need to know.",
+        "Charter schools, private academies, and faith-based education operators are actively acquiring commercial property across Tampa Bay. Recent deals topped $12M-$14M. Here is what investors and buyers need to know.",
       datePublished: "2026-11-13",
       dateModified: "2026-11-26",
       author: {

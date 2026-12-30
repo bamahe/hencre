@@ -17,7 +17,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 export const metadata: Metadata = {
   title: "Tampa Bay Veterinary Clinic NNN Investment 2026 | HenCRE",
   description:
-    "Corporate veterinary consolidators are signing 10–15 year NNN leases across Tampa Bay's pet care market. Here is what investors need to know about vet clinic cap rates, lease structures, and due diligence in 2026.",
+    "Corporate veterinary consolidators are signing 10-15 year NNN leases across Tampa Bay's pet care market. Here is what investors need to know about vet clinic cap rates, lease structures, and due diligence in 2026.",
   alternates: { canonical: "https://hencre.com/blog/tampa-bay-veterinary-clinic-nnn-investment-2026" },
   openGraph: {
     title: "Tampa Bay Veterinary Clinic NNN Investment 2026",
@@ -84,7 +84,7 @@ const schema = {
       "@type": "BlogPosting",
       headline: "Tampa Bay Veterinary Clinic NNN Investment 2026",
       description:
-        "Corporate veterinary consolidators are signing 10–15 year NNN leases across Tampa Bay. Here is what investors need to know about vet clinic cap rates, lease structures, and due diligence in 2026.",
+        "Corporate veterinary consolidators are signing 10-15 year NNN leases across Tampa Bay. Here is what investors need to know about vet clinic cap rates, lease structures, and due diligence in 2026.",
       datePublished: "2026-10-08",
       dateModified: "2026-11-28",
       author: {
@@ -176,7 +176,7 @@ export default function TampaBayVetClinicNNNPage() {
       <Hero
         backgroundImage="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=1600&h=900&fit=crop"
         title="Tampa Bay Veterinary Clinic NNN Investment 2026"
-        subtitle="Corporate consolidators. 10–15 year leases. Recession-resistant demand from a pet-owning metro. Veterinary clinic NNN is one of the fastest-growing categories in single-tenant net lease, here is what Tampa Bay investors need to know."
+        subtitle="Corporate consolidators. 10-15 year leases. Recession-resistant demand from a pet-owning metro. Veterinary clinic NNN is one of the fastest-growing categories in single-tenant net lease, here is what Tampa Bay investors need to know."
       />
 
       <article className="prose-hencre mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">

@@ -148,7 +148,7 @@ const relatedLinks = [
   {
     title: "East Tampa US-301 Industrial Corridor 2026",
     href: "/blog/east-tampa-us-301-industrial-corridor-2026",
-    description: "The US-301 corridor's role as Tampa's inland industrial spine -- complementary to the port's waterfront logistics activity.",
+    description: "The US-301 corridor's role as Tampa's inland industrial spine, complementary to the port's waterfront logistics activity.",
   },
   {
     title: "Investment Sales Services",

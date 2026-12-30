@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Blog: Largo NNN Landlord Investment Strategy — Pinellas County
+ * Blog: Largo NNN Landlord Investment Strategy, Pinellas County
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {

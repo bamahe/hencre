@@ -289,7 +289,7 @@ export default function BlogPost() {
       </section>
 
       <CTASection
-        heading="Sarasota NNN Deals Move Fast -- Don&apos;t Miss the Window"
+        heading="Sarasota NNN Deals Move Fast, Don&apos;t Miss the Window"
         body="Quality NNN assets in supply-constrained markets like Sarasota rarely sit on the market long, and the best deals often trade before they are publicly listed. Call Barrett Henry at (813) 733-7907 or reach out through hencre.com to get ahead of the competition with an advisor who knows this market inside and out."
         buttonText="Contact Barrett"
         buttonHref="/contact"

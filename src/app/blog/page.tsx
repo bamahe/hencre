@@ -6,7 +6,7 @@ import rawManifest from "@/../public/data/blog-manifest.json";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Blog Index — reads from blog-manifest.json at build time.
+ * Blog Index, reads from blog-manifest.json at build time.
  * Auto-updated by the content engine cron.
  * ----------------------------------------------------------------- */
 

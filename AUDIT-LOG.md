@@ -8381,3 +8381,13 @@ Pages: `/blog/clearwater-industrial-flex-space-guide-2026`, `/blog/dunedin-pinel
 - Added a "Related Resources" section with about 9 internal links (county market or service page, services, calculator, 3 related posts with verified targets, about, contact) and a Barrett EEAT line (Broker Associate, REMAX Collective, 23+ years)
 
 Notes: No new market data added (no unverified claims; competitor research skipped). Remaining blog posts with dashes: largo-nnn-landlord-investment-strategy-pinellas, riverview-hillsborough-county-commercial-real-estate-2026 (code comments only), port-tampa-bay-expansion-industrial-cre-investors, sarasota-nnn-landlord-investment-strategy-sarasota-county, tampa-bay-charter-school-education-commercial-real-estate-2026, tampa-bay-cre-debt-maturity-wall-2026, tampa-bay-retail-market-q3-2026, tampa-bay-veterinary-clinic-nnn-investment-2026, winter-haven-fitness-gym-wellness-commercial-space, riverview-hillsborough-county-commercial-real-estate-2026. Next run: finish those, then add sourced local data.
+
+## Batch 110 -- 2026-12-30
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (blog posts and blog index)
+
+Pages: `/blog` (index), `/blog/sarasota-nnn-landlord-investment-strategy-sarasota-county`, `/blog/tampa-bay-charter-school-education-commercial-real-estate-2026`, `/blog/port-tampa-bay-expansion-industrial-cre-investors`, `/blog/riverview-hillsborough-county-commercial-real-estate-2026`, `/blog/tampa-bay-veterinary-clinic-nnn-investment-2026`, `/blog/winter-haven-fitness-gym-wellness-commercial-space`, `/blog/tampa-bay-retail-market-q3-2026`, `/blog/largo-nnn-landlord-investment-strategy-pinellas`, `/blog/tampa-bay-cre-debt-maturity-wall-2026`
+
+- Replaced em/en dashes and " -- " with commas or hyphens in visible text, FAQs, metadata and comments
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Blog posts are now free of dashes. Next run: add Related Resources sections to posts with fewer than 10 internal links (riverview-hillsborough-county, winter-haven-fitness, charter-school, port-tampa-bay, veterinary), then add sourced local data.

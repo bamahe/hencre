@@ -287,7 +287,7 @@ export default function TampaBayRetailMarketQ3Page() {
           covers this strategy in the market&apos;s fastest-growing corridor.
         </p>
         <p className="mt-4 text-[#666666] leading-relaxed">
-          One cross-sector note: the same population growth dynamics driving retail tightness are creating opportunities across commercial property types. Our <Link href="/blog/tampa-bay-residential-slowdown-cre-opportunity-2026" className="text-accent underline">Tampa Bay residential slowdown and CRE opportunity guide</Link> provides context on where residential growth is concentrated -- which often tracks closely with the strongest retail corridors.
+          One cross-sector note: the same population growth dynamics driving retail tightness are creating opportunities across commercial property types. Our <Link href="/blog/tampa-bay-residential-slowdown-cre-opportunity-2026" className="text-accent underline">Tampa Bay residential slowdown and CRE opportunity guide</Link> provides context on where residential growth is concentrated, which often tracks closely with the strongest retail corridors.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-black">How Does Tampa Bay Retail Compare to Other Florida Markets in 2026?</h2>

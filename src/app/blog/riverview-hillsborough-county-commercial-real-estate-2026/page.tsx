@@ -9,7 +9,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Auto-generated blog post — 2026-12-03
+ * Auto-generated blog post, 2026-12-03
  * Riverview, FL Commercial Real Estate: Why This Hillsborough Corridor Is Booming in 2026
  * ----------------------------------------------------------------- */
 
