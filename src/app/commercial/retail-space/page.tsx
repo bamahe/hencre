@@ -17,7 +17,7 @@ const FAQS = [
 ];
 
 /* -------------------------------------------------------------------
- * Retail Space — property type detail page.
+ * Retail Space - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -78,7 +78,7 @@ export default function RetailSpacePage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Commercial retail space encompasses strip centers, standalone pads, outparcels, and mixed-use storefronts used by restaurants, service businesses, and retailers. Florida ranks among the top states nationally for retail demand driven by population growth, tourism, and no state income tax — making it one of the strongest retail markets in the country for both tenants and investors.
+            Commercial retail space encompasses strip centers, standalone pads, outparcels, and mixed-use storefronts used by restaurants, service businesses, and retailers. Florida ranks among the top states nationally for retail demand driven by population growth, tourism, and no state income tax, making it one of the strongest retail markets in the country for both tenants and investors.
           </p>
         </div>
       </section>
@@ -200,7 +200,7 @@ export default function RetailSpacePage() {
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Retail Space — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Retail Space - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -209,9 +209,9 @@ export default function RetailSpacePage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>International Council of Shopping Centers (ICSC) — Retail Market Demand Report</li>
-          <li>CoStar Group — Florida Retail Market Analytics</li>
-          <li>National Association of REALTORS — Commercial Real Estate Trends</li>
+          <li>International Council of Shopping Centers (ICSC) - Retail Market Demand Report</li>
+          <li>CoStar Group - Florida Retail Market Analytics</li>
+          <li>National Association of REALTORS - Commercial Real Estate Trends</li>
         </ul>
       </section>
 

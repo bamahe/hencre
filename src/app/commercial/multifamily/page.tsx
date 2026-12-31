@@ -17,7 +17,7 @@ const FAQS = [
 ];
 
 /* -------------------------------------------------------------------
- * Multifamily — property type detail page.
+ * Multifamily - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -128,7 +128,7 @@ export default function MultifamilyPage() {
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&auto=format&fit=crop&q=75"
-          alt="Florida apartment complex with landscaping — multifamily investment property"
+          alt="Florida apartment complex with landscaping, multifamily investment property"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -167,7 +167,7 @@ export default function MultifamilyPage() {
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=75"
-          alt="Multifamily investment financial analysis — cap rate and NOI spreadsheet"
+          alt="Multifamily investment financial analysis, cap rate and NOI spreadsheet"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -240,7 +240,7 @@ export default function MultifamilyPage() {
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Multifamily — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Multifamily - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -249,10 +249,10 @@ export default function MultifamilyPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>National Apartment Association — Florida Apartment Market Report</li>
-          <li>U.S. Census Bureau — Population Estimates and Migration Data</li>
-          <li>CoStar Group — Tampa Bay Multifamily Market Analytics</li>
-          <li>CBRE Research — U.S. Multifamily Investment Outlook</li>
+          <li>National Apartment Association - Florida Apartment Market Report</li>
+          <li>U.S. Census Bureau - Population Estimates and Migration Data</li>
+          <li>CoStar Group - Tampa Bay Multifamily Market Analytics</li>
+          <li>CBRE Research - U.S. Multifamily Investment Outlook</li>
         </ul>
       </section>
 

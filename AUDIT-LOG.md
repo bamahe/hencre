@@ -8391,3 +8391,13 @@ Pages: `/blog` (index), `/blog/sarasota-nnn-landlord-investment-strategy-sarasot
 - Replaced em/en dashes and " -- " with commas or hyphens in visible text, FAQs, metadata and comments
 
 Notes: No new market data added (no unverified claims; competitor research skipped). Blog posts are now free of dashes. Next run: add Related Resources sections to posts with fewer than 10 internal links (riverview-hillsborough-county, winter-haven-fitness, charter-school, port-tampa-bay, veterinary), then add sourced local data.
+
+## Batch 111 -- 2026-12-31
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (6 property type pages, commercial index, services index, investment sales, 1 blog post)
+
+Pages: `/commercial/office-space`, `/commercial/retail-space`, `/commercial/industrial-warehouse`, `/commercial/nnn-net-lease`, `/commercial/land-development`, `/commercial/multifamily`, `/commercial`, `/services`, `/services/investment-sales`, `/blog/bradenton-coworking-office-space-tenant-guide`
+
+- Replaced em/en dashes with commas or hyphens in visible text, FAQ headings, source lists and comments
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Blog posts already had Keep Reading link sections (earlier plan to add Related Resources was based on a miscount). Remaining pages with dashes: homepage, about, faq, contact, insights, markets index, remax-commercial, remax-commercial-florida, refer-a-deal, thank-you, [identitySlug], calculators, services/commercial-property-management/*. Next run: finish those, then add sourced local data.

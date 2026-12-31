@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Commercial Index — overview of all 6 property types.
+ * Commercial Index - overview of all 6 property types.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Property Types | HenCRE",
     description:
-      "Office, retail, industrial, multifamily, NNN, and land — every CRE asset class across Florida.",
+      "Office, retail, industrial, multifamily, NNN, and land, every CRE asset class across Florida.",
     url: "https://hencre.com/commercial",
   },
 };
@@ -26,7 +26,7 @@ const PROPERTY_TYPES = [
     title: "Office Space",
     href: "/commercial/office-space",
     description:
-      "Class A, B, and C office — from single-tenant buildings to multi-story towers. Leasing, sales, and investment opportunities.",
+      "Class A, B, and C office, from single-tenant buildings to multi-story towers. Leasing, sales, and investment opportunities.",
   },
   {
     title: "Retail Space",

@@ -17,7 +17,7 @@ const FAQS = [
 ];
 
 /* -------------------------------------------------------------------
- * Industrial & Warehouse — property type detail page.
+ * Industrial & Warehouse - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -80,7 +80,7 @@ export default function IndustrialWarehousePage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Florida Industrial Market Overview</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Industrial is the hottest commercial real estate sector in Florida — and nationally. E-commerce growth, supply chain reshoring, and Florida&apos;s strategic position as a distribution hub for the Southeast and Latin America have driven vacancy rates to historic lows in major submarkets.
+            Industrial is the hottest commercial real estate sector in Florida, and nationally. E-commerce growth, supply chain reshoring, and Florida&apos;s strategic position as a distribution hub for the Southeast and Latin America have driven vacancy rates to historic lows in major submarkets.
           </p>
           <p>
             Tampa Bay, Central Florida, and South Florida all see strong demand for distribution space, flex/warehouse, manufacturing facilities, and cold storage. New construction is underway, but pre-leasing rates are high and existing inventory moves fast. The <Link href="/blog/lakeland-warehouse-industrial-growth" className="text-accent underline">Lakeland warehouse and industrial growth corridor</Link> and the <Link href="/blog/tampa-industrial-market-outlook-2026" className="text-accent underline">Tampa industrial market</Link> are particularly active. If you need industrial space in Florida, act now.
@@ -133,7 +133,7 @@ export default function IndustrialWarehousePage() {
           className="w-full rounded-lg"
           unoptimized
         />
-        <p className="mt-2 text-xs text-center text-[#666666]">Interior clear height determines racking capacity and operational efficiency — a critical spec for distribution and 3PL tenants. Barrett evaluates every industrial property against your operational requirements.</p>
+        <p className="mt-2 text-xs text-center text-[#666666]">Interior clear height determines racking capacity and operational efficiency, a critical spec for distribution and 3PL tenants. Barrett evaluates every industrial property against your operational requirements.</p>
       </section>
 
       <section className="bg-[#1a1a1a] px-4 py-16 text-center text-white sm:px-6 lg:px-8 mt-8">
@@ -142,7 +142,7 @@ export default function IndustrialWarehousePage() {
             Need Industrial or Warehouse Space?
           </h2>
           <p className="mt-4 text-lg text-white/80">
-            Describe your operation and Barrett will identify available options. The market moves fast — get ahead of it.
+            Describe your operation and Barrett will identify available options. The market moves fast, get ahead of it.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="inline-block rounded-lg bg-white px-8 py-3 font-semibold text-black no-underline transition-colors hover:bg-[#E5E5E5] hover:no-underline">Contact Barrett</Link>
@@ -193,7 +193,7 @@ export default function IndustrialWarehousePage() {
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Industrial &amp; Warehouse — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Industrial &amp; Warehouse - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -202,10 +202,10 @@ export default function IndustrialWarehousePage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>CBRE Research — U.S. Industrial &amp; Logistics Market Report</li>
-          <li>CoStar Group — Tampa Bay Industrial Market Analytics</li>
-          <li>Prologis Research — Logistics Rent and Demand Trends</li>
-          <li>Port Tampa Bay — Cargo and Trade Statistics</li>
+          <li>CBRE Research - U.S. Industrial &amp; Logistics Market Report</li>
+          <li>CoStar Group - Tampa Bay Industrial Market Analytics</li>
+          <li>Prologis Research - Logistics Rent and Demand Trends</li>
+          <li>Port Tampa Bay - Cargo and Trade Statistics</li>
         </ul>
       </section>
 

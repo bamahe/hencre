@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Services Index — overview of all 5 CRE service areas.
+ * Services Index - overview of all 5 CRE service areas.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ const SERVICES = [
     title: "Tenant Representation",
     href: "/services/tenant-representation",
     description:
-      "I find the right space and negotiate your lease so you can focus on running your business. Market surveys, site tours, lease analysis, and negotiation — all handled.",
+      "I find the right space and negotiate your lease so you can focus on running your business. Market surveys, site tours, lease analysis, and negotiation, all handled.",
     who: "Business owners, relocating companies, expanding franchises",
   },
   {
@@ -61,7 +61,7 @@ const SERVICES = [
     title: "Commercial Property Management",
     href: "/services/commercial-property-management",
     description:
-      "Full-service CRE management — tenant relations, maintenance, financial reporting, lease administration, and vacancy marketing. One point of contact for your entire operation.",
+      "Full-service CRE management, tenant relations, maintenance, financial reporting, lease administration, and vacancy marketing. One point of contact for your entire operation.",
     who: "Property owners, investors, portfolio managers",
   },
 ] as const;
@@ -95,7 +95,7 @@ export default function ServicesIndexPage() {
 
       <Hero
         title="Commercial Real Estate Services"
-        subtitle="Full-service CRE brokerage — from first showing to closing table. Here is how I help."
+        subtitle="Full-service CRE brokerage, from first showing to closing table. Here is how I help."
         ctaText="Get Started"
         ctaHref="/contact"
       />

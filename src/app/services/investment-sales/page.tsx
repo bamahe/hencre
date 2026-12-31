@@ -284,7 +284,7 @@ export default function InvestmentSalesPage() {
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
           <li>National Association of REALTORS: Commercial Real Estate Transactions Report 2024</li>
-          <li>Appraisal Institute — <em>The Appraisal of Real Estate</em>, 15th Edition</li>
+          <li>Appraisal Institute - <em>The Appraisal of Real Estate</em>, 15th Edition</li>
           <li>IRS Publication 544: Sales and Other Dispositions of Assets (1031 Exchange Rules)</li>
           <li>CoStar Group: Florida Investment Sales Market Analytics</li>
         </ul>

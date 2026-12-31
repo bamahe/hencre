@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     question: "What is a full-service gross lease?",
-    answer: "In a full-service gross lease, the tenant pays one flat rental rate that includes base rent plus all operating expenses — taxes, insurance, utilities, and maintenance. This structure is most common for office space and provides predictable monthly costs.",
+    answer: "In a full-service gross lease, the tenant pays one flat rental rate that includes base rent plus all operating expenses, taxes, insurance, utilities, and maintenance. This structure is most common for office space and provides predictable monthly costs.",
   },
   {
     question: "What submarkets have the strongest office demand in Tampa Bay right now?",
@@ -35,7 +35,7 @@ const FAQS = [
 ];
 
 /* -------------------------------------------------------------------
- * Office Space — property type detail page.
+ * Office Space - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -63,7 +63,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Office Space Leasing and Investment — Florida",
+      name: "Office Space Leasing and Investment, Florida",
       description: "Commercial office space leasing, sales, and investment across Florida.",
       provider: {
         "@type": "Person",
@@ -93,7 +93,7 @@ export default function OfficeSpacePage() {
 
       <Hero
         title="Office Space"
-        subtitle="Class A, B, and C office — from single-tenant buildings to multi-story towers. Leasing, sales, and investment."
+        subtitle="Class A, B, and C office, from single-tenant buildings to multi-story towers. Leasing, sales, and investment."
         ctaText="Find Office Space"
         ctaHref="/contact"
       />
@@ -130,7 +130,7 @@ export default function OfficeSpacePage() {
       <section className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&auto=format&fit=crop&q=75"
-          alt="Class A commercial office building in Florida — premium finishes and modern systems"
+          alt="Class A commercial office building in Florida, premium finishes and modern systems"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -145,9 +145,9 @@ export default function OfficeSpacePage() {
           <div className="mt-6 grid gap-6 sm:grid-cols-2">
             {[
               { title: "Classification", desc: "Class A offers premium finishes and amenities. Class B is functional and well-maintained. Class C is budget-friendly but may need updates. The right class depends on your business image and budget." },
-              { title: "Lease Structure", desc: "Full-service gross, modified gross, or NNN — each shifts expenses differently between tenant and landlord. Understanding gross vs. net lease structures is essential to calculating true occupancy cost." },
+              { title: "Lease Structure", desc: "Full-service gross, modified gross, or NNN, each shifts expenses differently between tenant and landlord. Understanding gross vs. net lease structures is essential to calculating true occupancy cost." },
               { title: "Location & Access", desc: "Proximity to talent, clients, and transportation matters. Consider highway access, parking ratios, walkability, and proximity to restaurants and amenities." },
-              { title: "Build-Out & TI", desc: "Most office spaces require some customization. Negotiate tenant improvement allowances early — they can save tens of thousands over a lease term." },
+              { title: "Build-Out & TI", desc: "Most office spaces require some customization. Negotiate tenant improvement allowances early, they can save tens of thousands over a lease term." },
             ].map((item) => (
               <div key={item.title} className="rounded-lg border border-[#E5E5E5] p-6">
                 <h3 className="text-lg font-bold text-black">{item.title}</h3>
@@ -162,7 +162,7 @@ export default function OfficeSpacePage() {
       <section className="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&auto=format&fit=crop&q=75"
-          alt="Modern Florida office interior with open plan layout — tenant improvement allowances help customize the space"
+          alt="Modern Florida office interior with open plan layout, tenant improvement allowances help customize the space"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -241,13 +241,13 @@ export default function OfficeSpacePage() {
           className="w-full rounded-lg"
           unoptimized
         />
-        <p className="mt-2 text-xs text-center text-[#666666]">Office lease negotiations involve more than asking rent — tenant improvement allowances, free rent periods, renewal options, and sublease rights all affect total value. <Link href="/services/tenant-representation" className="underline">Tenant representation</Link> is always provided at no cost to the tenant.</p>
+        <p className="mt-2 text-xs text-center text-[#666666]">Office lease negotiations involve more than asking rent, tenant improvement allowances, free rent periods, renewal options, and sublease rights all affect total value. <Link href="/services/tenant-representation" className="underline">Tenant representation</Link> is always provided at no cost to the tenant.</p>
       </section>
 
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Office Space — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Office Space - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -256,10 +256,10 @@ export default function OfficeSpacePage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>CoStar Group — Tampa Bay Office Market Report</li>
-          <li>BOMA International — Office Building Classification Standards</li>
-          <li>CBRE Research — U.S. Office Market Outlook</li>
-          <li>National Association of REALTORS — Commercial Real Estate Market Report</li>
+          <li>CoStar Group - Tampa Bay Office Market Report</li>
+          <li>BOMA International - Office Building Classification Standards</li>
+          <li>CBRE Research - U.S. Office Market Outlook</li>
+          <li>National Association of REALTORS - Commercial Real Estate Market Report</li>
         </ul>
       </section>
 

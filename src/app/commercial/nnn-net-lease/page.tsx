@@ -8,16 +8,16 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -- FAQ data -- */
 const FAQS = [
-  { question: "What does NNN mean in a lease?", answer: "NNN stands for triple net — the tenant pays base rent plus all three net expenses: property taxes, building insurance, and common area maintenance (CAM). The landlord collects rent with minimal management responsibility, making NNN the most passive form of commercial real estate ownership." },
+  { question: "What does NNN mean in a lease?", answer: "NNN stands for triple net, the tenant pays base rent plus all three net expenses: property taxes, building insurance, and common area maintenance (CAM). The landlord collects rent with minimal management responsibility, making NNN the most passive form of commercial real estate ownership." },
   { question: "What is a good cap rate for NNN properties in Florida?", answer: "NNN cap rates in Florida range from 4.5% for investment-grade tenants on long-term leases to 7%+ for franchisee-operated locations or shorter lease terms. According to The Boulder Group, the national average NNN cap rate is approximately 6.3% as of 2024." },
-  { question: "Are NNN properties good for 1031 exchanges?", answer: "Yes. NNN properties are one of the most popular replacement properties for 1031 exchanges because they offer stable, predictable cash flow and minimal management — ideal for investors looking to defer taxes while transitioning to passive ownership." },
+  { question: "Are NNN properties good for 1031 exchanges?", answer: "Yes. NNN properties are one of the most popular replacement properties for 1031 exchanges because they offer stable, predictable cash flow and minimal management, ideal for investors looking to defer taxes while transitioning to passive ownership." },
   { question: "What tenants are common in NNN properties?", answer: "Common NNN tenants include national pharmacy chains (Walgreens, CVS), quick-service restaurants (McDonald&apos;s, Chick-fil-A), dollar stores (Dollar General, Dollar Tree), auto parts stores, convenience stores, and bank branches. Investment-grade tenants carry S&P credit ratings." },
   { question: "What risks come with NNN investing?", answer: "Key risks include tenant credit deterioration, lease expiration without renewal, single-tenant concentration, market-level rent changes, and property obsolescence. Barrett evaluates each risk factor and helps investors build portfolios with appropriate diversification." },
   { question: "How does a NNN property fit into a Florida CRE investment portfolio?", answer: "NNN properties serve as the stable, income-producing anchor of a diversified Florida CRE portfolio. Paired with a value-add multifamily or development play, a NNN asset provides predictable cash flow while the rest of the portfolio generates appreciation. Florida is an especially active NNN market due to strong population growth, limited state income tax, and deep 1031 exchange buyer demand across Tampa Bay, Orlando, and South Florida." },
 ];
 
 /* -------------------------------------------------------------------
- * NNN / Net Lease — property type detail page.
+ * NNN / Net Lease - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -124,7 +124,7 @@ export default function NNNNetLeasePage() {
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <Image
           src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&auto=format&fit=crop&q=75"
-          alt="NNN net lease retail property — freestanding commercial building with corporate tenant"
+          alt="NNN net lease retail property, freestanding commercial building with corporate tenant"
           width={800}
           height={500}
           className="w-full rounded-lg"
@@ -181,8 +181,8 @@ export default function NNNNetLeasePage() {
             Interested in NNN Investments?
           </h2>
           <p className="mt-4 text-lg text-white/80">
-            Tell Barrett your investment criteria — cap rate target, budget, tenant
-            preference — and he will source matching opportunities.
+            Tell Barrett your investment criteria, cap rate target, budget, tenant
+            preference, and he will source matching opportunities.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="inline-block rounded-lg bg-white px-8 py-3 font-semibold text-black no-underline transition-colors hover:bg-[#E5E5E5] hover:no-underline">Contact Barrett</Link>
@@ -239,7 +239,7 @@ export default function NNNNetLeasePage() {
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">NNN / Net Lease — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">NNN / Net Lease - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -248,10 +248,10 @@ export default function NNNNetLeasePage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>The Boulder Group — Net Lease Research Report</li>
-          <li>CoStar Group — Florida NNN Market Analytics</li>
-          <li>National Association of REALTORS — Commercial Investment Trends</li>
-          <li>IRS Publication 544 — 1031 Exchange Rules</li>
+          <li>The Boulder Group - Net Lease Research Report</li>
+          <li>CoStar Group - Florida NNN Market Analytics</li>
+          <li>National Association of REALTORS - Commercial Investment Trends</li>
+          <li>IRS Publication 544 - 1031 Exchange Rules</li>
         </ul>
       </section>
 

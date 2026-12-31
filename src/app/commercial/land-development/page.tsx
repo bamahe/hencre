@@ -11,11 +11,11 @@ const FAQS = [
   { question: "How long does the entitlement process take in Florida?", answer: "According to the Florida Department of Economic Opportunity, entitlement timelines vary from 6 months for minor zoning changes to 18-24 months for comprehensive plan amendments. Barrett helps buyers evaluate entitlement status and timeline risk before making offers." },
   { question: "What are impact fees in Florida?", answer: "Impact fees are one-time charges levied by local governments to fund infrastructure improvements. Florida impact fees vary by county and can range from $5,000 to $25,000+ per unit for residential and $2-$15 per square foot for commercial. Barrett factors impact fees into total development cost estimates." },
   { question: "How do I evaluate commercial land for development?", answer: "Key factors include zoning and future land use designation, environmental conditions (wetlands, flood zones), utility availability, traffic access, impact fees, and market demand for the intended use. Barrett provides a comprehensive feasibility analysis for every land opportunity." },
-  { question: "What types of land deals does Barrett handle?", answer: "Barrett handles all commercial land types — entitled pad sites, raw acreage for development, land assemblages, industrial parcels, and mixed-use development sites — across all 67 Florida counties." },
+  { question: "What types of land deals does Barrett handle?", answer: "Barrett handles all commercial land types, entitled pad sites, raw acreage for development, land assemblages, industrial parcels, and mixed-use development sites, across all 67 Florida counties." },
 ];
 
 /* -------------------------------------------------------------------
- * Land & Development — property type detail page.
+ * Land & Development - property type detail page.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -103,7 +103,7 @@ export default function LandDevelopmentPage() {
             {[
               { title: "Zoning & Entitlements", desc: "Current zoning determines what you can build today. Entitlement status determines how close you are to breaking ground. I verify zoning and research the entitlement path before you make an offer." },
               { title: "Environmental", desc: "Phase I and Phase II environmental assessments identify contamination risk. Wetlands, flood zones, and protected habitats can limit buildable area. I flag environmental concerns early." },
-              { title: "Utilities & Access", desc: "Water, sewer, electric, and road access must be confirmed. Impact fees in Florida can be substantial — I help you estimate total site development costs." },
+              { title: "Utilities & Access", desc: "Water, sewer, electric, and road access must be confirmed. Impact fees in Florida can be substantial, I help you estimate total site development costs." },
               { title: "Future Land Use", desc: "The county comprehensive plan dictates long-term land use. I review future land use maps to confirm your intended development is consistent with the plan." },
             ].map((item) => (
               <div key={item.title} className="rounded-lg border border-[#E5E5E5] p-6">
@@ -145,10 +145,10 @@ export default function LandDevelopmentPage() {
                 </tr>
               </thead>
               <tbody className="text-[#666666]">
-                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Shovel-Ready (fully entitled)</td><td className="py-3 pr-4">6-12 months</td><td className="py-3">Low — permits in hand</td></tr>
-                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Partially Entitled</td><td className="py-3 pr-4">12-18 months</td><td className="py-3">Moderate — some approvals remain</td></tr>
-                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Raw Land (consistent FLU)</td><td className="py-3 pr-4">18-24 months</td><td className="py-3">Moderate-High — full entitlement needed</td></tr>
-                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Raw Land (comp plan amendment)</td><td className="py-3 pr-4">24-36 months</td><td className="py-3">High — regulatory uncertainty</td></tr>
+                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Shovel-Ready (fully entitled)</td><td className="py-3 pr-4">6-12 months</td><td className="py-3">Low - permits in hand</td></tr>
+                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Partially Entitled</td><td className="py-3 pr-4">12-18 months</td><td className="py-3">Moderate - some approvals remain</td></tr>
+                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Raw Land (consistent FLU)</td><td className="py-3 pr-4">18-24 months</td><td className="py-3">Moderate-High - full entitlement needed</td></tr>
+                <tr className="border-b border-gray-200"><td className="py-3 pr-4 font-semibold text-black">Raw Land (comp plan amendment)</td><td className="py-3 pr-4">24-36 months</td><td className="py-3">High - regulatory uncertainty</td></tr>
               </tbody>
             </table>
           </div>
@@ -158,7 +158,7 @@ export default function LandDevelopmentPage() {
       {/* ---- FAQ section ---- */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Land &amp; Development — Frequently Asked Questions</h2>
+          <h2 className="mb-8 text-center text-2xl font-bold sm:text-3xl">Land &amp; Development - Frequently Asked Questions</h2>
           <FAQAccordion items={FAQS} />
         </div>
       </section>
@@ -167,10 +167,10 @@ export default function LandDevelopmentPage() {
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <h2 className="text-xl font-bold sm:text-2xl">Sources</h2>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-sm text-[#666666]">
-          <li>Florida Department of Economic Opportunity — Development and Permitting Data</li>
-          <li>Florida Statutes Chapter 163 — Growth Management and Comprehensive Planning</li>
-          <li>CoStar Group — Florida Land Market Analytics</li>
-          <li>Urban Land Institute — Florida Chapter Reports</li>
+          <li>Florida Department of Economic Opportunity - Development and Permitting Data</li>
+          <li>Florida Statutes Chapter 163 - Growth Management and Comprehensive Planning</li>
+          <li>CoStar Group - Florida Land Market Analytics</li>
+          <li>Urban Land Institute - Florida Chapter Reports</li>
         </ul>
       </section>
 
