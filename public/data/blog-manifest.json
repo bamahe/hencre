@@ -2834,5 +2834,16 @@
     "county": "Manatee",
     "businessType": "office space or coworking",
     "image": null
+  },
+  {
+    "slug": "valrico-restaurant-food-service-commercial-space-guide",
+    "title": "Valrico Restaurant Space Guide: Find the Right Spot",
+    "excerpt": "Valrico is one of Hillsborough County's most underserved food-and-beverage markets, with a growing residential base and limited dining options. Here's what restaurant operators need to know before signing a lease.",
+    "date": "2027-01-01",
+    "category": "business-guide",
+    "city": "Valrico",
+    "county": "Hillsborough",
+    "businessType": "restaurant or food service",
+    "image": null
   }
 ]
