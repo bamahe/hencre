@@ -46,9 +46,46 @@ const INSIGHTS = [
   "cre-due-diligence-checklist",
 ];
 
+// Hand-authored blog posts that exist as static pages but are not in the manifest
+const UNLISTED_BLOG_POSTS = [
+  "citrus-park-odessa-carrollwood-commercial-real-estate-2026",
+  "commercial-loi-letter-of-intent-tampa-bay-guide",
+  "stetson-law-tampa-riverfront-mixed-use-cre-2026",
+  "tampa-bay-ambulatory-surgery-center-asc-cre-2026",
+  "tampa-bay-automotive-logistics-port-hookerspoint-cre-2026",
+  "tampa-bay-bank-branch-nnn-investment-2026",
+  "tampa-bay-big-box-retail-conversion-2026",
+  "tampa-bay-cannabis-dispensary-nnn-investment-2026",
+  "tampa-bay-charter-school-education-commercial-real-estate-2026",
+  "tampa-bay-commercial-lease-renewal-strategy-2026",
+  "tampa-bay-commercial-real-estate-forecast-2027",
+  "tampa-bay-corporate-hq-relocations-office-cre-2026",
+  "tampa-bay-cre-year-end-planning-2026",
+  "tampa-bay-defense-aerospace-cre-macdill-2026",
+  "tampa-bay-dental-office-dso-cre-2026",
+  "tampa-bay-franchise-commercial-real-estate-2026",
+  "tampa-bay-ghost-kitchen-commissary-cre-2026",
+  "tampa-bay-golf-course-country-club-cre-2026",
+  "tampa-bay-leed-green-building-commercial-real-estate-2026",
+  "tampa-bay-manufacturing-space-cre-2026",
+  "tampa-bay-pickleball-padel-commercial-real-estate-2026",
+  "tampa-bay-popup-short-term-retail-leasing-2026",
+  "tampa-bay-tenant-improvement-allowance-guide-2026",
+  "tampa-bay-urban-infill-last-mile-industrial-2026",
+  "tampa-bay-waterfront-office-rocky-point-2026",
+  "tampa-international-airport-cre-2026",
+  "temple-terrace-commercial-real-estate-2026",
+  "the-central-st-pete-police-hq-mixed-use-cre-2026",
+  "trinity-pasco-county-commercial-real-estate-2026",
+  "westchase-commercial-real-estate-2026",
+];
+
 // Blog posts — read from manifest (auto-updated by content engine)
 import blogManifest from "@/../public/data/blog-manifest.json";
-const BLOG_POSTS = blogManifest.map((p: { slug: string }) => p.slug);
+const BLOG_POSTS = Array.from(new Set([
+  ...blogManifest.map((p: { slug: string }) => p.slug),
+  ...UNLISTED_BLOG_POSTS,
+]));
 
 // Identity page cities for Tier 1
 const IDENTITY_CITIES = [

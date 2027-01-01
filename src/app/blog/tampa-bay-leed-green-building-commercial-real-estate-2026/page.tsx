@@ -147,7 +147,7 @@ const relatedLinks = [
   },
   {
     title: "Florida Business Rent Tax Repeal",
-    href: "/blog/florida-business-rent-tax-repeal",
+    href: "/blog/florida-business-rent-tax-repeal-tampa-bay",
     description: "Florida&apos;s commercial real estate tax environment context for lease and investment decisions.",
   },
   {
