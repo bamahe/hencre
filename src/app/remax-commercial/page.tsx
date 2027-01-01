@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * REMAX Commercial Real Estate — dedicated landing page for SEO targeting.
+ * REMAX Commercial Real Estate, dedicated landing page for SEO targeting.
  * Targets "REMAX Commercial Real Estate" and related keyword variations.
  * Includes full network writeup, stats, services, FAQ, and schema.
  * ----------------------------------------------------------------- */
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title:
     "REMAX Commercial Real Estate | Barrett Henry, Broker Associate",
   description:
-    "REMAX Commercial Real Estate -- Barrett Henry, Broker Associate at REMAX Collective. 145,000+ agents across 120+ countries. Tenant rep, leasing, investment sales across all 67 FL counties.",
+    "REMAX Commercial Real Estate, Barrett Henry, Broker Associate at REMAX Collective. 145,000+ agents across 120+ countries. Tenant rep, leasing, investment sales across all 67 FL counties.",
   alternates: { canonical: "https://hencre.com/remax-commercial" },
   keywords: [
     "REMAX Commercial Real Estate",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "Florida commercial real estate broker",
   ],
   openGraph: {
-    title: "REMAX Commercial Real Estate -- Barrett Henry, Broker Associate at REMAX Collective",
+    title: "REMAX Commercial Real Estate Florida | Barrett Henry",
     description:
       "REMAX Commercial Real Estate advisor serving all 67 Florida counties. Tenant rep, landlord leasing, investment sales, and dispositions backed by the world's most recognized real estate brand.",
     url: "https://hencre.com/remax-commercial",
@@ -35,15 +35,15 @@ export const metadata: Metadata = {
   },
 };
 
-/* -- FAQ data for this page -- */
+/* FAQ data for this page */
 const FAQS = [
   {
     q: "What is REMAX Commercial®?",
-    a: "REMAX Commercial® is the commercial real estate division of REMAX, the world's most recognized real estate brand. Led by Executive Director Kristie Kimnach, REMAX Commercial® provides agents with specialized training, tools like MAXRefer and RealNex Marketplace, and a global referral network of 145,000+ agents across 120+ countries — focused exclusively on commercial property transactions including office, retail, industrial, multifamily, land, and hospitality assets.",
+    a: "REMAX Commercial® is the commercial real estate division of REMAX, the world's most recognized real estate brand. Led by Executive Director Kristie Kimnach, REMAX Commercial® provides agents with specialized training, tools like MAXRefer and RealNex Marketplace, and a global referral network of 145,000+ agents across 120+ countries, focused exclusively on commercial property transactions including office, retail, industrial, multifamily, land, and hospitality assets.",
   },
   {
     q: "How is REMAX Commercial® different from other commercial real estate brokerages?",
-    a: "REMAX Commercial Real Estate advisors operate within the largest real estate network on the planet — 145,000+ agents across 9,000+ offices in 120+ countries and territories. Unlike traditional CRE firms that restrict brokers to specific asset classes, REMAX Commercial® brokers are generalists who can sell or lease any property type. Each office is independently owned and operated, and REMAX does not dictate commission splits — offices have the freedom to set what works for them. Agents also get access to MAXRefer (AI-powered referral matching), RealNex Marketplace, REMAX University, and discounted CCIM courses.",
+    a: "REMAX Commercial Real Estate advisors operate within the largest real estate network on the planet, 145,000+ agents across 9,000+ offices in 120+ countries and territories. Unlike traditional CRE firms that restrict brokers to specific asset classes, REMAX Commercial® brokers are generalists who can sell or lease any property type. Each office is independently owned and operated, and REMAX does not dictate commission splits, offices have the freedom to set what works for them. Agents also get access to MAXRefer (AI-powered referral matching), RealNex Marketplace, REMAX University, and discounted CCIM courses.",
   },
   {
     q: "Does REMAX Commercial® operate in Florida?",
@@ -59,7 +59,7 @@ const FAQS = [
   },
   {
     q: "What is the REMAX Commercial® referral network?",
-    a: "The REMAX referral network is the largest in real estate — connecting 145,000+ agents across 120+ countries. REMAX Commercial® uses MAXRefer, an AI-powered platform that matches referrals across the entire network based on agent specialization and market expertise. When a REMAX Commercial Real Estate advisor in Florida has a client looking to buy, sell, or lease commercial property in another market, MAXRefer identifies the best local specialist. Agents also pitch listings live on the quarterly Global Deal Call — recent calls have featured opportunities like a $120M island off Tanzania. This ensures clients get local expertise no matter where the deal is.",
+    a: "The REMAX referral network is the largest in real estate, connecting 145,000+ agents across 120+ countries. REMAX Commercial® uses MAXRefer, an AI-powered platform that matches referrals across the entire network based on agent specialization and market expertise. When a REMAX Commercial Real Estate advisor in Florida has a client looking to buy, sell, or lease commercial property in another market, MAXRefer identifies the best local specialist. Agents also pitch listings live on the quarterly Global Deal Call, recent calls have featured opportunities like a $120M island off Tanzania. This ensures clients get local expertise no matter where the deal is.",
   },
   {
     q: "Is Barrett Henry a REMAX Commercial Real Estate advisor?",
@@ -67,7 +67,7 @@ const FAQS = [
   },
 ] as const;
 
-/* -- Schema.org structured data: Organization + RealEstateAgent + FAQPage -- */
+/* Schema.org structured data: Organization + RealEstateAgent + FAQPage */
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -191,7 +191,7 @@ export default function RemaxCommercialPage() {
             </video>
           </div>
           <p className="mt-4 text-center text-sm text-white/60">
-            REMAX Commercial® — A Better Way in Commercial Real Estate
+            REMAX Commercial®: A Better Way in Commercial Real Estate
           </p>
         </div>
       </section>
@@ -203,7 +203,7 @@ export default function RemaxCommercialPage() {
         </h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            REMAX Commercial® is a division of REMAX — the world&apos;s most
+            REMAX Commercial® is a division of REMAX, the world&apos;s most
             recognized real estate brand. Since its founding in Denver, Colorado
             in 1973, REMAX has grown into a global powerhouse with 145,000+ agents
             operating out of 9,000+ offices across 120+ countries and territories.
@@ -216,7 +216,7 @@ export default function RemaxCommercialPage() {
             The REMAX Commercial® division was created to bring that same level of
             brand recognition, agent quality, and network infrastructure to the
             commercial real estate space. REMAX Commercial Real Estate advisors do not dabble in
-            commercial property on the side — they specialize in it. Office space,
+            commercial property on the side, they specialize in it. Office space,
             retail centers, industrial warehouses, multifamily complexes, vacant
             land, hospitality assets, marinas, and NNN investments are all within
             the scope of what REMAX Commercial® handles every day.
@@ -251,7 +251,7 @@ export default function RemaxCommercialPage() {
               Today, REMAX is the largest real estate franchise by agent count,
               with a presence in more countries than any competitor. The company
               generated $307 million in revenue in 2024 and operates the largest
-              corporate fleet of hot air balloons in the world — a marketing icon
+              corporate fleet of hot air balloons in the world, a marketing icon
               that has made the REMAX brand instantly recognizable to consumers
               everywhere.
             </p>
@@ -300,11 +300,11 @@ export default function RemaxCommercialPage() {
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
               At most large CRE firms, brokers are restricted to a single asset
-              class — you get an office broker or a retail broker, but not both.
+              class, you get an office broker or a retail broker, but not both.
               REMAX Commercial® is different. Each office is independently owned and
               operated, which means brokers choose their own asset classes and
               serve clients across the full spectrum of commercial property types.
-              REMAX does not dictate commission splits either — offices have the
+              REMAX does not dictate commission splits either, offices have the
               freedom to set what works for them. The result is a network of
               entrepreneurial brokers who are invested in their own success.
             </p>
@@ -319,16 +319,16 @@ export default function RemaxCommercialPage() {
             </p>
             <p>
               The referral network is where REMAX Commercial® truly separates itself.
-              MAXRefer — an AI-powered referral matching platform — connects agents
+              MAXRefer, an AI-powered referral matching platform, connects agents
               across the entire 145,000+ agent network based on specialization and
               market expertise. RealNex Marketplace gives agents a comprehensive
               platform to search, list, and transact commercial properties. And the
               quarterly Global Deal Call lets brokers pitch listings live to the
-              entire network — recent calls have featured everything from Florida
+              entire network, recent calls have featured everything from Florida
               retail centers to a $120M island off Tanzania.
             </p>
             <p>
-              REMAX Commercial Real Estate advisors also benefit from major industry events —
+              REMAX Commercial Real Estate advisors also benefit from major industry events ---
               the annual REMAX R4 conference in Las Vegas and the REMAX Global
               Commercial Symposium held each April bring together commercial
               brokers from around the world to share deals, build relationships,
@@ -355,7 +355,7 @@ export default function RemaxCommercialPage() {
               },
               {
                 title: "RealNex Marketplace",
-                desc: "Comprehensive commercial marketing platform for search, list, and transact — putting listings in front of qualified buyers and tenants.",
+                desc: "Comprehensive commercial marketing platform for search, list, and transact, putting listings in front of qualified buyers and tenants.",
               },
               {
                 title: "REMAX University",
@@ -367,11 +367,11 @@ export default function RemaxCommercialPage() {
               },
               {
                 title: "CCIM & RLI Access",
-                desc: "Discounted CCIM courses and alignment with the Realtors Land Institute — advanced commercial certifications at reduced cost.",
+                desc: "Discounted CCIM courses and alignment with the Realtors Land Institute, advanced commercial certifications at reduced cost.",
               },
               {
                 title: "Global Deal Call",
-                desc: "Quarterly live pitch sessions where brokers present listings to the entire REMAX network — from local retail to international assets.",
+                desc: "Quarterly live pitch sessions where brokers present listings to the entire REMAX network, from local retail to international assets.",
               },
             ].map((tool) => (
               <div
@@ -390,7 +390,7 @@ export default function RemaxCommercialPage() {
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-2xl font-bold sm:text-3xl">
-            Barrett Henry — REMAX Commercial® in Florida
+            Barrett Henry, REMAX Commercial® in Florida
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
@@ -398,13 +398,13 @@ export default function RemaxCommercialPage() {
               Collective, operating under the REMAX Commercial® division for all
               commercial property transactions in Florida. With 23+ years of real
               estate experience, Barrett brings a depth of knowledge that covers
-              both residential and commercial markets — but his focus today is
+              both residential and commercial markets, but his focus today is
               exclusively on commercial real estate.
             </p>
             <p>
               Barrett holds the e-PRO (digital marketing), MRP (Military
               Relocation Professional), and SRS (Seller Representative Specialist)
-              designations. He has been inducted into the REMAX Hall of Fame —
+              designations. He has been inducted into the REMAX Hall of Fame ---
               a recognition reserved for agents who have achieved exceptional
               career production milestones within the REMAX network.
             </p>
@@ -416,13 +416,13 @@ export default function RemaxCommercialPage() {
               investment sales, dispositions, and broker opinions of value.
             </p>
             <p>
-              When you work with Barrett, you are not just hiring a broker — you
+              When you work with Barrett, you are not just hiring a broker, you
               are accessing the entire REMAX Commercial® ecosystem. Listings get
               exposure across the REMAX network through RealNex Marketplace and
               the quarterly Global Deal Call. Buyers get access to off-market
               opportunities through MAXRefer&apos;s AI-powered referral matching.
               And every deal benefits from the tools, training, and brand
-              recognition that only REMAX Commercial® can provide — including
+              recognition that only REMAX Commercial® can provide, including
               REMAX University courses, the Commercial Pro series, and connections
               built at events like the R4 conference and Global Commercial
               Symposium.
@@ -438,7 +438,7 @@ export default function RemaxCommercialPage() {
             REMAX Commercial® Services in Florida
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-[#666666]">
-            Full-service commercial real estate — backed by the REMAX Commercial® network.
+            Full-service commercial real estate, backed by the REMAX Commercial® network.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
@@ -492,7 +492,7 @@ export default function RemaxCommercialPage() {
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-center text-2xl font-bold sm:text-3xl">
-            REMAX Commercial® — Frequently Asked Questions
+            REMAX Commercial®, Frequently Asked Questions
           </h2>
           <dl className="mt-10 space-y-6">
             {FAQS.map((faq) => (
@@ -543,7 +543,7 @@ export default function RemaxCommercialPage() {
           </h2>
           <p className="mt-4 text-lg text-white/80">
             Whether you are buying, selling, leasing, or investing in commercial
-            property — Barrett Henry and the REMAX Commercial® network are ready
+            property, Barrett Henry and the REMAX Commercial® network are ready
             to deliver results. No pressure, no obligation.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">

@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * REMAX Commercial Real Estate — agent coverage/directory page.
+ * REMAX Commercial Real Estate, agent coverage/directory page.
  * Shows that REMAX Commercial® has 78+ agents across Florida and
  * positions Barrett Henry as the coordination point for commercial
  * deals statewide.
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* -- Region data: each region with its cities and agent counts -- */
+/* Region data: each region with its cities and agent counts */
 const REGIONS = [
   {
     name: "South Florida",
@@ -120,7 +120,7 @@ const REGIONS = [
   },
 ];
 
-/* -- FAQ data -- */
+/* FAQ data */
 const FAQS = [
   {
     q: "How many REMAX Commercial Real Estate advisors are in Florida?",
@@ -132,7 +132,7 @@ const FAQS = [
   },
   {
     q: "How do I connect with a REMAX Commercial Real Estate advisor in my area?",
-    a: "Contact Barrett Henry at (813) 733-7907 or barrett@hencre.com. As a Broker Associate at REMAX Collective, Barrett coordinates commercial referrals statewide. He will connect you with the right REMAX Commercial Real Estate advisor for your market and property type — whether you need an agent in Fort Lauderdale, Orlando, Miami, or any other Florida city.",
+    a: "Contact Barrett Henry at (813) 733-7907 or barrett@hencre.com. As a Broker Associate at REMAX Collective, Barrett coordinates commercial referrals statewide. He will connect you with the right REMAX Commercial Real Estate advisor for your market and property type, whether you need an agent in Fort Lauderdale, Orlando, Miami, or any other Florida city.",
   },
   {
     q: "Can Barrett Henry help with deals outside Tampa Bay?",
@@ -140,11 +140,11 @@ const FAQS = [
   },
   {
     q: "How does the REMAX Commercial® referral network work?",
-    a: "The REMAX referral network is the largest in real estate — connecting 145,000+ agents across 120+ countries. When you contact Barrett Henry about a commercial deal in any Florida market, he identifies the best REMAX Commercial Real Estate advisor for that area and property type, makes the introduction, and stays involved to ensure quality service throughout the transaction. You get local expertise backed by a global network, with Barrett as your single point of contact.",
+    a: "The REMAX referral network is the largest in real estate, connecting 145,000+ agents across 120+ countries. When you contact Barrett Henry about a commercial deal in any Florida market, he identifies the best REMAX Commercial Real Estate advisor for that area and property type, makes the introduction, and stays involved to ensure quality service throughout the transaction. You get local expertise backed by a global network, with Barrett as your single point of contact.",
   },
 ] as const;
 
-/* -- Schema.org structured data: BreadcrumbList + FAQPage -- */
+/* Schema.org structured data: BreadcrumbList + FAQPage */
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -344,7 +344,7 @@ export default function RemaxCommercialFloridaPage() {
           <p className="mt-4 text-lg text-white/80">
             Barrett Henry coordinates REMAX Commercial® referrals across all 67
             Florida counties. One call connects you with the right agent for
-            your deal — no matter where the property is.
+            your deal, no matter where the property is.
           </p>
           <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
@@ -367,7 +367,7 @@ export default function RemaxCommercialFloridaPage() {
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="text-center text-2xl font-bold sm:text-3xl">
-            REMAX Commercial Real Estate — Frequently Asked Questions
+            REMAX Commercial Real Estate, Frequently Asked Questions
           </h2>
           <dl className="mt-10 space-y-6">
             {FAQS.map((faq) => (

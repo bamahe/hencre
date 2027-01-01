@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Refer a Deal Page — referral process, benefits, FAQ.
+ * Refer a Deal Page, referral process, benefits, FAQ.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -25,12 +25,12 @@ const BENEFITS = [
   {
     title: "Competitive Referral Fees",
     description:
-      "Industry-standard referral fees paid at closing. No surprises, no ambiguity — the terms are agreed upfront.",
+      "Industry-standard referral fees paid at closing. No surprises, no ambiguity, the terms are agreed upfront.",
   },
   {
     title: "You Stay in the Loop",
     description:
-      "I keep you informed at every milestone. Your client, your relationship — I respect that.",
+      "I keep you informed at every milestone. Your client, your relationship, I respect that.",
   },
   {
     title: "Expert Execution",
@@ -59,7 +59,7 @@ const REFERRAL_FAQS = [
   },
   {
     q: "Will you try to take my client?",
-    a: "No. Your client is your client. I handle the commercial transaction and pay the agreed referral fee. I do not poach relationships — that is not how I operate.",
+    a: "No. Your client is your client. I handle the commercial transaction and pay the agreed referral fee. I do not poach relationships, that is not how I operate.",
   },
   {
     q: "What if the deal does not close?",
@@ -106,9 +106,9 @@ export default function ReferADealPage() {
       <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold sm:text-3xl">How Referrals Work</h2>
         <p className="mt-4 text-lg leading-relaxed text-[#666666]">
-          You are great at what you do — but commercial real estate is a different
-          animal. Powered by the REMAX Commercial® referral network — the largest in
-          real estate, spanning 145,000+ agents across 120+ countries — your client
+          You are great at what you do, but commercial real estate is a different
+          animal. Powered by the REMAX Commercial® referral network, the largest in
+          real estate, spanning 145,000+ agents across 120+ countries, your client
           gets institutional-quality CRE service while you earn a competitive referral
           fee at closing. I use MAXRefer, REMAX&apos;s AI-powered referral matching
           platform, to ensure every referral lands with the right specialist for the

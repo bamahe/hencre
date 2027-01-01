@@ -7,7 +7,7 @@ import CTASection from "@/components/CTASection";
 import SchemaOrg from "@/components/SchemaOrg";
 
 /* -------------------------------------------------------------------
- * Markets Index — overview page linking to all 8 Tier-1 county
+ * Markets Index, overview page linking to all 8 Tier-1 county
  * market pages with brief descriptions of each CRE market.
  * ----------------------------------------------------------------- */
 
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "Explore commercial real estate markets across Tampa Bay and Central Florida. County-by-county CRE insights for Hillsborough, Pinellas, Pasco, Polk, and more. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/markets" },
   openGraph: {
-    title: "Commercial Real Estate Markets — Florida | HenCRE",
+    title: "Florida Commercial Real Estate Markets by County",
     description:
       "Explore commercial real estate markets across Florida. County-by-county CRE insights from Barrett Henry, Broker Associate at REMAX Collective.",
     url: "https://hencre.com/markets",
@@ -339,7 +339,7 @@ const MARKETS = [
     county: "Volusia County",
     city: "Daytona Beach & Port Orange",
     description:
-      "A diverse coastal county combining Daytona Beach motorsport tourism, Port Orange suburban retail, Deltona I-4 logistics, and DeLand downtown redevelopment -- four distinct commercial submarkets within a single county.",
+      "A diverse coastal county combining Daytona Beach motorsport tourism, Port Orange suburban retail, Deltona I-4 logistics, and DeLand downtown redevelopment, four distinct commercial submarkets within a single county.",
   },
   {
     slug: "st-johns",
@@ -370,7 +370,7 @@ const serviceSchema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Brokerage — Florida Markets",
+      name: "Commercial Real Estate Brokerage, Florida Markets",
       description:
         "Commercial real estate brokerage services across 47 Florida counties, from Tampa Bay and Central Florida to the Space Coast, Southwest Florida, and the Panhandle.",
       provider: {

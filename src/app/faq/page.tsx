@@ -6,13 +6,13 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * FAQ Page — mega FAQ with 20 CRE questions organized by category.
+ * FAQ Page, mega FAQ with 20 CRE questions organized by category.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
   title: "Commercial Real Estate FAQ | Leasing, Investing, Cap Rates",
   description:
-    "Answers to 20+ commercial real estate questions — leasing, investing, selling, cap rates, tenant rep, and working with Barrett Henry in Florida. Call (813) 733-7907.",
+    "Answers to 20+ commercial real estate questions, leasing, investing, selling, cap rates, tenant rep, and working with Barrett Henry in Florida. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/faq" },
   openGraph: {
     title: "CRE FAQ | Barrett Henry, REMAX Collective",
@@ -22,18 +22,18 @@ export const metadata: Metadata = {
   },
 };
 
-/* -- FAQ categories and questions -- */
+/* FAQ categories and questions */
 const FAQ_CATEGORIES = [
   {
     category: "General CRE",
     faqs: [
       {
         q: "What does a commercial real estate broker do?",
-        a: "A CRE broker represents clients in buying, selling, or leasing commercial properties. I handle market research, property tours, financial analysis, lease or purchase negotiation, due diligence coordination, and closing. Think of me as your deal quarterback — I manage every moving piece so you can focus on your business.",
+        a: "A CRE broker represents clients in buying, selling, or leasing commercial properties. I handle market research, property tours, financial analysis, lease or purchase negotiation, due diligence coordination, and closing. Think of me as your deal quarterback, I manage every moving piece so you can focus on your business.",
       },
       {
         q: "How is commercial real estate different from residential?",
-        a: "Commercial deals are income-driven. Properties are valued by net operating income and cap rates, not comparable home sales. Leases are longer (3-10+ years), more complex, and heavily negotiated. Due diligence is deeper — environmental reports, zoning reviews, tenant estoppels. The stakes are higher and the process demands specialized expertise.",
+        a: "Commercial deals are income-driven. Properties are valued by net operating income and cap rates, not comparable home sales. Leases are longer (3-10+ years), more complex, and heavily negotiated. Due diligence is deeper, environmental reports, zoning reviews, tenant estoppels. The stakes are higher and the process demands specialized expertise.",
       },
       {
         q: "What property types qualify as commercial real estate?",
@@ -50,7 +50,7 @@ const FAQ_CATEGORIES = [
     faqs: [
       {
         q: "Do I pay a commission as a tenant?",
-        a: "In most commercial lease transactions, the landlord pays the brokerage commission. As your tenant representative, I negotiate on your behalf at no direct cost to you. My incentive is aligned with yours — better terms for you means a better deal for everyone.",
+        a: "In most commercial lease transactions, the landlord pays the brokerage commission. As your tenant representative, I negotiate on your behalf at no direct cost to you. My incentive is aligned with yours, better terms for you means a better deal for everyone.",
       },
       {
         q: "What is a triple-net (NNN) lease?",
@@ -62,7 +62,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: "What is a tenant improvement allowance?",
-        a: "A TI allowance is money the landlord contributes toward customizing the space for your business — think build-outs, HVAC modifications, or finish upgrades. TI is negotiable and depends on lease term, credit, and market conditions. A strong tenant rep will push for the maximum allowance.",
+        a: "A TI allowance is money the landlord contributes toward customizing the space for your business, think build-outs, HVAC modifications, or finish upgrades. TI is negotiable and depends on lease term, credit, and market conditions. A strong tenant rep will push for the maximum allowance.",
       },
     ],
   },
@@ -71,15 +71,15 @@ const FAQ_CATEGORIES = [
     faqs: [
       {
         q: "What is a cap rate and why does it matter?",
-        a: "Capitalization rate equals net operating income divided by purchase price. A 7% cap means the property generates 7% of its value in annual net income. Lower cap rates typically signal lower-risk, higher-demand markets. Cap rates are one metric — I help you evaluate the full picture including debt service, appreciation potential, and tenant quality.",
+        a: "Capitalization rate equals net operating income divided by purchase price. A 7% cap means the property generates 7% of its value in annual net income. Lower cap rates typically signal lower-risk, higher-demand markets. Cap rates are one metric, I help you evaluate the full picture including debt service, appreciation potential, and tenant quality.",
       },
       {
         q: "How do I evaluate a commercial investment property?",
-        a: "Start with the numbers: NOI, cap rate, cash-on-cash return, and debt service coverage ratio. Then look at the fundamentals — tenant creditworthiness, lease terms, location, market trends, and deferred maintenance. I build detailed pro formas so you can compare opportunities side by side.",
+        a: "Start with the numbers: NOI, cap rate, cash-on-cash return, and debt service coverage ratio. Then look at the fundamentals, tenant creditworthiness, lease terms, location, market trends, and deferred maintenance. I build detailed pro formas so you can compare opportunities side by side.",
       },
       {
         q: "Can you help with 1031 exchanges?",
-        a: "I am not a tax advisor, but I regularly work with investors executing 1031 exchanges. I coordinate with your qualified intermediary and identify replacement properties within the strict IRS timelines — 45 days to identify, 180 days to close. Timing is everything, and I keep the process on track.",
+        a: "I am not a tax advisor, but I regularly work with investors executing 1031 exchanges. I coordinate with your qualified intermediary and identify replacement properties within the strict IRS timelines, 45 days to identify, 180 days to close. Timing is everything, and I keep the process on track.",
       },
       {
         q: "What is a good cap rate for Florida commercial property?",
@@ -109,7 +109,7 @@ const FAQ_CATEGORIES = [
     faqs: [
       {
         q: "Why should I work with you instead of a large brokerage?",
-        a: "When you call me, you get me — not an assistant, not a junior agent, not a voicemail maze. I bring 23+ years of real estate experience with the full backing of REMAX Collective, one of the largest real estate networks in the world. You get personalized service with institutional reach.",
+        a: "When you call me, you get me, not an assistant, not a junior agent, not a voicemail maze. I bring 23+ years of real estate experience with the full backing of REMAX Collective, one of the largest real estate networks in the world. You get personalized service with institutional reach.",
       },
       {
         q: "Do you handle both sides of a transaction?",
@@ -117,7 +117,7 @@ const FAQ_CATEGORIES = [
       },
       {
         q: "What is the first step to working together?",
-        a: "Call me at (813) 733-7907 or fill out the contact form. Tell me what you are looking for — lease space, sell a property, invest, whatever it is. I will respond within one business day with an honest assessment of how I can help. No hard sell, no obligation.",
+        a: "Call me at (813) 733-7907 or fill out the contact form. Tell me what you are looking for, lease space, sell a property, invest, whatever it is. I will respond within one business day with an honest assessment of how I can help. No hard sell, no obligation.",
       },
       {
         q: "Do you offer referral fees to other agents?",
@@ -125,13 +125,13 @@ const FAQ_CATEGORIES = [
       },
       {
         q: "What designations and awards do you hold?",
-        a: "I am an e-PRO certified agent, Military Relocation Professional (MRP), Seller Representative Specialist (SRS), and REMAX Hall of Fame inductee. These are not just letters — they represent specialized training and a track record of results.",
+        a: "I am an e-PRO certified agent, Military Relocation Professional (MRP), Seller Representative Specialist (SRS), and REMAX Hall of Fame inductee. These are not just letters, they represent specialized training and a track record of results.",
       },
     ],
   },
 ] as const;
 
-/* -- Flatten all FAQs for schema -- */
+/* Flatten all FAQs for schema */
 const allFaqs = FAQ_CATEGORIES.flatMap((cat) =>
   cat.faqs.map((f) => ({ q: f.q, a: f.a }))
 );

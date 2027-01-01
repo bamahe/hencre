@@ -8401,3 +8401,13 @@ Pages: `/commercial/office-space`, `/commercial/retail-space`, `/commercial/indu
 - Replaced em/en dashes with commas or hyphens in visible text, FAQ headings, source lists and comments
 
 Notes: No new market data added (no unverified claims; competitor research skipped). Blog posts already had Keep Reading link sections (earlier plan to add Related Resources was based on a miscount). Remaining pages with dashes: homepage, about, faq, contact, insights, markets index, remax-commercial, remax-commercial-florida, refer-a-deal, thank-you, [identitySlug], calculators, services/commercial-property-management/*. Next run: finish those, then add sourced local data.
+
+## Batch 112 -- 2027-01-01
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (homepage, about, faq, contact, insights, markets index, remax-commercial, remax-commercial-florida, refer-a-deal, thank-you)
+
+- Replaced em/en dashes and " -- " with commas, colons or hyphens in visible text, FAQs, schema names, metadata and comments
+- Shortened the markets index and remax-commercial meta titles (duplicated "| HenCRE" removed from markets)
+- Site-wide title template in layout.tsx had an em dash and a long suffix; now "%s | HenCRE" (shorter titles everywhere)
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Remaining dashes: services pages, calculators, county market pages (charlotte, lake, collier, duval, columbia, leon, brevard, escambia, flagler), one land-o-lakes blog comment, [identitySlug]. Next run: finish those, then add sourced local data.

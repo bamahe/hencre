@@ -6,7 +6,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import { ContactForm } from "./contact/ContactForm";
 
 /* -------------------------------------------------------------------
- * Home Page — hencre.com
+ * Home Page, hencre.com
  * Hero, intro, services overview, property types, Tampa Bay focus,
  * lead form placeholder, FAQ section, and structured data.
  * Optimized for SEO, AEO, and GEO with semantic HTML, ToC,
@@ -16,18 +16,18 @@ import { ContactForm } from "./contact/ContactForm";
 export const metadata: Metadata = {
   title: "REMAX Commercial Real Estate Florida | Barrett Henry",
   description:
-    "Barrett Henry — Broker Associate at REMAX Collective, Tampa Bay. Tenant rep, investment sales, landlord leasing, and CRE valuation across all 67 Florida counties.",
+    "Barrett Henry, Broker Associate at REMAX Collective, Tampa Bay. Tenant rep, investment sales, landlord leasing, and CRE valuation across all 67 Florida counties.",
   alternates: { canonical: "https://hencre.com" },
   openGraph: {
     title: "REMAX Commercial Real Estate Florida | Barrett Henry",
     description:
-      "Barrett Henry — Broker Associate at REMAX Collective, Tampa Bay. Tenant rep, investment sales, landlord leasing, and CRE valuation across all 67 Florida counties.",
+      "Barrett Henry, Broker Associate at REMAX Collective, Tampa Bay. Tenant rep, investment sales, landlord leasing, and CRE valuation across all 67 Florida counties.",
     url: "https://hencre.com",
-    images: [{ url: "https://hencre.com/og-image.png", width: 1200, height: 630, alt: "HenCRE — REMAX Commercial Real Estate Florida" }],
+    images: [{ url: "https://hencre.com/og-image.png", width: 1200, height: 630, alt: "HenCRE, REMAX Commercial Real Estate Florida" }],
   },
 };
 
-/* -- Service cards data -- */
+/* Service cards data */
 const SERVICES = [
   {
     title: "Tenant Representation",
@@ -67,11 +67,11 @@ const SERVICES = [
   },
 ] as const;
 
-/* -- Property type cards data -- */
+/* Property type cards data */
 const PROPERTY_TYPES = [
   {
     title: "Office Space",
-    description: "Class A, B, and C office — from single-tenant to multi-story.",
+    description: "Class A, B, and C office, from single-tenant to multi-story.",
     href: "/commercial/office-space",
   },
   {
@@ -101,15 +101,15 @@ const PROPERTY_TYPES = [
   },
 ] as const;
 
-/* -- FAQ data -- */
+/* FAQ data */
 const FAQS = [
   {
     q: "What does a commercial real estate broker actually do?",
-    a: "A CRE broker represents buyers, sellers, tenants, or landlords in commercial property transactions. I handle market analysis, property search, lease and purchase negotiation, due diligence coordination, and closing — so you can make informed decisions without the guesswork.",
+    a: "A CRE broker represents buyers, sellers, tenants, or landlords in commercial property transactions. I handle market analysis, property search, lease and purchase negotiation, due diligence coordination, and closing, so you can make informed decisions without the guesswork.",
   },
   {
     q: "How is commercial real estate different from residential?",
-    a: "Commercial deals involve income-producing properties — office, retail, industrial, multifamily, and land. Valuations are based on income (cap rates, NOI), not comparable home sales. Leases are longer, more complex, and negotiable. The stakes are higher and the process demands specialized expertise.",
+    a: "Commercial deals involve income-producing properties, office, retail, industrial, multifamily, and land. Valuations are based on income (cap rates, NOI), not comparable home sales. Leases are longer, more complex, and negotiable. The stakes are higher and the process demands specialized expertise.",
   },
   {
     q: "Do I pay a commission as a tenant?",
@@ -125,7 +125,7 @@ const FAQS = [
   },
   {
     q: "What is a cap rate and why does it matter?",
-    a: "A capitalization rate (cap rate) is net operating income divided by purchase price. It measures the expected return on an investment property. Lower cap rates typically indicate lower risk and higher-value markets. I help you interpret cap rates in context — not all 6-caps are created equal.",
+    a: "A capitalization rate (cap rate) is net operating income divided by purchase price. It measures the expected return on an investment property. Lower cap rates typically indicate lower risk and higher-value markets. I help you interpret cap rates in context, not all 6-caps are created equal.",
   },
   {
     q: "Can you help with 1031 exchanges?",
@@ -133,7 +133,7 @@ const FAQS = [
   },
 ] as const;
 
-/* -- Schema.org structured data (includes BreadcrumbList for homepage) -- */
+/* Schema.org structured data (includes BreadcrumbList for homepage) */
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -201,7 +201,7 @@ const schema = {
     {
       "@type": "LocalBusiness",
       "@id": "https://hencre.com/#tampa-office",
-      name: "REMAX Commercial Real Estate — Tampa Office",
+      name: "REMAX Commercial Real Estate, Tampa Office",
       address: {
         "@type": "PostalAddress",
         streetAddress: "14310 N Dale Mabry Hwy Ste 100",
@@ -214,7 +214,7 @@ const schema = {
     {
       "@type": "LocalBusiness",
       "@id": "https://hencre.com/#largo-office",
-      name: "REMAX Commercial Real Estate — Largo Office",
+      name: "REMAX Commercial Real Estate, Largo Office",
       address: {
         "@type": "PostalAddress",
         streetAddress: "11200 Seminole Blvd Ste 202",
@@ -227,7 +227,7 @@ const schema = {
     {
       "@type": "LocalBusiness",
       "@id": "https://hencre.com/#brandon-office",
-      name: "REMAX Commercial Real Estate — Brandon Office",
+      name: "REMAX Commercial Real Estate, Brandon Office",
       address: {
         "@type": "PostalAddress",
         streetAddress: "417 Lithia Pinecrest Rd",
@@ -249,7 +249,7 @@ const schema = {
         },
       })),
     },
-    /* BreadcrumbList — homepage is the root */
+    /* BreadcrumbList, homepage is the root */
     {
       "@type": "BreadcrumbList",
       itemListElement: [
@@ -271,7 +271,7 @@ export default function HomePage() {
 
       {/* ---- Hero with inline form ---- */}
       <Hero
-        title="Tampa Bay Commercial Real Estate — A Better Way"
+        title="Tampa Bay Commercial Real Estate: A Better Way"
         subtitle="REMAX Commercial® broker based in Tampa Bay, serving commercial clients across all of Florida. Tenant rep, landlord leasing, investment sales, and dispositions."
         showVideo
       >
@@ -287,7 +287,7 @@ export default function HomePage() {
           <ol className="list-decimal list-inside space-y-1 text-sm text-[#666666]">
             <li><a href="#remax-commercial-network" className="hover:text-black hover:underline">REMAX Commercial Network</a></li>
             <li><a href="#commercial-real-estate-across-florida" className="hover:text-black hover:underline">Commercial Real Estate Across Florida</a></li>
-            <li><a href="#cre-services" className="hover:text-black hover:underline">CRE Services — How I Can Help</a></li>
+            <li><a href="#cre-services" className="hover:text-black hover:underline">CRE Services, How I Can Help</a></li>
             <li><a href="#commercial-property-types" className="hover:text-black hover:underline">Commercial Property Types</a></li>
             <li><a href="#tampa-bay-commercial-market" className="hover:text-black hover:underline">Tampa Bay Commercial Market</a></li>
             <li><a href="#get-started" className="hover:text-black hover:underline">Ready to Make a Move?</a></li>
@@ -308,7 +308,7 @@ export default function HomePage() {
               <em>&ldquo;A better way in commercial real estate.&rdquo;</em>
             </p>
 
-            {/* Key stats — structured as a list for crawlers */}
+            {/* Key stats, structured as a list for crawlers */}
             <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 list-none p-0">
               {/* Stat card: Global Presence */}
               <li className="rounded-lg border border-white/10 bg-white/5 p-6 text-center">
@@ -324,7 +324,7 @@ export default function HomePage() {
                 <p className="text-3xl font-bold text-white"><strong>145,000+</strong></p>
                 <p className="mt-1 text-sm font-semibold text-white">Agents Worldwide</p>
                 <p className="mt-2 text-sm text-white/60">
-                  The largest network of real estate professionals — including <strong>commercial specialists</strong> across every major market.
+                  The largest network of real estate professionals, including <strong>commercial specialists</strong> across every major market.
                 </p>
               </li>
 
@@ -333,7 +333,7 @@ export default function HomePage() {
                 <p className="text-3xl font-bold text-white"><strong>9,000+</strong></p>
                 <p className="mt-1 text-sm font-semibold text-white">Offices Globally</p>
                 <p className="mt-2 text-sm text-white/60">
-                  Each independently owned and operated — <em>local expertise</em> backed by global infrastructure.
+                  Each independently owned and operated, <em>local expertise</em> backed by global infrastructure.
                 </p>
               </li>
             </ul>
@@ -342,12 +342,12 @@ export default function HomePage() {
               <p>
                 <strong>REMAX Commercial®</strong> is a division of the world&apos;s most recognized real estate
                 brand. Founded in 1973, REMAX has spent over <strong>50 years</strong> building a network
-                that spans 120+ countries and territories — giving commercial clients access
+                that spans 120+ countries and territories, giving commercial clients access
                 to listings, market data, and referral relationships that no independent
                 brokerage can match.
               </p>
               <p>
-                REMAX Commercial Real Estate advisors specialize exclusively in <em>commercial property</em> —
+                REMAX Commercial Real Estate advisors specialize exclusively in <em>commercial property</em> ---
                 office, retail, industrial, multifamily, land, hospitality, and specialty
                 assets like marinas. Barrett brings the full resources of this global network
                 to every Florida deal, including <strong>MAXRefer</strong> for AI-powered referral matching
@@ -373,7 +373,7 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-start gap-6 mb-8">
             <Image
               src="/images/barrett-henry-headshot.jpg"
-              alt="Barrett Henry — REMAX Commercial Real Estate Advisor, Tampa Bay FL"
+              alt="Barrett Henry, REMAX Commercial Real Estate Advisor, Tampa Bay FL"
               width={140}
               height={140}
               className="rounded-xl border-2 border-[#E5E5E5] shrink-0"
@@ -391,7 +391,7 @@ export default function HomePage() {
             Whether you are leasing your first office, acquiring a <strong>multifamily portfolio</strong>,
             or selling a retail center, the right broker makes the difference between a
             good deal and a great one. As a <strong>REMAX Commercial® broker</strong>, I bring 23+ years of real estate experience to
-            every engagement — <em>deep market knowledge</em>, honest guidance, and relentless
+            every engagement, <em>deep market knowledge</em>, honest guidance, and relentless
             execution backed by the world&apos;s most recognized real estate network. No committee. No runaround. Just results.
           </p>
 
@@ -401,10 +401,10 @@ export default function HomePage() {
             Commercial real estate transactions are fundamentally different from residential deals. Valuations rely on <strong>net operating income</strong> and <strong>cap rates</strong>, not comparable home sales. Leases run 5 to 15 years with escalation clauses, CAM charges, and tenant improvement allowances that require specialized negotiation. A dedicated CRE advisor understands these mechanics and protects your bottom line at every stage.
           </p>
           <ul className="mt-4 space-y-2 text-[#666666] list-disc list-inside">
-            <li><strong>Income-based valuations</strong> — cap rate analysis, NOI projections, and market comparables</li>
-            <li><strong>Complex lease structures</strong> — NNN, modified gross, full-service, and percentage leases</li>
-            <li><strong>Due diligence coordination</strong> — environmental, zoning, title, and financial review</li>
-            <li><strong>1031 exchange navigation</strong> — strict <a href="https://www.irs.gov/publications/p544" className="underline hover:text-black" target="_blank" rel="noopener">IRS timelines</a> and replacement property identification</li>
+            <li><strong>Income-based valuations</strong>, cap rate analysis, NOI projections, and market comparables</li>
+            <li><strong>Complex lease structures</strong>, NNN, modified gross, full-service, and percentage leases</li>
+            <li><strong>Due diligence coordination</strong>, environmental, zoning, title, and financial review</li>
+            <li><strong>1031 exchange navigation</strong>, strict <a href="https://www.irs.gov/publications/p544" className="underline hover:text-black" target="_blank" rel="noopener">IRS timelines</a> and replacement property identification</li>
           </ul>
 
         </section>
@@ -416,7 +416,7 @@ export default function HomePage() {
               How Can a <strong>CRE Broker</strong> Help?
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-center text-[#666666]">
-              Full-service <em>commercial real estate</em> — from first showing to closing table.
+              Full-service <em>commercial real estate</em>, from first showing to closing table.
             </p>
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {SERVICES.map((svc) => (
@@ -475,7 +475,7 @@ export default function HomePage() {
               tap a statewide network of trusted brokers to get the job done right.
             </p>
 
-            {/* Additional depth for GEO — Tampa Bay market context */}
+            {/* Additional depth for GEO, Tampa Bay market context */}
             <p className="mt-4 text-base leading-relaxed text-white/70">
               According to the <a href="https://tampabayedc.com" className="underline text-white/90 hover:text-white" target="_blank" rel="noopener">Tampa Bay Economic Development Council</a>, the region added over 50,000 jobs in 2024 and continues to attract corporate relocations, warehouse-distribution demand along the <a href="https://www.fdot.gov" className="underline text-white/90 hover:text-white" target="_blank" rel="noopener">I-4 corridor</a>, and multifamily investment driven by population growth. Whether you are looking at a <strong>NNN retail pad</strong> in Brandon or a <strong>Class A office lease</strong> in Westshore, local market insight matters.
             </p>
@@ -498,7 +498,7 @@ export default function HomePage() {
               Ready to Make a Move?
             </h2>
             <p className="mt-3 text-white/80">
-              Whether you are leasing, buying, selling, or just exploring — <em>the conversation starts here</em>.
+              Whether you are leasing, buying, selling, or just exploring, <em>the conversation starts here</em>.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <a

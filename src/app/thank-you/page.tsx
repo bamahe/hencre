@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Thank You Page — shown after form submission.
+ * Thank You Page, shown after form submission.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -36,14 +36,14 @@ export default function ThankYouPage() {
 
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Thank You", href: "/thank-you" }]} />
 
-      <Hero title="Thank You — We Have Received Your Inquiry" />
+      <Hero title="Thank You: We Have Received Your Inquiry" />
 
       <section className="mx-auto max-w-2xl px-4 py-16 text-center sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold sm:text-3xl">What Happens Next</h2>
         <div className="mt-6 space-y-4 text-lg text-[#666666]">
           <p>
             I review every inquiry personally. You will hear back from me within one
-            business day — usually much sooner.
+            business day, usually much sooner.
           </p>
           <p>
             If your matter is time-sensitive, call me directly at{" "}
@@ -53,7 +53,7 @@ export default function ThankYouPage() {
           </p>
         </div>
 
-        {/* -- Quick links -- */}
+        {/* Quick links */}
         <div className="mt-12 grid gap-4 sm:grid-cols-3">
           <Link
             href="/services"

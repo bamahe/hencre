@@ -5,14 +5,14 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * About Page — Barrett Henry bio, CRE expertise, designations.
+ * About Page, Barrett Henry bio, CRE expertise, designations.
  * First-person voice, confident but approachable.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
   title: "About Barrett Henry | Broker Associate, REMAX Hall of Fame",
   description:
-    "Barrett Henry -- Broker Associate at REMAX Collective with 23+ years of real estate experience. e-PRO, MRP, SRS designations, REMAX Hall of Fame. Florida commercial real estate across all 67 counties. Call (813) 733-7907.",
+    "Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience. e-PRO, MRP, SRS designations, REMAX Hall of Fame. Florida commercial real estate across all 67 counties. Call (813) 733-7907.",
   alternates: { canonical: "https://hencre.com/about" },
   openGraph: {
     title: "About Barrett Henry | Broker Associate, REMAX Hall of Fame",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* -- Person schema -- */
+/* Person schema */
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -92,7 +92,7 @@ export default function AboutPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Who I Am</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            I am Barrett Henry -- a Broker Associate at REMAX Collective with 23+ years of real estate experience.
+            I am Barrett Henry, a Broker Associate at REMAX Collective with 23+ years of real estate experience.
             I hold the e-PRO, MRP (Military Relocation Professional), and SRS (Seller Representative
             Specialist) designations, and I have been inducted into the REMAX Hall of Fame.
           </p>
@@ -105,7 +105,7 @@ export default function AboutPage() {
             <Link href="/services/dispositions" className="font-semibold text-black underline">dispositions</Link>,
             and{" "}
             <Link href="/services/cre-valuation" className="font-semibold text-black underline">broker opinions of value</Link>{" "}
-            -- the full spectrum of CRE services. On the residential side, I continue to serve Tampa Bay buyers and sellers
+           , the full spectrum of CRE services. On the residential side, I continue to serve Tampa Bay buyers and sellers
             through The NOW Team at REMAX Collective.
           </p>
           <p>
@@ -118,14 +118,14 @@ export default function AboutPage() {
             <a href="https://valricopropertymgmt.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-black underline">
               Valrico Property Management
             </a>{" "}
-            — giving investors a single point of contact from acquisition through
+           , giving investors a single point of contact from acquisition through
             ongoing management.
           </p>
           <p>
             Based in Tampa Bay, serving commercial clients across Florida. I operate from three REMAX Collective
             offices in Tampa, Largo, and Brandon. For deals anywhere else in the
             state, I leverage a network of trusted brokers in all 67 Florida
-            counties -- from{" "}
+            counties, from{" "}
             <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>{" "}
             and{" "}
             <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>{" "}
@@ -146,18 +146,18 @@ export default function AboutPage() {
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
-              The REMAX name is the most recognized in real estate worldwide — and
+              The REMAX name is the most recognized in real estate worldwide, and
               REMAX Commercial® is the division built specifically for commercial
               property professionals. Founded in 1973, REMAX has spent over 50 years
               growing into a network of 145,000+ agents across 9,000+ offices in 120+
-              countries and territories. That is not just brand recognition — it is
+              countries and territories. That is not just brand recognition, it is
               infrastructure.
             </p>
             <p>
               I chose REMAX because the network gives my clients access to tools,
               market data, and referral relationships that independent brokerages
-              simply cannot match. I use MAXRefer — an AI-powered platform that
-              matches referrals across the entire REMAX network — to connect clients
+              simply cannot match. I use MAXRefer, an AI-powered platform that
+              matches referrals across the entire REMAX network, to connect clients
               with the right specialist in any market. RealNex Marketplace gives my
               listings exposure to qualified buyers and tenants nationwide. And REMAX
               University keeps me sharp with commercial-focused training, including
@@ -179,7 +179,7 @@ export default function AboutPage() {
             </p>
             <p>
               Beyond business, REMAX has maintained a 32+ year partnership with
-              Children&apos;s Miracle Network Hospitals — proof that the brand stands
+              Children&apos;s Miracle Network Hospitals, proof that the brand stands
               for more than transactions.
             </p>
           </div>
@@ -203,14 +203,14 @@ export default function AboutPage() {
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
               Commercial real estate is where strategy matters most. Residential deals
-              are emotional — commercial deals are analytical. You need a broker who
+              are emotional, commercial deals are analytical. You need a broker who
               can read a rent roll, model cash-on-cash returns, negotiate tenant
               improvement allowances, and still pick up the phone on a Saturday.
             </p>
             <p>
               That is what I bring to every deal. I am not a big-box brokerage with
               layers of bureaucracy. I am one REMAX Commercial® broker with deep experience, modern
-              tools, and a bias toward action. When you call me, you get me — not an
+              tools, and a bias toward action. When you call me, you get me, not an
               assistant, not a junior agent, not a voicemail.
             </p>
           </div>
@@ -242,7 +242,7 @@ export default function AboutPage() {
             Let&apos;s Talk About Your Deal
           </h2>
           <p className="mt-4 text-lg text-white/80">
-            Whether you are buying, selling, leasing, or just exploring your options —
+            Whether you are buying, selling, leasing, or just exploring your options ---
             I am here to help. No pressure, no obligation.
           </p>
           <div className="mt-8">

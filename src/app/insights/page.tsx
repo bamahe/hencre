@@ -5,7 +5,7 @@ import SchemaOrg from "@/components/SchemaOrg";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 /* -------------------------------------------------------------------
- * Insights Hub Index — links to all insight articles.
+ * Insights Hub Index, links to all insight articles.
  * ----------------------------------------------------------------- */
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
 };
 
-/* -- Insight articles (live content) -- */
+/* Insight articles (live content) */
 const INSIGHTS = [
   {
     title: "What Is a Cap Rate? How to Calculate & Interpret Capitalization Rates",
@@ -36,19 +36,19 @@ const INSIGHTS = [
   },
   {
     title: "Gross vs. Net Lease: Commercial Lease Structures Compared",
-    description: "NNN vs. gross vs. modified gross — which lease structure is right for your situation as a tenant or landlord?",
+    description: "NNN vs. gross vs. modified gross, which lease structure is right for your situation as a tenant or landlord?",
     href: "/insights/gross-vs-net-lease",
     category: "Leasing Guide",
   },
   {
     title: "NNN Lease Explained: What Triple Net Means for Tenants & Landlords",
-    description: "Everything you need to know about NNN leases — who pays what, how to negotiate, and when triple net makes sense.",
+    description: "Everything you need to know about NNN leases, who pays what, how to negotiate, and when triple net makes sense.",
     href: "/insights/nnn-lease-explained",
     category: "Leasing Guide",
   },
   {
     title: "How to Value Commercial Property: 3 Approaches Every Investor Should Know",
-    description: "Income approach, sales comparison, and cost approach — when to use each method for Florida commercial properties.",
+    description: "Income approach, sales comparison, and cost approach, when to use each method for Florida commercial properties.",
     href: "/insights/how-to-value-commercial-property",
     category: "Investment Guide",
   },
@@ -66,7 +66,7 @@ const INSIGHTS = [
   },
   {
     title: "CAM Charges Explained: What Commercial Tenants Need to Know",
-    description: "Common Area Maintenance charges broken down — what they cover, how to negotiate them, and red flags to watch for.",
+    description: "Common Area Maintenance charges broken down, what they cover, how to negotiate them, and red flags to watch for.",
     href: "/insights/cam-charges-explained",
     category: "Leasing Guide",
   },
