@@ -175,38 +175,38 @@ export default function FinancialReportingPage() {
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">Budget Variance Analysis</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 pr-4 text-center">Yes</td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">Market Comparison</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 pr-4 text-center">Yes</td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">CAM Reconciliation</td>
-                  <td className="py-3 pr-4 text-center">—</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">Capital Improvement Summary</td>
-                  <td className="py-3 pr-4 text-center">—</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">Tax-Ready Documentation</td>
-                  <td className="py-3 pr-4 text-center">—</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
                 <tr className="border-b border-gray-200">
                   <td className="py-3 pr-4">1099 Reporting</td>
-                  <td className="py-3 pr-4 text-center">—</td>
-                  <td className="py-3 pr-4 text-center">—</td>
+                  <td className="py-3 pr-4 text-center"> - </td>
+                  <td className="py-3 pr-4 text-center"> - </td>
                   <td className="py-3 text-center">Yes</td>
                 </tr>
               </tbody>

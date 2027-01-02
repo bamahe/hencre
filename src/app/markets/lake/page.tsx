@@ -12,7 +12,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Lake County Commercial Real Estate",
   description:
-    "Commercial real estate in Lake County, FL -- Clermont, Leesburg, Tavares, and the US-27 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Lake County, FL - Clermont, Leesburg, Tavares, and the US-27 corridor. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/lake" },
   openGraph: {
     title: "Lake County Commercial Real Estate",
@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: "What property types are most active in Lake County?",
     answer:
-      "Retail at the US-27/SR-50 Clermont interchange is the county&apos;s most active commercial category, with new strip centers, pad sites, and power center anchors following residential growth. Medical office and urgent care have expanded near South Lake Hospital and in Clermont proper. Light industrial and logistics along US-27 south of Clermont is emerging. Hospitality -- particularly vacation rentals, extended stay, and family-oriented hotels -- benefits from proximity to Walt Disney World (approximately 20 miles east via US-192 or the Florida Turnpike).",
+      "Retail at the US-27/SR-50 Clermont interchange is the county&apos;s most active commercial category, with new strip centers, pad sites, and power center anchors following residential growth. Medical office and urgent care have expanded near South Lake Hospital and in Clermont proper. Light industrial and logistics along US-27 south of Clermont is emerging. Hospitality - particularly vacation rentals, extended stay, and family-oriented hotels - benefits from proximity to Walt Disney World (approximately 20 miles east via US-192 or the Florida Turnpike).",
   },
   {
     question: "How does Lake County compare to neighboring Polk County for investment?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Lake County, FL",
+      name: "Commercial Real Estate Services - Lake County, FL",
       description:
         "Commercial real estate brokerage in Lake County, Florida. Retail, medical office, industrial, and land from Barrett Henry, Broker Associate at REMAX Collective.",
       provider: {
@@ -136,7 +136,7 @@ export default function Page() {
           <h2>Lake County Commercial Real Estate Market Overview</h2>
           <p>
             Lake County sits between the Orlando metro and the I-4 corridor, with Clermont on its eastern edge and
-            Leesburg anchoring the north. Its Chain of Lakes -- more than 1,000 lakes within the county boundaries --
+            Leesburg anchoring the north. Its Chain of Lakes - more than 1,000 lakes within the county boundaries -
             has historically made it an attractive retirement and vacation destination. The modern dynamic is different:
             Clermont and the South Lake corridor have become a primary destination for Orlando-area workers seeking
             larger lots and lower housing costs, and that residential inflow is creating commercial demand that the
@@ -156,7 +156,7 @@ export default function Page() {
             fast-food developments at a pace that tracks the residential permitting curve. Compare this commercial
             formation with the more mature <Link href="/markets/orange">Orange County</Link> market to the east and you
             can see Lake County as the earlier-stage version of what happens when residential growth outpaces
-            infrastructure -- an opportunity window for investors who enter before the market fully matures.
+            infrastructure - an opportunity window for investors who enter before the market fully matures.
           </p>
         </section>
 
@@ -232,7 +232,7 @@ export default function Page() {
 
           <h3>Tourism and Retiree Economy</h3>
           <p>
-            The Chain of Lakes tourism economy -- fishing, boating, winter snowbird residents -- generates steady demand
+            The Chain of Lakes tourism economy - fishing, boating, winter snowbird residents - generates steady demand
             for hospitality, restaurant, and destination retail in Mount Dora, Tavares, and Eustis. This is a seasonal
             but durable demand layer for the county&apos;s northern communities, and it supports investment in food-and-beverage
             and specialty retail that would not work in a purely residential suburban market.

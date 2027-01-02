@@ -28,17 +28,17 @@ const faqs = [
   {
     question: "Is Brevard County primarily a tenant-driven or investor-driven market right now?",
     answer:
-      "Both. SpaceX and Blue Origin are driving genuine tenant demand -- they're occupying space and need more of it. That tenant activity, in turn, is attracting institutional and local investors who see value in the growth narrative. But unlike Tampa or Miami, massive institutional capital has not flooded in yet. That's actually a strength for investors who know how to use it.",
+      "Both. SpaceX and Blue Origin are driving genuine tenant demand - they're occupying space and need more of it. That tenant activity, in turn, is attracting institutional and local investors who see value in the growth narrative. But unlike Tampa or Miami, massive institutional capital has not flooded in yet. That's actually a strength for investors who know how to use it.",
   },
   {
     question: "What's the difference between a Tier 1 market and a Tier 2 market like Brevard?",
     answer:
-      "Tier 1 markets (Tampa, Miami, Orlando) get heavy institutional focus, lots of brokers, and competitive pricing. Tier 2 markets like Brevard require more targeted expertise but offer more opportunity for clients who understand the specific demand drivers. Barrett Henry focuses on Brevard strategically -- selectively representing clients where he can add the most value and go deep on market knowledge.",
+      "Tier 1 markets (Tampa, Miami, Orlando) get heavy institutional focus, lots of brokers, and competitive pricing. Tier 2 markets like Brevard require more targeted expertise but offer more opportunity for clients who understand the specific demand drivers. Barrett Henry focuses on Brevard strategically - selectively representing clients where he can add the most value and go deep on market knowledge.",
   },
   {
     question: "Are aerospace and defense tenants locked in long-term, or is there turnover risk?",
     answer:
-      "SpaceX and Blue Origin aren't going anywhere -- they've made massive investments on the Space Coast. Their presence is structural to the market, not cyclical. That said, supply chain and support tenants can be more mobile. Smart landlords focus on asset quality and location fundamentals. Long-term stability comes from owning space that works for the core anchor tenants and their immediate ecosystem, not from chasing every sub-tier supplier that might relocate.",
+      "SpaceX and Blue Origin aren't going anywhere - they've made massive investments on the Space Coast. Their presence is structural to the market, not cyclical. That said, supply chain and support tenants can be more mobile. Smart landlords focus on asset quality and location fundamentals. Long-term stability comes from owning space that works for the core anchor tenants and their immediate ecosystem, not from chasing every sub-tier supplier that might relocate.",
   },
   {
     question: "What commercial property types are most in demand in Brevard County?",
@@ -94,7 +94,7 @@ const relatedMarkets = [
   {
     title: "Hillsborough County",
     href: "/markets/hillsborough",
-    description: "Tampa CRE market -- offices, retail, and industrial across the bay.",
+    description: "Tampa CRE market - offices, retail, and industrial across the bay.",
   },
   {
     title: "Polk County",
@@ -141,7 +141,7 @@ export default function BrevardMarketPage() {
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
               The Space Coast is one of Florida&apos;s most dynamic emerging markets. Brevard County is no longer just
-              a vacation destination -- it has become a serious player in aerospace, defense, logistics, and
+              a vacation destination - it has become a serious player in aerospace, defense, logistics, and
               technology. Investors and business owners evaluating{" "}
               <Link href="/commercial/industrial-warehouse" className="text-accent underline">
                 commercial real estate
@@ -324,7 +324,7 @@ export default function BrevardMarketPage() {
           </h2>
           <div className="space-y-5 text-[#666666] leading-relaxed">
             <p>
-              Brevard is a Tier 2 market that Barrett Henry focuses on strategically for clients with specific needs --
+              Brevard is a Tier 2 market that Barrett Henry focuses on strategically for clients with specific needs -
               primarily aerospace and defense tenants, logistics operators, and investors seeking exposure to
               Florida&apos;s Space Coast growth story without the saturation you see in{" "}
               <Link href="/markets/hillsborough" className="text-accent underline">
@@ -335,7 +335,7 @@ export default function BrevardMarketPage() {
             <p>
               The market has not been picked over by every institutional investor yet. Real opportunities exist.
               Landlords and property owners are sophisticated about tenant quality and long-term stability because the
-              anchor tenants -- SpaceX, Blue Origin, L3Harris -- are not going anywhere. That creates stability in
+              anchor tenants - SpaceX, Blue Origin, L3Harris - are not going anywhere. That creates stability in
               pricing and lease rates that makes the market attractive to value-focused investors. Review{" "}
               <Link href="/insights/what-is-a-cap-rate" className="text-accent underline">
                 how cap rates work
@@ -388,7 +388,7 @@ export default function BrevardMarketPage() {
               <li>
                 <strong className="text-black">Tenant Representation:</strong> For aerospace, tech, or logistics
                 tenants looking for office, industrial, or flex space in Brevard, Barrett finds the right asset at the
-                right price -- understanding operational needs, growth trajectory, and lease structure requirements.
+                right price - understanding operational needs, growth trajectory, and lease structure requirements.
                 See the full scope of{" "}
                 <Link href="/services/tenant-representation" className="text-accent underline">
                   tenant representation services
@@ -412,7 +412,7 @@ export default function BrevardMarketPage() {
               </li>
               <li>
                 <strong className="text-black">Lease Negotiation and Deal Closing:</strong> Barrett handles the full
-                transaction cycle -- from market analysis and property identification through due diligence,
+                transaction cycle - from market analysis and property identification through due diligence,
                 negotiation, and closing. For{" "}
                 <Link href="/services/dispositions" className="text-accent underline">
                   sellers and property owners

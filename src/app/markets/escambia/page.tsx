@@ -26,12 +26,12 @@ const faqs = [
   {
     question: "How does NAS Pensacola affect the local commercial real estate market?",
     answer:
-      "Naval Air Station Pensacola is a generational anchor employer and economic stabilizer for Escambia County. Its presence creates steady demand for office space serving defense contractors, logistics and support services, manufacturing facilities, and professional services catering to military personnel and their families. NAS demand is anti-cyclical -- when commercial markets weaken, military-adjacent demand holds. That stability makes Escambia County attractive to investors who want less exposure to economic cycles.",
+      "Naval Air Station Pensacola is a generational anchor employer and economic stabilizer for Escambia County. Its presence creates steady demand for office space serving defense contractors, logistics and support services, manufacturing facilities, and professional services catering to military personnel and their families. NAS demand is anti-cyclical - when commercial markets weaken, military-adjacent demand holds. That stability makes Escambia County attractive to investors who want less exposure to economic cycles.",
   },
   {
     question: "Is Pensacola&apos;s downtown and tech corridor real or just hype?",
     answer:
-      "It is real and gaining momentum. Downtown Pensacola -- particularly the 9th Avenue and Palafox District corridor -- has seen genuine adaptive reuse activity, new creative office and startup incubator build-out, and government contractor services growth. The cybersecurity and defense tech cluster forming around NAS decision-makers is not hype -- it is active recruitment and organic cluster formation tied to federal investment. For investors and tenants, this corridor offers office with character and a growing professional tenant base.",
+      "It is real and gaining momentum. Downtown Pensacola - particularly the 9th Avenue and Palafox District corridor - has seen genuine adaptive reuse activity, new creative office and startup incubator build-out, and government contractor services growth. The cybersecurity and defense tech cluster forming around NAS decision-makers is not hype - it is active recruitment and organic cluster formation tied to federal investment. For investors and tenants, this corridor offers office with character and a growing professional tenant base.",
   },
   {
     question: "What types of commercial investment perform best in Escambia County?",
@@ -41,12 +41,12 @@ const faqs = [
   {
     question: "How does Escambia County compare to the Emerald Coast markets?",
     answer:
-      "Escambia County (Pensacola) operates as a year-round, employer-anchored market -- distinct from the heavily tourism-dependent Emerald Coast markets to the east such as Walton and Okaloosa counties. Pensacola has more diversified demand anchored by NAS and the emerging defense tech sector. The Emerald Coast has higher seasonal peaks but more volatile fundamentals. For investors wanting stability over upside volatility, Escambia is the better fit.",
+      "Escambia County (Pensacola) operates as a year-round, employer-anchored market - distinct from the heavily tourism-dependent Emerald Coast markets to the east such as Walton and Okaloosa counties. Pensacola has more diversified demand anchored by NAS and the emerging defense tech sector. The Emerald Coast has higher seasonal peaks but more volatile fundamentals. For investors wanting stability over upside volatility, Escambia is the better fit.",
   },
   {
     question: "How does Barrett Henry work in the Escambia County market?",
     answer:
-      "Barrett works Escambia County through referral partnerships and direct client engagement, drawing on REMAX network connections in Pensacola and 23+ years of Florida CRE relationships. He provides corridor-by-corridor analysis, competitive positioning guidance, and connections to verified local specialists for tenant representation, landlord advisory, and investment sales. Everything is hands-on -- Barrett assesses your situation directly and connects you with the right people for execution.",
+      "Barrett works Escambia County through referral partnerships and direct client engagement, drawing on REMAX network connections in Pensacola and 23+ years of Florida CRE relationships. He provides corridor-by-corridor analysis, competitive positioning guidance, and connections to verified local specialists for tenant representation, landlord advisory, and investment sales. Everything is hands-on - Barrett assesses your situation directly and connects you with the right people for execution.",
   },
 ];
 
@@ -75,7 +75,7 @@ const schema = {
       },
       areaServed: { "@type": "County", name: "Escambia County", containedIn: { "@type": "State", name: "Florida" } },
       description:
-        "Commercial real estate advisory, referral partnerships, and investment guidance for Escambia County, Florida -- serving Pensacola office, I-10 industrial, and Gulf Coast hospitality markets.",
+        "Commercial real estate advisory, referral partnerships, and investment guidance for Escambia County, Florida - serving Pensacola office, I-10 industrial, and Gulf Coast hospitality markets.",
     },
     {
       "@type": "FAQPage",
@@ -97,7 +97,7 @@ const relatedLinks = [
   {
     title: "Duval County Commercial Real Estate",
     href: "/markets/duval",
-    description: "Jacksonville -- Northeast Florida&apos;s commercial hub with JAXPORT industrial and downtown mixed-use.",
+    description: "Jacksonville - Northeast Florida&apos;s commercial hub with JAXPORT industrial and downtown mixed-use.",
   },
   {
     title: "Industrial and Warehouse Advisory",
@@ -122,12 +122,12 @@ const relatedLinks = [
   {
     title: "Gadsden County Commercial Real Estate",
     href: "/markets/gadsden",
-    description: "Capital-region spillover, I-10 logistics, and adaptive reuse near Tallahassee -- north of Escambia County.",
+    description: "Capital-region spillover, I-10 logistics, and adaptive reuse near Tallahassee - north of Escambia County.",
   },
   {
     title: "Gulf County Commercial Real Estate",
     href: "/markets/gulf",
-    description: "Coastal Panhandle market in Port St. Joe -- boutique hospitality and small commercial.",
+    description: "Coastal Panhandle market in Port St. Joe - boutique hospitality and small commercial.",
   },
   {
     title: "Holmes County Commercial Real Estate",
@@ -156,7 +156,7 @@ export default function EscambiaMarketPage() {
 
       <Hero
         title="Escambia County Commercial Real Estate"
-        subtitle="Pensacola -- NAS-anchored stability, defense tech and cybersecurity office, I-10 industrial, and Gulf Coast hospitality. Barrett Henry, Broker Associate at REMAX Collective."
+        subtitle="Pensacola - NAS-anchored stability, defense tech and cybersecurity office, I-10 industrial, and Gulf Coast hospitality. Barrett Henry, Broker Associate at REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -166,7 +166,7 @@ export default function EscambiaMarketPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Escambia County is anchored by Naval Air Station Pensacola -- a generational employer that provides anti-cyclical stability few Florida markets can match. Layered on top of that base is a growing defense tech and cybersecurity cluster, a consistent I-10 industrial market, and Gulf Coast tourism demand driving hospitality and retail. Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Escambia County through referral partnerships and direct client engagement.
+            Escambia County is anchored by Naval Air Station Pensacola - a generational employer that provides anti-cyclical stability few Florida markets can match. Layered on top of that base is a growing defense tech and cybersecurity cluster, a consistent I-10 industrial market, and Gulf Coast tourism demand driving hospitality and retail. Barrett Henry, Broker Associate at REMAX Collective with 23+ years of real estate experience, works Escambia County through referral partnerships and direct client engagement.
           </p>
         </div>
       </section>
@@ -177,7 +177,7 @@ export default function EscambiaMarketPage() {
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
             Escambia County&apos;s commercial real estate fundamentals rest on three pillars: Naval Air Station Pensacola, the emerging
-            cybersecurity and defense tech sector, and Gulf Coast tourism. These three anchors work together rather than competing --
+            cybersecurity and defense tech sector, and Gulf Coast tourism. These three anchors work together rather than competing -
             NAS creates baseline employer demand, the tech sector adds a growing professional workforce, and the beach corridor drives
             retail, restaurant, and hospitality investment.
           </p>
@@ -213,7 +213,7 @@ export default function EscambiaMarketPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">Key Commercial Corridors in Escambia County</h2>
           <div className="mt-6 space-y-8 text-lg leading-relaxed text-[#666666]">
             <div>
-              <h3 className="text-xl font-bold text-black">Downtown Pensacola -- 9th Avenue and Palafox District</h3>
+              <h3 className="text-xl font-bold text-black">Downtown Pensacola - 9th Avenue and Palafox District</h3>
               <p className="mt-2">
                 This is where the tech and{" "}
                 <Link href="/commercial/office-space" className="font-semibold text-black underline">office</Link>{" "}
@@ -224,7 +224,7 @@ export default function EscambiaMarketPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-bold text-black">I-10 Industrial Corridor -- Cantonment to Brent</h3>
+              <h3 className="text-xl font-bold text-black">I-10 Industrial Corridor - Cantonment to Brent</h3>
               <p className="mt-2">
                 The spine of Escambia County&apos;s logistics and light{" "}
                 <Link href="/commercial/industrial-warehouse" className="font-semibold text-black underline">industrial market</Link>.
@@ -246,7 +246,7 @@ export default function EscambiaMarketPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-bold text-black">Cantonment -- Emerging Suburban Retail</h3>
+              <h3 className="text-xl font-bold text-black">Cantonment - Emerging Suburban Retail</h3>
               <p className="mt-2">
                 North of I-10, Cantonment is an emerging secondary corridor. Retail, fast-casual dining, and service tenants serve a
                 growing residential population. More suburban feel, more affordable rents, and a good entry point for smaller investors
@@ -263,7 +263,7 @@ export default function EscambiaMarketPage() {
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
           {[
             {
-              title: "Office -- Tech and Defense",
+              title: "Office - Tech and Defense",
               body: "Tech startups, government contractors, engineering firms, and professional services anchor demand. Downtown is moving upscale; outlying areas offer value-oriented flex and traditional office. NAS-related tenants drive small-to-mid-size leasing activity across the corridor.",
             },
             {
@@ -332,7 +332,7 @@ export default function EscambiaMarketPage() {
             <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>{" "}
             or{" "}
             <Link href="/markets/pinellas" className="font-semibold text-black underline">Pinellas</Link>{" "}
-            -- factoring cap rates, tenant profiles, and long-term demand drivers. See the{" "}
+            - factoring cap rates, tenant profiles, and long-term demand drivers. See the{" "}
             <Link href="/calculators/cap-rate" className="font-semibold text-black underline">cap rate calculator</Link>{" "}
             and{" "}
             <Link href="/blog/what-makes-a-good-commercial-investment" className="font-semibold text-black underline">commercial investment evaluation guide</Link>{" "}
@@ -363,7 +363,7 @@ export default function EscambiaMarketPage() {
 
       <CTASection
         heading="Ready to Talk Escambia County Commercial Real Estate?"
-        body="Whether you are leasing office space near NAS, evaluating industrial along I-10, investing in Gulf Coast hospitality, or comparing Pensacola to other Florida markets -- Barrett Henry has the network and 23+ years of experience to help you get it done right."
+        body="Whether you are leasing office space near NAS, evaluating industrial along I-10, investing in Gulf Coast hospitality, or comparing Pensacola to other Florida markets - Barrett Henry has the network and 23+ years of experience to help you get it done right."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

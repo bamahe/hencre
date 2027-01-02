@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Columbia County Commercial Real Estate",
     description:
-      "Lake City and Columbia County sit at the I-75/I-10 convergence -- a North Florida logistics hub with strong highway retail, industrial, and VA-anchored medical demand.",
+      "Lake City and Columbia County sit at the I-75/I-10 convergence - a North Florida logistics hub with strong highway retail, industrial, and VA-anchored medical demand.",
     url: "https://hencre.com/markets/columbia",
   },
 };
@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "What makes Columbia County a logistics node in North Florida?",
     answer:
-      "The intersection of I-75 (north-south) and I-10 (east-west) creates a geographic advantage for distribution and cross-dock operations. Companies moving goods through the Southeast need staging points; Lake City provides efficient access to regional and through traffic. It is not about local population -- it is about interstate commerce flow.",
+      "The intersection of I-75 (north-south) and I-10 (east-west) creates a geographic advantage for distribution and cross-dock operations. Companies moving goods through the Southeast need staging points; Lake City provides efficient access to regional and through traffic. It is not about local population - it is about interstate commerce flow.",
   },
   {
     question: "How stable is medical office demand in Lake City?",
@@ -41,7 +41,7 @@ const faqs = [
   {
     question: "What industrial property types perform best in Columbia County?",
     answer:
-      "Distribution-oriented industrial performs well due to the I-75/I-10 convergence. Warehousing, cross-dock facilities, and light industrial spaces designed for fast product movement attract tenant interest. This is not heavy manufacturing -- it is logistics infrastructure serving Southeast commerce corridors.",
+      "Distribution-oriented industrial performs well due to the I-75/I-10 convergence. Warehousing, cross-dock facilities, and light industrial spaces designed for fast product movement attract tenant interest. This is not heavy manufacturing - it is logistics infrastructure serving Southeast commerce corridors.",
   },
   {
     question: "Does Barrett Henry directly broker deals in Columbia County?",
@@ -75,7 +75,7 @@ const schema = {
       },
       areaServed: { "@type": "County", name: "Columbia County", containedIn: { "@type": "State", name: "Florida" } },
       description:
-        "Commercial real estate advisory, tenant representation, and investment analysis for Columbia County, Florida -- serving Lake City, the I-75/I-10 logistics corridor, and VA Medical Center-anchored commercial demand.",
+        "Commercial real estate advisory, tenant representation, and investment analysis for Columbia County, Florida - serving Lake City, the I-75/I-10 logistics corridor, and VA Medical Center-anchored commercial demand.",
     },
     {
       "@type": "FAQPage",
@@ -92,7 +92,7 @@ const relatedLinks = [
   {
     title: "Alachua County Commercial Real Estate",
     href: "/markets/alachua",
-    description: "Gainesville market -- university-anchored commercial demand north of I-75 in North Florida.",
+    description: "Gainesville market - university-anchored commercial demand north of I-75 in North Florida.",
   },
   {
     title: "Bradford County Commercial Real Estate",
@@ -136,7 +136,7 @@ export default function ColumbiaMarketPage() {
 
       <Hero
         title="Columbia County Commercial Real Estate"
-        subtitle="Lake City sits at the I-75 and I-10 convergence -- North Florida&apos;s logistics crossroads, with VA-anchored medical demand and highway retail driving steady commercial activity."
+        subtitle="Lake City sits at the I-75 and I-10 convergence - North Florida&apos;s logistics crossroads, with VA-anchored medical demand and highway retail driving steady commercial activity."
         ctaText="Talk to Barrett Henry"
         ctaHref="/contact"
       />
@@ -146,8 +146,8 @@ export default function ColumbiaMarketPage() {
         <div className="rounded-lg border-l-4 border-black bg-gray-50 p-6">
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
-            Columbia County&apos;s commercial market is anchored by the I-75/I-10 intersection -- creating a natural logistics and
-            distribution hub -- plus the VA Medical Center, which drives stable medical office demand. Highway retail, distribution
+            Columbia County&apos;s commercial market is anchored by the I-75/I-10 intersection - creating a natural logistics and
+            distribution hub - plus the VA Medical Center, which drives stable medical office demand. Highway retail, distribution
             industrial, and medical properties are the primary active asset classes. Barrett Henry, Broker Associate at REMAX Collective
             with 23+ years of real estate experience, works this market through referral relationships and direct client engagements.
           </p>
@@ -159,7 +159,7 @@ export default function ColumbiaMarketPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Columbia County Market Overview</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Lake City and Columbia County sit at one of North Florida&apos;s most strategically valuable intersections -- where I-75 and
+            Lake City and Columbia County sit at one of North Florida&apos;s most strategically valuable intersections - where I-75 and
             I-10 converge. That positioning is why this market has quietly become a logistics and distribution hub, and why it warrants
             serious attention from investors and operators looking beyond the Tampa Bay and Jacksonville cores.
           </p>
@@ -172,7 +172,7 @@ export default function ColumbiaMarketPage() {
           <p>
             For investors exploring North Florida corridors, Columbia County offers a meaningful contrast to the headline growth of
             {" "}<Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough County</Link>{" "}
-            or the resort dynamics of coastal markets -- value exists for the right buyer in the right asset type. Our <Link href="/blog/what-makes-a-good-commercial-investment" className="font-semibold text-black underline">framework for evaluating commercial investments</Link> applies directly to North Florida secondary markets like Lake City.
+            or the resort dynamics of coastal markets - value exists for the right buyer in the right asset type. Our <Link href="/blog/what-makes-a-good-commercial-investment" className="font-semibold text-black underline">framework for evaluating commercial investments</Link> applies directly to North Florida secondary markets like Lake City.
           </p>
         </div>
 
@@ -217,7 +217,7 @@ export default function ColumbiaMarketPage() {
               <h3 className="text-xl font-bold text-black">Downtown Lake City and Medical District</h3>
               <p className="mt-2">
                 Lake City&apos;s downtown has traditional main street retail and service uses. The medical office demand in the area
-                stems from the VA Medical Center -- a reliable, non-cyclical demand driver. Medical practitioners, outpatient services,
+                stems from the VA Medical Center - a reliable, non-cyclical demand driver. Medical practitioners, outpatient services,
                 and healthcare-adjacent businesses cluster around this anchor. It is a smaller footprint than major metros, but stable.
               </p>
             </div>
@@ -240,7 +240,7 @@ export default function ColumbiaMarketPage() {
             },
             {
               title: "Medical Office",
-              body: "The VA Medical Center anchors medical office demand. Smaller medical plazas, dental offices, and outpatient facilities cluster in accessible locations. Secular tailwinds -- aging demographics and stable institutional demand -- keep utilization steady.",
+              body: "The VA Medical Center anchors medical office demand. Smaller medical plazas, dental offices, and outpatient facilities cluster in accessible locations. Secular tailwinds - aging demographics and stable institutional demand - keep utilization steady.",
             },
             {
               title: "Multi-Tenant Retail Centers",
@@ -261,7 +261,7 @@ export default function ColumbiaMarketPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">How Barrett Henry Works Columbia County</h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
             <p>
-              Columbia County is a referral territory for Barrett -- he takes on opportunities when clients ask or when deals align
+              Columbia County is a referral territory for Barrett - he takes on opportunities when clients ask or when deals align
               with his portfolio approach. He does not maintain a dedicated presence the way he does in{" "}
               <Link href="/markets/hillsborough" className="font-semibold text-black underline">Hillsborough</Link>{" "}
               or the Tampa Bay area, but he has market knowledge and broker relationships to execute effectively.
@@ -306,7 +306,7 @@ export default function ColumbiaMarketPage() {
 
       <CTASection
         heading="Ready to Talk Columbia County Commercial Real Estate?"
-        body="Whether you are a logistics operator, investor, or retail tenant evaluating Lake City and the I-75/I-10 corridor -- Barrett Henry brings 23+ years of Florida CRE experience and the REMAX Collective network to move your deal forward."
+        body="Whether you are a logistics operator, investor, or retail tenant evaluating Lake City and the I-75/I-10 corridor - Barrett Henry brings 23+ years of Florida CRE experience and the REMAX Collective network to move your deal forward."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

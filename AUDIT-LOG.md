@@ -8411,3 +8411,14 @@ Notes: No new market data added (no unverified claims; competitor research skipp
 - Site-wide title template in layout.tsx had an em dash and a long suffix; now "%s | HenCRE" (shorter titles everywhere)
 
 Notes: No new market data added (no unverified claims; competitor research skipped). Remaining dashes: services pages, calculators, county market pages (charlotte, lake, collier, duval, columbia, leon, brevard, escambia, flagler), one land-o-lakes blog comment, [identitySlug]. Next run: finish those, then add sourced local data.
+
+## Batch 113 -- 2027-01-02
+
+**Build:** clean (`npm run build`) | **Pages improved:** 10 (8 county market pages, 2 property management service pages)
+
+Pages: `/markets/escambia`, `/markets/collier`, `/markets/flagler`, `/markets/duval`, `/markets/columbia`, `/markets/leon`, `/markets/brevard`, `/markets/lake`, `/services/commercial-property-management/lease-administration`, `/services/commercial-property-management/financial-reporting`
+
+- Replaced em/en dashes and " -- " with hyphens in visible text, headings, subtitles, FAQs and comments
+- Market pages already had 10+ internal links, FAQs and Barrett EEAT lines
+
+Notes: No new market data added (no unverified claims; competitor research skipped). Remaining dashes: services/commercial-property-management (index, tenant-relations), calculators, [identitySlug], blog-generator.ts, valrico-restaurant blog post, layout/Hero/FAQAccordion/Footer components. Next run: finish those, then add sourced local data.

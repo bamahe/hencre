@@ -26,12 +26,12 @@ const faqs = [
   {
     question: "Why is Duval County&apos;s industrial market so active?",
     answer:
-      "JAXPORT -- the Port of Jacksonville -- is one of the Southeast&apos;s most significant logistics engines. It drives consistent demand for warehouse, distribution, cross-dock, and light manufacturing space throughout Duval County, particularly in industrial zones east of downtown and along major freight corridors. Third-party logistics providers, freight forwarders, and regional distributors all cluster near port access, sustaining occupancy and rent growth across the industrial submarket.",
+      "JAXPORT - the Port of Jacksonville - is one of the Southeast&apos;s most significant logistics engines. It drives consistent demand for warehouse, distribution, cross-dock, and light manufacturing space throughout Duval County, particularly in industrial zones east of downtown and along major freight corridors. Third-party logistics providers, freight forwarders, and regional distributors all cluster near port access, sustaining occupancy and rent growth across the industrial submarket.",
   },
   {
     question: "How does Duval County&apos;s office market compare to Tampa Bay?",
     answer:
-      "Both markets show bifurcation between Class A and older product, but Jacksonville&apos;s office market has a different character. Arlington anchors Class A demand for corporate back-office and headquarters users. Downtown Jacksonville is seeing genuine revitalization with adaptive reuse and mixed-use development. Compared to Tampa Bay, Duval offers lower lease rates and less competition from institutional investors -- which can represent better value for buyers or tenants willing to do the analysis.",
+      "Both markets show bifurcation between Class A and older product, but Jacksonville&apos;s office market has a different character. Arlington anchors Class A demand for corporate back-office and headquarters users. Downtown Jacksonville is seeing genuine revitalization with adaptive reuse and mixed-use development. Compared to Tampa Bay, Duval offers lower lease rates and less competition from institutional investors - which can represent better value for buyers or tenants willing to do the analysis.",
   },
   {
     question: "What types of commercial investment work best in Duval County?",
@@ -75,7 +75,7 @@ const schema = {
       },
       areaServed: { "@type": "County", name: "Duval County", containedIn: { "@type": "State", name: "Florida" } },
       description:
-        "Commercial real estate advisory and investment guidance for Duval County, Florida -- serving Jacksonville industrial, downtown office, multifamily, and Jacksonville Beach retail markets.",
+        "Commercial real estate advisory and investment guidance for Duval County, Florida - serving Jacksonville industrial, downtown office, multifamily, and Jacksonville Beach retail markets.",
     },
     {
       "@type": "FAQPage",
@@ -122,7 +122,7 @@ const relatedLinks = [
   {
     title: "Flagler County Commercial Real Estate",
     href: "/markets/flagler",
-    description: "Palm Coast and the I-95 corridor -- secondary Northeast Florida market driven by residential growth.",
+    description: "Palm Coast and the I-95 corridor - secondary Northeast Florida market driven by residential growth.",
   },
   {
     title: "St. Johns County Commercial Real Estate",
@@ -156,7 +156,7 @@ export default function DuvalMarketPage() {
 
       <Hero
         title="Duval County Commercial Real Estate"
-        subtitle="Jacksonville -- JAXPORT industrial, downtown mixed-use revival, and Class A office in Arlington. Barrett Henry, Broker Associate at REMAX Collective."
+        subtitle="Jacksonville - JAXPORT industrial, downtown mixed-use revival, and Class A office in Arlington. Barrett Henry, Broker Associate at REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -176,7 +176,7 @@ export default function DuvalMarketPage() {
         <h2 className="text-2xl font-bold sm:text-3xl">Duval County Commercial Real Estate Market Overview</h2>
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
-            Duval County is a market built on substance -- port activity, distribution networks, corporate relocations, and downtown
+            Duval County is a market built on substance - port activity, distribution networks, corporate relocations, and downtown
             revitalization. Jacksonville is Florida&apos;s largest city by area and one of the Southeast&apos;s most important logistics
             hubs. The commercial real estate market here is diversified in a way that few Florida markets match: you have institutional-grade
             industrial tied to genuine port infrastructure, Class A office serving real corporate demand, and mixed-use development
@@ -185,7 +185,7 @@ export default function DuvalMarketPage() {
           <p>
             For comparison within the broader northeast Florida corridor, see the{" "}
             <Link href="/markets/clay" className="font-semibold text-black underline">Clay County market</Link>{" "}
-            -- Jacksonville&apos;s suburban neighbor -- and{" "}
+            - Jacksonville&apos;s suburban neighbor - and{" "}
             <Link href="/markets/bradford" className="font-semibold text-black underline">Bradford County</Link>{" "}
             further west along I-10. Duval is the core; adjacent counties absorb residential and light commercial spillover.
           </p>
@@ -200,7 +200,7 @@ export default function DuvalMarketPage() {
             className="w-full object-cover"
           />
           <p className="mt-2 text-xs text-[#999999] text-center">
-            Duval County&apos;s industrial market is anchored by JAXPORT -- one of the Southeast&apos;s most significant port and logistics engines.
+            Duval County&apos;s industrial market is anchored by JAXPORT - one of the Southeast&apos;s most significant port and logistics engines.
           </p>
         </div>
       </section>
@@ -211,7 +211,7 @@ export default function DuvalMarketPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">Key CRE Corridors in Duval County</h2>
           <div className="mt-6 space-y-8 text-lg leading-relaxed text-[#666666]">
             <div>
-              <h3 className="text-xl font-bold text-black">Downtown Jacksonville -- Riverfront Mixed-Use</h3>
+              <h3 className="text-xl font-bold text-black">Downtown Jacksonville - Riverfront Mixed-Use</h3>
               <p className="mt-2">
                 Downtown is the epicenter of mixed-use activity in northeast Florida. Revitalization along the St. Johns River has produced
                 adaptive reuse projects, residential conversions, restaurant and retail activation, and corporate{" "}
@@ -222,7 +222,7 @@ export default function DuvalMarketPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-bold text-black">Arlington -- Class A Office Corridor</h3>
+              <h3 className="text-xl font-bold text-black">Arlington - Class A Office Corridor</h3>
               <p className="mt-2">
                 Arlington houses the lion&apos;s share of Class A office space in Duval County. This corridor historically anchors corporate
                 headquarters and major back-office operations. Accessible, professionally built out, and still the go-to for tenants
@@ -250,7 +250,7 @@ export default function DuvalMarketPage() {
                 rental platforms,{" "}
                 <Link href="/commercial/retail-space" className="font-semibold text-black underline">retail</Link>,
                 and growing multifamily development characterize this submarket. Tourism-oriented CRE, second-home investors, and
-                lifestyle retail operators are the primary participants. Demand drivers here differ from inland Duval -- seasonal
+                lifestyle retail operators are the primary participants. Demand drivers here differ from inland Duval - seasonal
                 occupancy patterns and younger demographic migration shape the opportunity.
               </p>
             </div>
@@ -268,7 +268,7 @@ export default function DuvalMarketPage() {
               body: "Industrial is the market&apos;s workhorse. JAXPORT dependency means steady, consistent demand for warehouse, cross-dock, and distribution-ready space. This sector attracts both local and national institutional capital. Tight vacancy and rising rents across Tampa Bay have pushed some investors to evaluate Jacksonville&apos;s more accessible pricing.",
             },
             {
-              title: "Office -- Class A and Urban",
+              title: "Office - Class A and Urban",
               body: "Duval County houses substantial office inventory in Arlington and downtown. Corporate relocations and expansions continue to drive leasing. Medical office near major healthcare systems and professional service office in walkable urban nodes add depth to the market.",
             },
             {
@@ -326,7 +326,7 @@ export default function DuvalMarketPage() {
           <p>
             Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of Florida CRE experience, holding designations
             including e-PRO, MRP, SRS, and REMAX Hall of Fame. He works Duval County through direct market relationships and the REMAX
-            network in Jacksonville -- drawing on current data and decades of transactional experience across Florida&apos;s commercial markets.
+            network in Jacksonville - drawing on current data and decades of transactional experience across Florida&apos;s commercial markets.
           </p>
           <p>
             Whether you are an investor scouting{" "}
@@ -370,7 +370,7 @@ export default function DuvalMarketPage() {
 
       <CTASection
         heading="Ready to Talk Duval County Commercial Real Estate?"
-        body="Whether you are leasing, buying, selling, or investing in Jacksonville -- from JAXPORT industrial to downtown office to coastal retail -- Barrett Henry has the network and 23+ years of Florida CRE experience to help you navigate this market with clarity and precision."
+        body="Whether you are leasing, buying, selling, or investing in Jacksonville - from JAXPORT industrial to downtown office to coastal retail - Barrett Henry has the network and 23+ years of Florida CRE experience to help you navigate this market with clarity and precision."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />

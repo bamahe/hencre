@@ -12,12 +12,12 @@ import RelatedLinks from "@/components/RelatedLinks";
 export const metadata: Metadata = {
   title: "Leon County Commercial Real Estate",
   description:
-    "Commercial real estate in Leon County, FL -- Tallahassee, the state capital. Government, university, healthcare, and office. Barrett Henry, Broker Associate at REMAX Collective.",
+    "Commercial real estate in Leon County, FL - Tallahassee, the state capital. Government, university, healthcare, and office. Barrett Henry, Broker Associate at REMAX Collective.",
   alternates: { canonical: "https://hencre.com/markets/leon" },
   openGraph: {
     title: "Leon County Commercial Real Estate",
     description:
-      "Leon County is home to Tallahassee -- Florida&apos;s state capital, FSU, FAMU, and a government-driven office market. Barrett Henry, REMAX Collective.",
+      "Leon County is home to Tallahassee - Florida&apos;s state capital, FSU, FAMU, and a government-driven office market. Barrett Henry, REMAX Collective.",
     url: "https://hencre.com/markets/leon",
     siteName: "HenCRE",
     type: "article",
@@ -28,22 +28,22 @@ const faqItems = [
   {
     question: "What drives commercial real estate demand in Leon County?",
     answer:
-      "Leon County&apos;s commercial market is anchored by three institutional pillars: the State of Florida government, Florida State University (FSU), and Florida A&M University (FAMU). State government employment is the single largest demand driver for office space -- thousands of state agency workers require downtown and suburban office locations throughout the Tallahassee metro. FSU and FAMU together enroll over 50,000 students and generate demand for student housing, retail, and food-and-beverage commercial. Tallahassee Memorial Healthcare and Capital Health Plan anchor the healthcare sector.",
+      "Leon County&apos;s commercial market is anchored by three institutional pillars: the State of Florida government, Florida State University (FSU), and Florida A&M University (FAMU). State government employment is the single largest demand driver for office space - thousands of state agency workers require downtown and suburban office locations throughout the Tallahassee metro. FSU and FAMU together enroll over 50,000 students and generate demand for student housing, retail, and food-and-beverage commercial. Tallahassee Memorial Healthcare and Capital Health Plan anchor the healthcare sector.",
   },
   {
     question: "What are the most active commercial submarkets in Leon County?",
     answer:
-      "Downtown Tallahassee around the State Capitol complex is the government office core. The Apalachee Parkway (US-27) corridor east of downtown is a major retail and service commercial strip. The Capital Circle corridor -- both Capital Circle NE and Capital Circle SW -- is the suburban office and retail ring connecting Tallahassee&apos;s major corridors. The Midtown Tallahassee area near FSU&apos;s campus has undergone significant redevelopment with restaurant, retail, and mixed-use. The Governor&apos;s Square area on Apalachee Parkway is a major retail anchor.",
+      "Downtown Tallahassee around the State Capitol complex is the government office core. The Apalachee Parkway (US-27) corridor east of downtown is a major retail and service commercial strip. The Capital Circle corridor - both Capital Circle NE and Capital Circle SW - is the suburban office and retail ring connecting Tallahassee&apos;s major corridors. The Midtown Tallahassee area near FSU&apos;s campus has undergone significant redevelopment with restaurant, retail, and mixed-use. The Governor&apos;s Square area on Apalachee Parkway is a major retail anchor.",
   },
   {
     question: "What property types perform best in Leon County?",
     answer:
-      "Government and professional office consistently performs well in Tallahassee given the permanent state employment base -- vacancy spikes tend to be limited to specific buildings rather than market-wide. Retail anchored by necessity commercial and university-adjacent food-and-beverage is stable. Medical office near Tallahassee Memorial and Capital Regional Medical Centers is in steady demand. Multifamily and student-oriented housing near FSU and FAMU is structurally undersupplied. Industrial is a smaller component, concentrated near the Tallahassee International Airport.",
+      "Government and professional office consistently performs well in Tallahassee given the permanent state employment base - vacancy spikes tend to be limited to specific buildings rather than market-wide. Retail anchored by necessity commercial and university-adjacent food-and-beverage is stable. Medical office near Tallahassee Memorial and Capital Regional Medical Centers is in steady demand. Multifamily and student-oriented housing near FSU and FAMU is structurally undersupplied. Industrial is a smaller component, concentrated near the Tallahassee International Airport.",
   },
   {
     question: "How does Leon County compare to other Florida markets?",
     answer:
-      "Leon County is distinct from most Florida CRE markets because its demand base is government and education rather than residential growth or tourism. This creates a stable but not high-growth commercial market -- rents and occupancy track more with state budget cycles than with statewide population trends. Cap rates in Tallahassee office and retail have historically been slightly higher than coastal Florida markets, reflecting lower growth assumptions but also a more durable institutional tenant base. Investors seeking stable cash flow from government-tenanted office or necessity retail often find Tallahassee attractive for those reasons.",
+      "Leon County is distinct from most Florida CRE markets because its demand base is government and education rather than residential growth or tourism. This creates a stable but not high-growth commercial market - rents and occupancy track more with state budget cycles than with statewide population trends. Cap rates in Tallahassee office and retail have historically been slightly higher than coastal Florida markets, reflecting lower growth assumptions but also a more durable institutional tenant base. Investors seeking stable cash flow from government-tenanted office or necessity retail often find Tallahassee attractive for those reasons.",
   },
   {
     question: "How does Barrett Henry approach commercial real estate in Leon County?",
@@ -65,7 +65,7 @@ const schema = {
     },
     {
       "@type": "Service",
-      name: "Commercial Real Estate Services -- Leon County, FL",
+      name: "Commercial Real Estate Services - Leon County, FL",
       description:
         "Commercial real estate brokerage in Leon County, Florida (Tallahassee). Government office, university retail, healthcare, and investment from Barrett Henry, REMAX Collective.",
       provider: {
@@ -115,7 +115,7 @@ export default function Page() {
       />
       <Hero
         title="Leon County Commercial Real Estate"
-        subtitle="Tallahassee is Florida&apos;s state capital -- a government-anchored office market, university-driven retail, and a stable commercial real estate base that tracks institutional demand rather than tourism cycles. Barrett Henry, REMAX Collective."
+        subtitle="Tallahassee is Florida&apos;s state capital - a government-anchored office market, university-driven retail, and a stable commercial real estate base that tracks institutional demand rather than tourism cycles. Barrett Henry, REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -124,7 +124,7 @@ export default function Page() {
         <section className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-10 not-prose">
           <h2 className="text-lg font-semibold text-blue-900 mb-2">Quick Answer: What defines Leon County&apos;s commercial real estate market?</h2>
           <p className="text-blue-800 text-sm leading-relaxed">
-            Leon County is the Tallahassee market -- Florida&apos;s state capital, home to FSU, FAMU, and thousands of
+            Leon County is the Tallahassee market - Florida&apos;s state capital, home to FSU, FAMU, and thousands of
             state government employees. Commercial real estate here is anchored by government office, university retail,
             and healthcare rather than tourism or population-growth-driven residential demand. It is a stable, durable
             market that rewards investors looking for government-tenanted or necessity-retail income profiles.
@@ -153,8 +153,8 @@ export default function Page() {
             What Tallahassee is not: a high-growth residential spillover market or a tourism-driven economy. Population
             growth here tracks FSU enrollment cycles and state hiring patterns more than it tracks the statewide in-migration
             story that defines markets like <Link href="/markets/pasco">Pasco</Link>, <Link href="/markets/st-johns">
-            St. Johns</Link>, and <Link href="/markets/lee">Lee County</Link>. For the right investor -- one seeking
-            stable government-tenanted office or necessity retail cash flows -- that stability is exactly what makes
+            St. Johns</Link>, and <Link href="/markets/lee">Lee County</Link>. For the right investor - one seeking
+            stable government-tenanted office or necessity retail cash flows - that stability is exactly what makes
             Tallahassee valuable.
           </p>
         </section>
@@ -229,7 +229,7 @@ export default function Page() {
 
           <h3>State Government Employment</h3>
           <p>
-            Florida&apos;s state capital employment is the most resilient commercial demand driver in the market -- it does
+            Florida&apos;s state capital employment is the most resilient commercial demand driver in the market - it does
             not disappear in recessions, does not relocate to lower-cost markets, and creates consistent need for
             <Link href="/commercial/office-space"> office space</Link>, professional services infrastructure, and
             government-supporting retail. For investors in government-tenanted office, Tallahassee offers the tenant

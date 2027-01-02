@@ -26,12 +26,12 @@ const faqs = [
   {
     question: "Is Collier County still a seller&apos;s market for Class A office?",
     answer:
-      "Naples Class A office maintains strong fundamentals due to affluent tenant demand and limited new supply. Quality assets in prime US 41 locations continue to attract investor capital. It is not a frothy market -- it is selective. Well-positioned buildings trade; older or poorly located assets sit.",
+      "Naples Class A office maintains strong fundamentals due to affluent tenant demand and limited new supply. Quality assets in prime US 41 locations continue to attract investor capital. It is not a frothy market - it is selective. Well-positioned buildings trade; older or poorly located assets sit.",
   },
   {
     question: "What is the investment case for eastern Collier County land?",
     answer:
-      "Agricultural land in eastern Collier -- particularly near Ave Maria and Immokalee -- represents long-term development optionality. This is patient capital territory. You are betting on infrastructure maturation, residential absorption, and regional growth over 10-plus years. It is not a flip play.",
+      "Agricultural land in eastern Collier - particularly near Ave Maria and Immokalee - represents long-term development optionality. This is patient capital territory. You are betting on infrastructure maturation, residential absorption, and regional growth over 10-plus years. It is not a flip play.",
   },
   {
     question: "How does Marco Island compare to Naples for retail investment?",
@@ -41,12 +41,12 @@ const faqs = [
   {
     question: "What is driving medical real estate demand in Collier County?",
     answer:
-      "Demographics. Collier&apos;s mature, affluent population drives consistent demand for medical office, senior living, and wellness facilities. This is structural demand -- not cyclical. Healthcare real estate attracts both institutional capital and owner-operators seeking stability.",
+      "Demographics. Collier&apos;s mature, affluent population drives consistent demand for medical office, senior living, and wellness facilities. This is structural demand - not cyclical. Healthcare real estate attracts both institutional capital and owner-operators seeking stability.",
   },
   {
     question: "How does Barrett Henry work in the Collier County market?",
     answer:
-      "Barrett works Collier County through referral partnerships with local REMAX and independent brokers who maintain direct market presence. He connects clients with verified specialists, provides regional strategy consultation, and facilitates deal introductions -- drawing on 23-plus years of Florida CRE relationships to get the right people talking.",
+      "Barrett works Collier County through referral partnerships with local REMAX and independent brokers who maintain direct market presence. He connects clients with verified specialists, provides regional strategy consultation, and facilitates deal introductions - drawing on 23-plus years of Florida CRE relationships to get the right people talking.",
   },
 ];
 
@@ -75,7 +75,7 @@ const schema = {
       },
       areaServed: { "@type": "County", name: "Collier County", containedIn: { "@type": "State", name: "Florida" } },
       description:
-        "Commercial real estate advisory, referral partnerships, and investment analysis for Collier County, Florida -- serving Naples, Marco Island, and eastern Collier development markets.",
+        "Commercial real estate advisory, referral partnerships, and investment analysis for Collier County, Florida - serving Naples, Marco Island, and eastern Collier development markets.",
     },
     {
       "@type": "FAQPage",
@@ -156,7 +156,7 @@ export default function CollierMarketPage() {
 
       <Hero
         title="Collier County Commercial Real Estate"
-        subtitle="Naples Class A office, luxury retail, Marco Island, and long-term development land -- Florida&apos;s premier wealth market served by Barrett Henry at REMAX Collective."
+        subtitle="Naples Class A office, luxury retail, Marco Island, and long-term development land - Florida&apos;s premier wealth market served by Barrett Henry at REMAX Collective."
         ctaText="Start the Conversation"
         ctaHref="/contact"
       />
@@ -167,7 +167,7 @@ export default function CollierMarketPage() {
           <p className="text-lg font-semibold text-black">Quick Answer</p>
           <p className="mt-2 text-[#666666]">
             Collier County is Southwest Florida&apos;s premier wealth market. Naples anchors it with Class A office, luxury retail,
-            and trophy properties. Marco Island adds resort-oriented commercial demand. Eastern Collier -- Ave Maria and Immokalee --
+            and trophy properties. Marco Island adds resort-oriented commercial demand. Eastern Collier - Ave Maria and Immokalee -
             represents long-term development optionality for patient capital. Barrett Henry, Broker Associate at REMAX Collective
             with 23+ years of real estate experience, works Collier County through referral partnerships with verified local brokers.
           </p>
@@ -180,7 +180,7 @@ export default function CollierMarketPage() {
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
             Collier County is Southwest Florida&apos;s premier wealth market, and it has matured into one of the state&apos;s most selective
-            and resilient commercial real estate landscapes. Naples anchors this market -- it is where high-net-worth individuals invest
+            and resilient commercial real estate landscapes. Naples anchors this market - it is where high-net-worth individuals invest
             in Class A office, luxury retail, and trophy properties. The fundamentals here are straightforward: affluent demand, limited
             supply, and investor capital that does not chase trends.
           </p>
@@ -219,7 +219,7 @@ export default function CollierMarketPage() {
           <h2 className="text-2xl font-bold sm:text-3xl">Key Commercial Corridors and Submarkets</h2>
           <div className="mt-6 space-y-8 text-lg leading-relaxed text-[#666666]">
             <div>
-              <h3 className="text-xl font-bold text-black">Naples -- US 41 and Tamiami Trail Corridor</h3>
+              <h3 className="text-xl font-bold text-black">Naples - US 41 and Tamiami Trail Corridor</h3>
               <p className="mt-2">
                 This is Collier&apos;s heavyweight commercial corridor. US 41 runs through the heart of Naples carrying the premium{" "}
                 <Link href="/commercial/office-space" className="font-semibold text-black underline">office</Link>{" "}
@@ -232,7 +232,7 @@ export default function CollierMarketPage() {
             <div>
               <h3 className="text-xl font-bold text-black">Marco Island</h3>
               <p className="mt-2">
-                Marco Island operates as a secondary but distinct market. It is luxury-focused across all asset types -- office, retail,
+                Marco Island operates as a secondary but distinct market. It is luxury-focused across all asset types - office, retail,
                 and hospitality. The island&apos;s isolation and exclusivity attract investors seeking premium positioning and limited
                 competition. Supply constraints are tighter here than mainland Naples, which supports pricing power for quality assets.
               </p>
@@ -261,7 +261,7 @@ export default function CollierMarketPage() {
             },
             {
               title: "Luxury and Lifestyle Retail",
-              body: "Bifurcated market: luxury and lifestyle retail perform strongly along US 41 and in established centers. Service retail -- dental, medical, professional services -- maintains steady demand.",
+              body: "Bifurcated market: luxury and lifestyle retail perform strongly along US 41 and in established centers. Service retail - dental, medical, professional services - maintains steady demand.",
             },
             {
               title: "Medical and Wellness",
@@ -269,7 +269,7 @@ export default function CollierMarketPage() {
             },
             {
               title: "Land and Development",
-              body: "Long-term development land -- especially in the Ave Maria corridor and eastern Immokalee -- represents significant optionality. These holdings appeal to developers and institutional investors betting on infrastructure expansion over the next decade.",
+              body: "Long-term development land - especially in the Ave Maria corridor and eastern Immokalee - represents significant optionality. These holdings appeal to developers and institutional investors betting on infrastructure expansion over the next decade.",
             },
           ].map((item) => (
             <div key={item.title} className="rounded-lg border border-[#E5E5E5] p-6">
@@ -291,7 +291,7 @@ export default function CollierMarketPage() {
             </li>
             <li>
               <strong className="text-black">Professional Services Concentration:</strong> Wealth management, law, accounting, and investment firms
-              cluster in Naples to serve the client base -- creating secondary demand for quality{" "}
+              cluster in Naples to serve the client base - creating secondary demand for quality{" "}
               <Link href="/commercial/office-space" className="font-semibold text-black underline">office space</Link>.
             </li>
             <li>
@@ -300,7 +300,7 @@ export default function CollierMarketPage() {
             </li>
             <li>
               <strong className="text-black">Healthcare Demographics:</strong> Collier&apos;s mature population profile drives consistent demand for
-              medical office, senior living, and wellness facilities -- structural and durable demand.
+              medical office, senior living, and wellness facilities - structural and durable demand.
             </li>
             <li>
               <strong className="text-black">Limited Supply and Land Constraints:</strong> Naples proper has limited development land and strict growth
@@ -316,7 +316,7 @@ export default function CollierMarketPage() {
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-[#666666]">
           <p>
             Barrett Henry is a Broker Associate at REMAX Collective with 23+ years of Florida CRE experience, holding designations
-            including e-PRO, MRP, SRS, and REMAX Hall of Fame. He does not maintain a direct office in Collier -- it is a referral
+            including e-PRO, MRP, SRS, and REMAX Hall of Fame. He does not maintain a direct office in Collier - it is a referral
             territory served through partnerships with verified REMAX and independent brokers throughout Naples, Marco Island, and
             eastern Collier County.
           </p>
@@ -366,7 +366,7 @@ export default function CollierMarketPage() {
 
       <CTASection
         heading="Ready to Talk Collier County Commercial Real Estate?"
-        body="Whether you are leasing, buying, selling, or investing in Naples, Marco Island, or eastern Collier -- Barrett Henry has the network and 23+ years of Florida CRE experience to connect you with the right specialists and get it done right."
+        body="Whether you are leasing, buying, selling, or investing in Naples, Marco Island, or eastern Collier - Barrett Henry has the network and 23+ years of Florida CRE experience to connect you with the right specialists and get it done right."
         buttonText="Get in Touch"
         buttonHref="/contact"
       />
